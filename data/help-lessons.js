@@ -7455,7 +7455,7 @@ export const currentLessons = [
       "apple-assistive",
       "apple-ipad"
     ],
-    "note": "AssistiveTouch ist eine optionale Geräte-Einstellung, keine Funktion dieser Web-App.",
+    "note": "Zum Home-Bildschirm hinzufügen – zuerst den bekannten Link in Safari öffnen. iPhone: Öffne „Teilen“ in Safari; je nach Tablayout ist es direkt erreichbar oder im Menü. Scrolle zur Aktion „Zu Home-Bildschirm hinzufügen“ und tippe darauf. Fehlt sie, suche am Listenende unter „Aktionen bearbeiten“. iPad: Öffne das Teilen-Menü der Website. Wähle, falls angezeigt, „Mehr anzeigen“ und dann „Zum Home-Bildschirm“. Auf beiden Geräten: Falls „Als Web-App öffnen“ angeboten wird, schalte es ein. Tippe auf „Hinzufügen“. Versionshinweis: Die Apple-Anleitungen zeigen unterschiedliche Menüwege; nicht jede installierte Version hat dieselben Einträge. Lass dir ein abweichendes Menü am Gerät zeigen. Das Symbol wird auf dem jeweiligen Gerät hinzugefügt. AssistiveTouch ist eine optionale Geräte-Einstellung, keine Funktion dieser Web-App. Die vorhandenen Bilder sind eigene Beispiele, keine geprüften Geräteoberflächen.",
     "exercise": null,
     "devices": {
       "handy": {
@@ -7464,7 +7464,7 @@ export const currentLessons = [
           "Das iPhone 13 hat keine runde Home-Taste. Lass dir bei Bedarf in „Einstellungen“, „Bedienungshilfen“, „Tippen“, „AssistiveTouch“ eine Bildschirmtaste einrichten.",
           "Wenn AssistiveTouch eingeschaltet ist: Tippe auf den schwebenden runden Knopf und dann auf „Home“. Das Menü kann angepasst sein; frage bei einem anderen Menü nach Hilfe.",
           "Die übliche Bedienung ohne Home-Taste ist von ganz unten nach oben streichen. Das ist außerhalb dieser App; hier ist diese Bewegung nicht nötig.",
-          "Um zurückzukommen, tippe auf das Symbol „Mein Alltag“. Dieser Bereich kann andere Apps weder öffnen noch steuern."
+          "Ist „Mein Alltag“ schon auf dem Home-Bildschirm? Tippe auf das Symbol. Fehlt es, öffne den bekannten Link in Safari. Wie du das Symbol hinzufügst, steht im Hinweis dieser Lektion."
         ],
         "frames": [
           {
@@ -7521,7 +7521,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/home-handy-5.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Den Startbildschirm finden, Schritt 5. Um zurückzukommen, tippe auf das Symbol „Mein Alltag“. Dieser Bereich kann andere Apps weder öffnen noch steuern.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Den Startbildschirm finden, Schritt 5. Ist „Mein Alltag“ schon auf dem Home-Bildschirm? Tippe auf das Symbol. Fehlt es, öffne den bekannten Link in Safari. Wie du das Symbol hinzufügst, steht im Hinweis dieser Lektion.",
             "scene": "home:Mein Alltag",
             "targets": [
               "app-Mein Alltag"
@@ -7541,7 +7541,7 @@ export const currentLessons = [
           "Hat dein iPad eine runde Home-Taste unter dem Bildschirm? Drücke sie einmal. Ohne diese Taste kann eine Hilfsperson AssistiveTouch in „Einstellungen“, „Bedienungshilfen“, „Tippen“ einrichten.",
           "Wenn AssistiveTouch eingeschaltet ist: Tippe auf den schwebenden runden Knopf und dann auf „Home“. Das Menü kann angepasst sein; frage bei einem anderen Menü nach Hilfe.",
           "Die übliche Bedienung ohne Home-Taste ist von ganz unten nach oben streichen. Das ist außerhalb dieser App; hier ist diese Bewegung nicht nötig.",
-          "Um zurückzukommen, tippe auf das Symbol „Mein Alltag“. Dieser Bereich kann andere Apps weder öffnen noch steuern."
+          "Ist „Mein Alltag“ schon auf dem Home-Bildschirm deines iPad? Tippe auf das Symbol. Ein Symbol auf dem iPhone erscheint nicht automatisch auch hier. Fehlt es, öffne den bekannten Link in Safari und lies den Hinweis dieser Lektion."
         ],
         "frames": [
           {
@@ -7598,7 +7598,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/home-tablet-5.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Den Startbildschirm finden, Schritt 5. Um zurückzukommen, tippe auf das Symbol „Mein Alltag“. Dieser Bereich kann andere Apps weder öffnen noch steuern.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Den Startbildschirm finden, Schritt 5. Ist „Mein Alltag“ schon auf dem Home-Bildschirm deines iPad? Tippe auf das Symbol. Ein Symbol auf dem iPhone erscheint nicht automatisch auch hier. Fehlt es, öffne den bekannten Link in Safari und lies den Hinweis dieser Lektion.",
             "scene": "home:Mein Alltag",
             "targets": [
               "app-Mein Alltag"
