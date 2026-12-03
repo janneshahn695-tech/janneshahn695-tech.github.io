@@ -1,3 +1,4 @@
+import {mountDictionaryExpansion} from './words-dictionary-expansion.mjs';
 const DATA_URL='/data/german-dictionary-sidecar.json';
 const ATTRIBUTION_URL='/data/german-dictionary-attribution.txt';
 const LICENCE_TEXT_URL='/data/cc-by-sa-4.0-de.txt';
@@ -79,7 +80,7 @@ function renderEntry(container,entry,matchedForm){
   container.focus({preventScroll:true});container.scrollIntoView({block:'start'});
 }
 
-export function mountLicensedDictionary(root,{onDetailChange=()=>{}}={}){
+function mountHistoricalDictionary(root,{onDetailChange=()=>{}}={}){
   let active=true,generation=0,dataset=null,loading=null,lastQuery='',detailEntryId=null;
   root.setAttribute('role','region');root.setAttribute('aria-label','Deutsches Wiktionary – maschinell aufbereitet');root.classList.add('licensed-dictionary','stack');
   const title=node('h3','Deutsches Wiktionary – maschinell aufbereitet');const intro=node('p','373 getrennte Wörterbuchartikel zu 350 zusätzlichen Stichwörtern. Diese lizenzierte Quelle bleibt vom eigenen Kernlexikon und von ähnlichen Wörtern getrennt.');const status=node('p','Suchbegriff eingeben und „Wort suchen“ wählen.','notice');status.setAttribute('role','status');const results=node('div',null,'stack');const detail=node('section',null,'stack licensed-detail');detail.setAttribute('role','region');root.append(title,intro,status,results,detail);
@@ -90,3 +91,31 @@ export function mountLicensedDictionary(root,{onDetailChange=()=>{}}={}){
 }
 
 export const licensedDictionaryContract=Object.freeze({dataUrl:DATA_URL,attributionUrl:ATTRIBUTION_URL,licenceTextUrl:LICENCE_TEXT_URL,datasetId:EXPECTED_DATASET,sha256:EXPECTED_SHA256});
+
+export function mountLicensedDictionary(root,options={}){
+  const historical=document.createElement('section'),extension=document.createElement('section');
+  root.append(historical,extension);
+  const consumers={};let owner=null,active=true;
+  const announce=options.onDetailChange||(()=>{});
+  const changed=source=>(open,id)=>{
+    if(!active)return;
+    if(open){
+      const other=source==='historical'?'expansion':'historical';
+      consumers[other]?.closeDetail({notify:false});
+      owner=source;announce(true,id);
+    }else if(owner===source){owner=null;announce(false,null);}
+  };
+  consumers.historical=mountHistoricalDictionary(historical,{...options,onDetailChange:changed('historical')});
+  consumers.expansion=mountDictionaryExpansion(extension,{...options,onDetailChange:changed('expansion')});
+  return {
+    search(q){return Promise.all([consumers.historical.search(q),consumers.expansion.search(q)]);},
+    clear(){consumers.historical.clear();consumers.expansion.clear();owner=null;},
+    closeDetail(o={}){
+      if(!owner)return;
+      const current=consumers[owner];owner=null;
+      current.closeDetail({...o,notify:false});
+      if(o.notify!==false)announce(false,null);
+    },
+    dispose(){active=false;owner=null;consumers.historical.dispose();consumers.expansion.dispose();root.replaceChildren();}
+  };
+}
