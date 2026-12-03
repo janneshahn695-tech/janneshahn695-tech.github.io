@@ -1,0 +1,29 @@
+.calendar .calendar-month { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:.65rem; }
+.calendar .calendar-month > section { padding:.6rem; min-width:0; overflow-wrap:anywhere; }
+.calendar .calendar-month h4 { font-size:1rem; }
+.calendar .calendar-month h5 { font-size:1rem; }
+.calendar input,.calendar select,.calendar textarea { width:100%; max-width:100%; min-height:56px; }
+.calendar button { min-height:56px; overflow-wrap:anywhere; }
+.calendar article { overflow-wrap:anywhere; }
+@media(max-width:1100px) { .calendar .calendar-month { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:650px) { .calendar .calendar-month { grid-template-columns:repeat(2,minmax(0,1fr)); } .calendar .calendar-month > section { padding:.5rem; } }
+@media(max-width:480px) { .calendar .calendar-month { grid-template-columns:1fr; } }
+
+.calendar { min-width:0; }
+.calendar .notice:empty { display:none; }
+.calendar .calendar-options { min-width:0; border:1px solid var(--border,#c3cbd0); border-radius:.65rem; background:var(--surface,#fff); }
+.calendar .calendar-options > summary { min-height:56px; padding:.75rem; cursor:pointer; font-weight:650; overflow-wrap:anywhere; }
+.calendar .calendar-options > summary:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+.calendar .calendar-options > div { padding:.75rem; }
+.calendar .field { min-width:0; }
+.calendar input,.calendar select,.calendar textarea { box-sizing:border-box; min-width:0; }
+.calendar .row > * { max-width:100%; min-width:0; }
+.calendar h3,.calendar h4 { overflow-wrap:anywhere; }
+.calendar .calendar-date-navigation { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; max-width:680px; }
+.calendar .calendar-date-navigation button { width:100%; min-width:0; min-height:64px; padding:12px 7px; font-size:1rem; line-height:1.35; }
+.calendar .calendar-date-navigation button:nth-child(2) { background:var(--green,#20584e); border-color:var(--green,#20584e); color:#fff; }
+@media(max-width:480px) {
+  .calendar .calendar-date-navigation { grid-template-columns:1fr; }
+  .calendar .calendar-date-navigation button { overflow-wrap:normal; word-break:normal; }
+  .calendar .calendar-options > summary { font-size:.85rem; overflow-wrap:normal; word-break:normal; }
+}

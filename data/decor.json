@@ -1,0 +1,2011 @@
+[
+  {
+    "id": "serviettenfaecher",
+    "title": "Serviette als flacher Fächer",
+    "category": "Serviettenfalten",
+    "minutes": 10,
+    "difficulty": "einfach",
+    "description": "Ein flacher Fächer für den Teller. Das untere Ende wird mit einem Band zusammengehalten; er muss nicht frei stehen.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Quadratische Stoffserviette, etwa 40 × 40 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Band, etwa 25 cm lang"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege die Serviette glatt und vollständig geöffnet vor dich. Eine Kante zeigt zu dir.",
+        "alt": "KI-generierte Fotodarstellung: eine vollständig geöffnete altrosa Stoffserviette und ein dunkelgrünes Band liegen getrennt auf einem hellen Holztisch.",
+        "image": "/media/decor/serviettenfaecher-01-open-1440.jpg"
+      },
+      {
+        "text": "Falte an der unteren Kante einen etwa 3 cm breiten Streifen nach oben. Wende die Serviette und falte wieder einen ebenso breiten Streifen. Wiederhole das abwechselnd bis zur oberen Kante.",
+        "alt": "KI-generierte Fotodarstellung: dieselbe altrosa Serviette liegt mit gleichmäßigen parallelen Ziehharmonikafalten auf dem Tisch; das Band liegt noch separat daneben.",
+        "image": "/media/decor/serviettenfaecher-02-accordion-1440.jpg"
+      },
+      {
+        "text": "Halte das schmale Faltenpaket an einem Ende zusammen. Binde dort das Band etwa 4 cm oberhalb des Endes mit einer Schleife darum.",
+        "alt": "KI-generierte Fotodarstellung: das schmale geschlossene Faltenpaket ist mit einer dunkelgrünen Schleife ungefähr 4 cm oberhalb des unteren Endes gebunden.",
+        "image": "/media/decor/serviettenfaecher-03-bound-1440.jpg"
+      },
+      {
+        "text": "Ziehe nur die freien oberen Falten vorsichtig auseinander. Lege den aufgefächerten Teil auf einen Teller; das gebundene Ende zeigt nach unten.",
+        "alt": "KI-generierte Fotodarstellung: der altrosa Halbkreis-Fächer liegt flach auf einem weißen Teller; das dunkelgrün gebundene Ende zeigt nach unten.",
+        "image": "/media/decor/serviettenfaecher-04-final-1440.jpg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Eigener Anleitungstext für Mein Alltag. Fotorealistische KI-generierte Bildfolge, erzeugt mit OpenAI gpt-image-2-medium über das freigegebene Entwicklungswerkzeug; keine aufgenommenen Fotos und kein Nachweis praktischer Durchführung.",
+      "mediaOrigin": "ai-generated",
+      "copyrightStatus": "Kein Nachweis exklusiver Urheberrechte an KI-Ausgaben; keine CC-Lizenz oder Drittanbieter-Fotolizenz behauptet."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-11-17",
+      "scope": "Eigener Anleitungstext unverändert; fünf tatsächlich generierte Originalbilder und ihre 1440 × 810-Renditionen einzeln auf Materialbezug, Faltenfolge, Bandposition, Tellerlage, Reihenfolge und sichtbare Kontinuität redaktionell geprüft. Keine praktische Durchführung oder unabhängige Prüfung."
+    },
+    "rating": null,
+    "media": {
+      "type": "ai-generated-photo",
+      "cover": "/media/decor/serviettenfaecher-04-final-1440.jpg",
+      "coverAlt": "KI-generierte Fotodarstellung: der altrosa Halbkreis-Fächer liegt flach auf einem weißen Teller; das dunkelgrün gebundene Ende zeigt nach unten.",
+      "frames": [
+        {
+          "role": "materials",
+          "image": "/media/decor/serviettenfaecher-00-materials-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: dieselbe altrosa Stoffserviette liegt kompakt gefaltet neben dem ungebundenen dunkelgrünen Band auf einem hellen Holztisch."
+        },
+        {
+          "role": "step-1-open",
+          "image": "/media/decor/serviettenfaecher-01-open-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: eine vollständig geöffnete altrosa Stoffserviette und ein dunkelgrünes Band liegen getrennt auf einem hellen Holztisch.",
+          "stepNumber": 1
+        },
+        {
+          "role": "step-2-accordion",
+          "image": "/media/decor/serviettenfaecher-02-accordion-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: dieselbe altrosa Serviette liegt mit gleichmäßigen parallelen Ziehharmonikafalten auf dem Tisch; das Band liegt noch separat daneben.",
+          "stepNumber": 2
+        },
+        {
+          "role": "step-3-bound",
+          "image": "/media/decor/serviettenfaecher-03-bound-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: das schmale geschlossene Faltenpaket ist mit einer dunkelgrünen Schleife ungefähr 4 cm oberhalb des unteren Endes gebunden.",
+          "stepNumber": 3
+        },
+        {
+          "role": "step-4-final",
+          "image": "/media/decor/serviettenfaecher-04-final-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: der altrosa Halbkreis-Fächer liegt flach auf einem weißen Teller; das dunkelgrün gebundene Ende zeigt nach unten.",
+          "stepNumber": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "blumen-in-vase",
+    "title": "Kleiner Strauß in der Vase",
+    "category": "Blumensträuße",
+    "minutes": 15,
+    "difficulty": "einfach",
+    "description": "Drei Schnittblumen und zwei grüne Zweige bilden einen lockeren kleinen Strauß. Die Stiele bleiben im Wasser sichtbar.",
+    "materials": [
+      {
+        "amount": 3,
+        "unit": "Stück",
+        "name": "Schnittblumen"
+      },
+      {
+        "amount": 2,
+        "unit": "Stück",
+        "name": "Grüne Zweige aus dem Blumenladen"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Standfeste Vase"
+      },
+      {
+        "amount": 400,
+        "unit": "ml",
+        "name": "Wasser, je nach Vase anpassen"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Blumenschere"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Stelle die saubere, standfeste Vase auf den Tisch. Fülle sie ungefähr zur Hälfte mit Wasser; die genaue Menge hängt von der Vase ab.",
+        "alt": "KI-generierte Fotodarstellung: dieselbe Glasvase etwa halb mit Wasser gefüllt; drei Blumen und zwei Zweige liegen noch daneben.",
+        "image": "/media/decor/blumen-in-vase-02-step-1-half-filled-1440.jpg"
+      },
+      {
+        "text": "Entferne Blätter, die später im Wasser stehen würden. Kürze die Stiele mit der Blumenschere so, dass die Blüten über den Vasenrand ragen. Schneide vom Körper weg.",
+        "alt": "KI-generierte Fotodarstellung: die Blumenschere kürzt einen blattfreien unteren Blütenstiel; die haltende Hand bleibt oberhalb der Schnittstelle.",
+        "image": "/media/decor/blumen-in-vase-03-step-2-trimming-1440.jpg"
+      },
+      {
+        "text": "Stelle erst die beiden grünen Zweige, dann die drei Blumen locker in die Vase. Drehe die Vase einmal und verteile die Blüten so, dass alle sichtbar sind.",
+        "alt": "KI-generierte Fotodarstellung: drei sichtbare Blüten in Rosa, Gelb und Weiß und zwei grüne Zweige stehen locker in derselben Glasvase.",
+        "image": "/media/decor/blumen-in-vase-05-step-3-final-1440.jpg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Eigener Anleitungstext für Mein Alltag. Fotorealistische KI-generierte Bildfolge, erzeugt mit OpenAI gpt-image-2-medium über das freigegebene Entwicklungswerkzeug; keine aufgenommenen Fotos und kein Nachweis praktischer Durchführung.",
+      "mediaOrigin": "ai-generated",
+      "copyrightStatus": "Kein Nachweis exklusiver Urheberrechte an KI-Ausgaben; keine CC-Lizenz oder Drittanbieter-Fotolizenz behauptet."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-11-09",
+      "scope": "Eigener Text unverändert; fünf tatsächlich generierte Originalbilder einzeln und als Kontaktbogen auf Materialbezug, erkennbare Zwischenstände, Reihenfolge und sichtbare Kontinuität redaktionell geprüft. Keine praktische Durchführung oder unabhängige Prüfung. Leichte Umrahmung beim Aufrichten der Zweige; keine pixelgenaue Kamerafixierung."
+    },
+    "rating": null,
+    "media": {
+      "type": "ai-generated-photo",
+      "cover": "/media/decor/blumen-in-vase-05-step-3-final-1440.jpg",
+      "coverAlt": "KI-generierte Fotodarstellung: drei sichtbare Blüten in Rosa, Gelb und Weiß und zwei grüne Zweige stehen locker in derselben Glasvase.",
+      "frames": [
+        {
+          "role": "materials",
+          "image": "/media/decor/blumen-in-vase-01-materials-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: drei Schnittblumen in Rosa, Gelb und Weiß, zwei grüne Zweige, eine leere standfeste Glasvase, Wasser und Blumenschere auf dem Tisch."
+        },
+        {
+          "role": "step-1-half-filled",
+          "image": "/media/decor/blumen-in-vase-02-step-1-half-filled-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: dieselbe Glasvase etwa halb mit Wasser gefüllt; drei Blumen und zwei Zweige liegen noch daneben.",
+          "stepNumber": 1
+        },
+        {
+          "role": "step-2-trimming",
+          "image": "/media/decor/blumen-in-vase-03-step-2-trimming-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: die Blumenschere kürzt einen blattfreien unteren Blütenstiel; die haltende Hand bleibt oberhalb der Schnittstelle.",
+          "stepNumber": 2
+        },
+        {
+          "role": "step-3-greenery-first",
+          "image": "/media/decor/blumen-in-vase-04-step-3-greenery-first-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: zuerst stehen zwei grüne Zweige mit blattfreien unteren Stielen in der Vase; drei Schnittblumen liegen noch daneben.",
+          "stepNumber": 3
+        },
+        {
+          "role": "step-3-final",
+          "image": "/media/decor/blumen-in-vase-05-step-3-final-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: drei sichtbare Blüten in Rosa, Gelb und Weiß und zwei grüne Zweige stehen locker in derselben Glasvase.",
+          "stepNumber": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "tischkarte-zelt",
+    "title": "Tischkarte als kleines Zelt",
+    "category": "Tischdeko",
+    "minutes": 10,
+    "difficulty": "einfach",
+    "description": "Eine gefaltete Karte steht ohne Kleber auf dem gedeckten Tisch. Der Name wird vor dem Falten geschrieben.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "A6-Karton, 10,5 × 14,8 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Dicker Stift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege den Karton mit der langen Seite senkrecht vor dich. Markiere links und rechts die Mitte bei 7,4 cm mit einem kleinen Punkt.",
+        "alt": "KI-generierte Fotodarstellung: der flache A6-Karton liegt hochkant; links und rechts markieren zwei kleine Punkte auf gleicher Höhe die Mitte bei 7,4 cm.",
+        "image": "/media/decor/tischkarte-zelt-02-step-1-mark-midpoint-1440.jpg"
+      },
+      {
+        "text": "Schreibe den Namen auf die untere Hälfte des Kartons. Die Schriftoberkante zeigt zur markierten Mitte.",
+        "alt": "KI-generierte Fotodarstellung: auf der unteren Hälfte des weiterhin flachen Kartons steht der Beispielname ANNA, seine Oberkante zeigt zu den beiden Mittelpunkten.",
+        "image": "/media/decor/tischkarte-zelt-03-step-2-name-1440.jpg"
+      },
+      {
+        "text": "Falte den Karton an der Mitte: Die Rückseiten liegen innen. Streiche die Kante fest. Öffne beide Hälften etwas und stelle die Karte wie ein Zelt auf.",
+        "alt": "KI-generierte Fotodarstellung: der Karton ist an der waagerechten Mitte gefaltet und steht als kleines Zelt; ANNA ist auf der Vorderfläche aufrecht lesbar.",
+        "image": "/media/decor/tischkarte-zelt-04-step-3-tent-1440.jpg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Eigener Anleitungstext für Mein Alltag. Fotorealistische KI-generierte Bildfolge, erzeugt mit OpenAI gpt-image-2-medium über das freigegebene Entwicklungswerkzeug; keine aufgenommenen Fotos und kein Nachweis praktischer Durchführung.",
+      "mediaOrigin": "ai-generated",
+      "copyrightStatus": "Kein Nachweis exklusiver Urheberrechte an KI-Ausgaben; keine CC-Lizenz oder Drittanbieter-Fotolizenz behauptet."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-11-09",
+      "scope": "Eigener Anleitungstext unverändert; vier tatsächlich generierte Originalbilder einzeln auf Materialbezug, Mittelpunkte, Namensausrichtung, Faltgeometrie, Reihenfolge und sichtbare Kontinuität redaktionell geprüft. Keine praktische Durchführung oder unabhängige Prüfung; ANNA ist nur ein sichtbarer Beispielname."
+    },
+    "rating": null,
+    "media": {
+      "type": "ai-generated-photo",
+      "cover": "/media/decor/tischkarte-zelt-04-step-3-tent-1440.jpg",
+      "coverAlt": "KI-generierte Fotodarstellung: der Karton ist an der waagerechten Mitte gefaltet und steht als kleines Zelt; ANNA ist auf der Vorderfläche aufrecht lesbar.",
+      "frames": [
+        {
+          "role": "materials",
+          "image": "/media/decor/tischkarte-zelt-01-materials-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: ein cremefarbener A6-Karton, ein dicker schwarzer Stift und ein Holzlineal liegen vollständig sichtbar auf einer hellen Holzfläche."
+        },
+        {
+          "role": "step-1-mark-midpoint",
+          "image": "/media/decor/tischkarte-zelt-02-step-1-mark-midpoint-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: der flache A6-Karton liegt hochkant; links und rechts markieren zwei kleine Punkte auf gleicher Höhe die Mitte bei 7,4 cm.",
+          "stepNumber": 1
+        },
+        {
+          "role": "step-2-name",
+          "image": "/media/decor/tischkarte-zelt-03-step-2-name-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: auf der unteren Hälfte des weiterhin flachen Kartons steht der Beispielname ANNA, seine Oberkante zeigt zu den beiden Mittelpunkten.",
+          "stepNumber": 2
+        },
+        {
+          "role": "step-3-tent",
+          "image": "/media/decor/tischkarte-zelt-04-step-3-tent-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: der Karton ist an der waagerechten Mitte gefaltet und steht als kleines Zelt; ANNA ist auf der Vorderfläche aufrecht lesbar.",
+          "stepNumber": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "papierblume-bild",
+    "title": "Blumenbild aus Papierkreisen",
+    "category": "Basteln",
+    "minutes": 25,
+    "difficulty": "einfach",
+    "description": "Ein flaches Blumenbild mit fünf Blütenblättern aus Papier. Alle Teile werden auf einen Bogen Karton geklebt.",
+    "materials": [
+      {"amount": 1, "unit": "Stück", "name": "A5-Karton als Untergrund"},
+      {"amount": 1, "unit": "Stück", "name": "Farbiges Papier für fünf Kreise, je 4 cm Durchmesser"},
+      {"amount": 1, "unit": "Stück", "name": "Gelbes Papier für einen Kreis, 3 cm Durchmesser"},
+      {"amount": 1, "unit": "Stück", "name": "Klebestift"},
+      {"amount": 1, "unit": "Stück", "name": "Schere"},
+      {"amount": 1, "unit": "Stück", "name": "Grüner Stift"},
+      {"amount": 1, "unit": "Stück", "name": "Bleistift und runde Schablone"}
+    ],
+    "steps": [
+      {
+        "text": "Zeichne fünf gleich große Kreise auf das farbige Papier und einen etwas kleineren Kreis auf gelbes Papier. Nutze dafür eine runde Schablone.",
+        "alt": "KI-generierte Fotodarstellung: auf dem rosa Papier sind genau fünf gleich große Kreisumrisse gezeichnet; auf dem gelben Papier entsteht ein kleinerer sechster Kreis.",
+        "image": "/media/decor/papierblume-bild-01-circles-1440.jpg"
+      },
+      {
+        "text": "Schneide alle sechs Kreise entlang ihrer Umrisse aus. Lege die fünf großen Kreise zunächst lose als Blütenkranz auf den Karton.",
+        "alt": "KI-generierte Fotodarstellung: genau fünf ausgeschnittene rosa Kreise liegen lose als Blütenkranz auf dem A5-Karton; der kleinere gelbe Kreis liegt noch separat daneben.",
+        "image": "/media/decor/papierblume-bild-02-cut-1440.jpg"
+      },
+      {
+        "text": "Klebe die fünf großen Kreise in dieser Anordnung auf. Klebe den gelben Kreis darüber in die Mitte, sodass die inneren Kreisränder verdeckt sind.",
+        "alt": "KI-generierte Fotodarstellung: eine Hand drückt den gelben Mittelpunkt über die inneren Ränder der fünf aufgeklebten rosa Papierkreise.",
+        "image": "/media/decor/papierblume-bild-03-glued-1440.jpg"
+      },
+      {
+        "text": "Male mit dem grünen Stift einen Stiel von der Blüte nach unten und zwei Blätter daneben. Lass den Kleber nach Packungsangabe trocknen.",
+        "alt": "KI-generierte Fotodarstellung: das fertige Blumenbild hat fünf rosa Papierblätter, einen gelben Mittelpunkt sowie einen gezeichneten grünen Stiel mit zwei Blättern.",
+        "image": "/media/decor/papierblume-bild-04-final-1440.jpg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Eigener Anleitungstext für Mein Alltag. Fotorealistische KI-generierte Bildfolge, erzeugt mit OpenAI gpt-image-2-medium über das freigegebene Entwicklungswerkzeug; keine aufgenommenen Fotos und kein Nachweis praktischer Durchführung.",
+      "mediaOrigin": "ai-generated",
+      "copyrightStatus": "Kein Nachweis exklusiver Urheberrechte an KI-Ausgaben; keine CC-Lizenz oder Drittanbieter-Fotolizenz behauptet."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-11-17",
+      "scope": "Eigener Anleitungstext, Materialien, Maße und vier Schritte unverändert. Fünf tatsächlich generierte Originalbilder einzeln und als Kontaktbogen auf Materialzahl, Kreisanzahl, Anordnung, Klebereihenfolge, gezeichneten Stiel, zwei Blätter und Serienkontinuität geprüft. Keine praktische Durchführung oder unabhängige Fachprüfung."
+    },
+    "rating": null,
+    "media": {
+      "type": "ai-generated-photo",
+      "cover": "/media/decor/papierblume-bild-04-final-1440.jpg",
+      "coverAlt": "KI-generierte Fotodarstellung: das fertige Blumenbild hat fünf rosa Papierblätter, einen gelben Mittelpunkt sowie einen gezeichneten grünen Stiel mit zwei Blättern.",
+      "frames": [
+        {
+          "role": "materials",
+          "image": "/media/decor/papierblume-bild-00-materials-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: A5-Karton, rosa und gelbes Papier, Klebestift, Schere, grüner Stift, Bleistift und Kreisschablone liegen getrennt auf einem hellen Holztisch."
+        },
+        {
+          "role": "step-1-circles",
+          "image": "/media/decor/papierblume-bild-01-circles-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: auf dem rosa Papier sind genau fünf gleich große Kreisumrisse gezeichnet; auf dem gelben Papier entsteht ein kleinerer sechster Kreis.",
+          "stepNumber": 1
+        },
+        {
+          "role": "step-2-cut",
+          "image": "/media/decor/papierblume-bild-02-cut-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: genau fünf ausgeschnittene rosa Kreise liegen lose als Blütenkranz auf dem A5-Karton; der kleinere gelbe Kreis liegt noch separat daneben.",
+          "stepNumber": 2
+        },
+        {
+          "role": "step-3-glued",
+          "image": "/media/decor/papierblume-bild-03-glued-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: eine Hand drückt den gelben Mittelpunkt über die inneren Ränder der fünf aufgeklebten rosa Papierkreise.",
+          "stepNumber": 3
+        },
+        {
+          "role": "step-4-final",
+          "image": "/media/decor/papierblume-bild-04-final-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: das fertige Blumenbild hat fünf rosa Papierblätter, einen gelben Mittelpunkt sowie einen gezeichneten grünen Stiel mit zwei Blättern.",
+          "stepNumber": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "lesezeichen-band",
+    "title": "Lesezeichen mit Band",
+    "category": "Geschenke",
+    "minutes": 15,
+    "difficulty": "einfach",
+    "description": "Ein stabiler Kartonstreifen wird zum persönlichen Lesezeichen. Ein Band hilft dabei, es im Buch wiederzufinden.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Karton, mindestens 5 × 18 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Band, 20 cm lang"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Locher"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Stift und Lineal"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Zeichne auf dem Karton ein Rechteck von 5 × 18 cm und schneide es aus. Verziere die Vorderseite oder schreibe einen kurzen Gruß darauf.",
+        "alt": "KI-generierte Fotodarstellung: ein blassgelber Kartonstreifen von ungefähr 5 × 18 cm liegt mit einer kleinen dunkelgrünen Blumenzeichnung auf dem hellen Holztisch; Band, Locher, Schere, Bleistift und Lineal liegen noch getrennt daneben.",
+        "image": "/media/decor/lesezeichen-band-01-cut-decorated-1440.jpg"
+      },
+      {
+        "text": "Loche den Streifen oben in der Mitte. Das Loch soll ungefähr 1 cm Abstand zur oberen Kante haben.",
+        "alt": "KI-generierte Fotodarstellung: derselbe blassgelbe Kartonstreifen hat oben mittig genau ein rundes Loch ungefähr 1 cm unter der Kante; das dunkelgrüne Band liegt noch separat daneben.",
+        "image": "/media/decor/lesezeichen-band-02-punched-1440.jpg"
+      },
+      {
+        "text": "Falte das Band zur Hälfte. Schiebe die gefaltete Schlaufe durch das Loch. Führe die beiden losen Bandenden durch die Schlaufe und ziehe sie vorsichtig fest.",
+        "alt": "KI-generierte Fotodarstellung: das fertige blassgelbe Lesezeichen trägt dieselbe dunkelgrüne Blume und ein dunkelgrünes Band als flachen Ankerknoten durch das einzelne Loch; genau zwei Bandenden zeigen nach oben.",
+        "image": "/media/decor/lesezeichen-band-03-final-1440.jpg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Eigener Anleitungstext für Mein Alltag. Fotorealistische KI-generierte Bildfolge, erzeugt mit OpenAI gpt-image-2-medium über das freigegebene Entwicklungswerkzeug; keine aufgenommenen Fotos und kein Nachweis praktischer Durchführung.",
+      "mediaOrigin": "ai-generated",
+      "copyrightStatus": "Kein Nachweis exklusiver Urheberrechte an KI-Ausgaben; keine CC-Lizenz oder Drittanbieter-Fotolizenz behauptet."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-12-03",
+      "scope": "Eigener Anleitungstext, Materialien, Maße und drei Schritte unverändert. Vier tatsächlich generierte Originalbilder einzeln und als Kontaktbogen auf Materialidentität, Kartonmaß, einzelnes Loch, Bandführung, Ankerknoten und Serienkontinuität geprüft. Keine praktische Durchführung oder unabhängige Fachprüfung."
+    },
+    "rating": null,
+    "media": {
+      "type": "ai-generated-photo",
+      "cover": "/media/decor/lesezeichen-band-03-final-1440.jpg",
+      "coverAlt": "KI-generierte Fotodarstellung: das fertige blassgelbe Lesezeichen trägt dieselbe dunkelgrüne Blume und ein dunkelgrünes Band als flachen Ankerknoten durch das einzelne Loch; genau zwei Bandenden zeigen nach oben.",
+      "frames": [
+        {
+          "role": "materials",
+          "image": "/media/decor/lesezeichen-band-00-materials-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: blassgelber Karton, ein dunkelgrünes Band, Schere, Einloch-Locher, Bleistift und Lineal liegen vollständig und getrennt auf einem hellen Holztisch."
+        },
+        {
+          "role": "step-1-cut-decorated",
+          "image": "/media/decor/lesezeichen-band-01-cut-decorated-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: ein blassgelber Kartonstreifen von ungefähr 5 × 18 cm liegt mit einer kleinen dunkelgrünen Blumenzeichnung auf dem hellen Holztisch; Band, Locher, Schere, Bleistift und Lineal liegen noch getrennt daneben.",
+          "stepNumber": 1
+        },
+        {
+          "role": "step-2-punched",
+          "image": "/media/decor/lesezeichen-band-02-punched-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: derselbe blassgelbe Kartonstreifen hat oben mittig genau ein rundes Loch ungefähr 1 cm unter der Kante; das dunkelgrüne Band liegt noch separat daneben.",
+          "stepNumber": 2
+        },
+        {
+          "role": "step-3-final",
+          "image": "/media/decor/lesezeichen-band-03-final-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: das fertige blassgelbe Lesezeichen trägt dieselbe dunkelgrüne Blume und ein dunkelgrünes Band als flachen Ankerknoten durch das einzelne Loch; genau zwei Bandenden zeigen nach oben.",
+          "stepNumber": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "fenster-blaetter",
+    "title": "Papierblätter fürs Fenster",
+    "category": "Fensterdeko",
+    "minutes": 20,
+    "difficulty": "einfach",
+    "description": "Zwei flache Papierblätter werden mit ablösbarem Band ans Fenster gesetzt. Kein offenes Feuer und keine hängenden Kleinteile.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bogen buntes Papier"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere"
+      },
+      {
+        "amount": 4,
+        "unit": "Stück",
+        "name": "Kleine Streifen ablösbares Klebeband"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Zeichne zwei große Blattformen auf den Papierbogen. Halte die Umrisse einfach und rund; feine Zacken sind nicht nötig.",
+        "alt": "Zwei einfache Blattformen auf einem Bogen",
+        "image": "/media/decor/fenster-blaetter-1.svg"
+      },
+      {
+        "text": "Schneide die beiden Blätter entlang ihrer Außenlinien aus. Male auf jedes Blatt eine Mittellinie und einige seitliche Blattadern.",
+        "alt": "Zwei ausgeschnittene Papierblätter mit Adern",
+        "image": "/media/decor/fenster-blaetter-2.svg"
+      },
+      {
+        "text": "Befestige jedes Blatt mit zwei kleinen Klebestreifen an der Scheibe. Prüfe das Klebeband zuerst an einer unauffälligen Stelle und halte Griffe und Öffnungen frei.",
+        "alt": "Zwei Blätter mit kleinen Klebestreifen auf einer Fensterscheibe",
+        "image": "/media/decor/fenster-blaetter-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasster Text und selbst erstellte SVG-Schemata; keine Fotos."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-21",
+      "scope": "Eigene Texte und SVG-Bildfolge auf Materialbezug, dargestellte Zwischenstände und Reihenfolge redaktionell durchgesehen. Nicht praktisch gebastelt und nicht unabhängig geprüft."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/fenster-blaetter-3.svg"
+    }
+  },
+  {
+    "id": "oster-ei-papier",
+    "title": "Gestreiftes Osterei aus Papier",
+    "category": "Ostern",
+    "minutes": 25,
+    "difficulty": "einfach",
+    "description": "Ein flaches Ei aus Karton bekommt bunte Papierstreifen. Überstehendes Papier wird erst nach dem Kleben abgeschnitten.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Karton, mindestens 12 × 16 cm"
+      },
+      {
+        "amount": 6,
+        "unit": "Stück",
+        "name": "Bunte Papierstreifen, je etwa 2 × 14 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Zeichne ein etwa 10 cm breites und 14 cm hohes Ei auf den Karton. Schneide es aus; die obere Rundung darf schmaler sein als die untere.",
+        "alt": "Ausgeschnittene Ei-Form aus Karton",
+        "image": "/media/decor/oster-ei-papier-1.svg"
+      },
+      {
+        "text": "Klebe die Papierstreifen waagerecht quer über das Ei. Die Enden stehen links und rechts über. Lass den Kleber nach Packungsangabe trocknen.",
+        "alt": "Waagerechte Streifen stehen über den Ei-Rand hinaus",
+        "image": "/media/decor/oster-ei-papier-2.svg"
+      },
+      {
+        "text": "Drehe das Ei um. Schneide alle überstehenden Streifen entlang der Kartonkante ab. Drehe es wieder auf die bunte Vorderseite und lege es als Dekoration auf den Tisch.",
+        "alt": "Fertiges Ei mit bündig abgeschnittenen bunten Streifen",
+        "image": "/media/decor/oster-ei-papier-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasster Text und selbst erstellte SVG-Schemata; keine Fotos."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-21",
+      "scope": "Eigene Texte und SVG-Bildfolge auf Materialbezug, dargestellte Zwischenstände und Reihenfolge redaktionell durchgesehen. Nicht praktisch gebastelt und nicht unabhängig geprüft."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/oster-ei-papier-3.svg"
+    }
+  },
+  {
+    "id": "stern-zwei-dreiecke",
+    "title": "Papierstern aus zwei Dreiecken",
+    "category": "Weihnachten",
+    "minutes": 20,
+    "difficulty": "einfach",
+    "description": "Zwei gleich große Dreiecke ergeben einen flachen sechszackigen Stern. Der Stern liegt als Dekoration auf dem Tisch.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bogen festes farbiges Papier"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift und Lineal"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Zeichne zwei gleich große Dreiecke. Eine passende Größe ist 12 cm Grundlinie und ungefähr 10,4 cm Höhe. Markiere die Spitze jeweils über der Mitte der Grundlinie.",
+        "alt": "Zwei gleich große Dreiecke mit mittiger Spitze",
+        "image": "/media/decor/stern-zwei-dreiecke-1.svg"
+      },
+      {
+        "text": "Schneide beide Dreiecke aus. Lege eines mit der Spitze nach oben hin. Drehe das andere so, dass seine Spitze nach unten zeigt, und lege es mittig darüber.",
+        "alt": "Zwei überlagerte Dreiecke, eine Spitze oben und eine unten",
+        "image": "/media/decor/stern-zwei-dreiecke-2.svg"
+      },
+      {
+        "text": "Hebe das obere Dreieck kurz ab und trage Kleber nur auf die gemeinsame Mitte auf. Lege es wieder auf, drücke die Mitte fest und lass den Stern flach trocknen.",
+        "alt": "Sechszackiger Stern mit Klebefläche in der Mitte",
+        "image": "/media/decor/stern-zwei-dreiecke-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasster Text und selbst erstellte SVG-Schemata; keine Fotos."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-21",
+      "scope": "Eigene Texte und SVG-Bildfolge auf Materialbezug, dargestellte Zwischenstände und Reihenfolge redaktionell durchgesehen. Nicht praktisch gebastelt und nicht unabhängig geprüft."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/stern-zwei-dreiecke-3.svg"
+    }
+  },
+  {
+    "id": "geburtstags-wimpel",
+    "title": "Kleine Geburtstags-Wimpelkette",
+    "category": "Geburtstage",
+    "minutes": 30,
+    "difficulty": "einfach",
+    "description": "Vier Wimpel mit umgelegter Oberkante hängen an einer Schnur. Die Kette wird nur dekorativ und außer Reichweite kleiner Kinder befestigt.",
+    "materials": [
+      {
+        "amount": 4,
+        "unit": "Stück",
+        "name": "Papierstücke, je etwa 10 × 15 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schnur, 100 cm lang"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift und Lineal"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      },
+      {
+        "amount": 2,
+        "unit": "Stück",
+        "name": "Ablösbare Klebestreifen zur Befestigung"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Zeichne auf jedes Papierstück ein Dreieck mit der Spitze nach unten. Lass oberhalb der 10 cm breiten Grundlinie eine rechteckige Klebelasche von 2 cm Höhe stehen.",
+        "alt": "Dreieck mit rechteckiger Lasche oberhalb der Grundlinie",
+        "image": "/media/decor/geburtstags-wimpel-1.svg"
+      },
+      {
+        "text": "Schneide alle vier Formen einschließlich ihrer Laschen aus. Falte jede Lasche an der Grundlinie nach hinten.",
+        "alt": "Vier Wimpel mit umgefalteter Oberkante",
+        "image": "/media/decor/geburtstags-wimpel-2.svg"
+      },
+      {
+        "text": "Lege die Schnur unter die vier umgeklappten Laschen. Lass zwischen den Wimpeln etwas Abstand. Bestreiche jede Lasche mit Kleber, klappe sie um die Schnur und drücke sie fest.",
+        "alt": "Schnur läuft durch die geklebten Laschen aller vier Wimpel",
+        "image": "/media/decor/geburtstags-wimpel-3.svg"
+      },
+      {
+        "text": "Lass den Kleber trocknen. Befestige die Schnurenden mit ablösbarem Band an einer geeigneten Fläche. Halte die Kette von Laufwegen, Kerzen und kleinen Kindern fern.",
+        "alt": "Wimpelkette an beiden Enden befestigt",
+        "image": "/media/decor/geburtstags-wimpel-4.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasster Text und selbst erstellte SVG-Schemata; keine Fotos."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-21",
+      "scope": "Eigene Texte und SVG-Bildfolge auf Materialbezug, dargestellte Zwischenstände und Reihenfolge redaktionell durchgesehen. Nicht praktisch gebastelt und nicht unabhängig geprüft."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/geburtstags-wimpel-4.svg"
+    }
+  },
+  {
+    "id": "herbst-schale",
+    "title": "Herbstschale mit trockenen Blättern",
+    "category": "Jahreszeiten",
+    "minutes": 10,
+    "difficulty": "einfach",
+    "description": "Eine flache Schale mit trockenen Blättern und wenigen Steinen. Alle Materialien bleiben lose und lassen sich wieder entfernen.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Flache standfeste Schale"
+      },
+      {
+        "amount": 5,
+        "unit": "Stück",
+        "name": "Saubere, vollständig trockene Herbstblätter"
+      },
+      {
+        "amount": 3,
+        "unit": "Stück",
+        "name": "Saubere glatte Steine"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Stelle die leere Schale auf eine ebene Fläche. Prüfe die Blätter: Verwende nur trockene, saubere Blätter ohne sichtbaren Schimmel.",
+        "alt": "Leere flache Schale, daneben trockene Blätter",
+        "image": "/media/decor/herbst-schale-1.svg"
+      },
+      {
+        "text": "Lege die fünf Blätter locker fächerförmig in die Schale. Die Stiele zeigen ungefähr zur Mitte und die Blattspitzen nach außen.",
+        "alt": "Fünf locker in der Schale angeordnete Blätter",
+        "image": "/media/decor/herbst-schale-2.svg"
+      },
+      {
+        "text": "Lege die drei Steine mit Abstand auf die Blätter, damit diese nicht so leicht verrutschen. Stelle keine Kerze dazu. Stelle die Schale außer Reichweite von kleinen Kindern auf.",
+        "alt": "Fertige Herbstschale mit fünf Blättern und drei Steinen, ohne Kerze",
+        "image": "/media/decor/herbst-schale-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasster Text und selbst erstellte SVG-Schemata; keine Fotos."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-21",
+      "scope": "Eigene Texte und SVG-Bildfolge auf Materialbezug, dargestellte Zwischenstände und Reihenfolge redaktionell durchgesehen. Nicht praktisch gebastelt und nicht unabhängig geprüft."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/herbst-schale-3.svg"
+    }
+  },
+  {
+    "id": "haengebluete-rosette",
+    "title": "Hängeblüte aus zwei Papierfächern",
+    "category": "Papierdeko",
+    "minutes": 30,
+    "difficulty": "mittel",
+    "description": "Eine leichte runde Papierblüte hängt an einem kurzen Band. Zwei Halbkreisfächer werden zu einer Rosette verbunden.",
+    "materials": [
+      {
+        "amount": 2,
+        "unit": "Stück",
+        "name": "Buntes Papier, je 12 × 24 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Stumpfer Bleistift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebeband, 4 cm breit und 6 cm lang"
+      },
+      {
+        "amount": 30,
+        "unit": "cm",
+        "name": "Geschenkband"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Gelber Papierkreis, 3 cm Durchmesser"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege beide Papierstücke quer. Markiere mit Lineal und Bleistift an den langen Seiten alle 2 cm. Falte jedes Blatt abwechselnd nach vorn und hinten zu einem 2 cm breiten Faltenpaket.",
+        "alt": "Zwei Papierstreifen mit parallelen Zwei-Zentimeter-Faltlinien",
+        "image": "/media/decor/haengebluete-rosette-1.svg"
+      },
+      {
+        "text": "Falte jedes Paket in seiner Längsmitte zusammen: Aus 12 cm Länge werden 6 cm. Klebe die beiden inneren Kanten jedes geknickten Pakets zusammen. Öffne so zwei Halbkreisfächer und klebe deren freie Seitenkanten zu einem Kreis aneinander.",
+        "alt": "Zwei Halbkreisfächer werden an ihren freien Seiten zum Kreis verbunden",
+        "image": "/media/decor/haengebluete-rosette-2.svg"
+      },
+      {
+        "text": "Klebe den gelben Kreis vorn auf die Mitte. Lege das Geschenkband als Schlaufe und befestige beide Enden hinten am oberen Blütenrand unter dem Klebeband. Lass alle Klebestellen nach Packungsangabe ruhen. Hänge die leichte Blüte nur an einen vorhandenen Haken in bequemer Greifhöhe, fern von Laufwegen und Kindern; nicht auf einen Stuhl steigen.",
+        "alt": "Runde Papierrosette mit gelber Mitte und hinten befestigter kurzer Aufhängung",
+        "image": "/media/decor/haengebluete-rosette-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/haengebluete-rosette-3.svg"
+    }
+  },
+  {
+    "id": "schachtel-farbband",
+    "title": "Aufbewahrungsbox mit Streifen-Deckel",
+    "category": "Ordnung & Wohnen",
+    "minutes": 20,
+    "difficulty": "einfach",
+    "description": "Ein vorhandener Pappkarton erhält einen gestreiften Deckel und ein gut lesbares Etikett. Die Box bleibt ohne Umbau nutzbar.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Leere saubere Pappschachtel mit abnehmbarem Deckel, etwa 20 × 12 cm"
+      },
+      {
+        "amount": 3,
+        "unit": "Stück",
+        "name": "Papierstreifen, je 2 × 10 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Kartonetikett, 4 × 7 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Dicker Stift"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Nimm den Deckel ab und lege ihn mit der Oberseite nach oben hin. Lege drei Papierstreifen parallel auf die Deckelmitte. Lass zu allen Außenkanten mindestens 1 cm frei, damit keine Kante verklebt.",
+        "alt": "Abgenommener Deckel mit drei lose angeordneten Papierstreifen",
+        "image": "/media/decor/schachtel-farbband-1.svg"
+      },
+      {
+        "text": "Bestreiche die Streifenrückseiten mit dem Klebestift. Drücke die drei Streifen auf den Deckel. Beschrifte das Kartonetikett mit dem Stift, etwa mit „Briefe“, und klebe es rechts neben die Streifen.",
+        "alt": "Drei aufgeklebte Streifen und ein beschriftetes Etikett auf dem Deckel",
+        "image": "/media/decor/schachtel-farbband-2.svg"
+      },
+      {
+        "text": "Lass den Deckel offen nach Kleberangabe trocknen. Setze ihn dann wieder lose auf die Box und prüfe, ob er sich leicht abheben lässt. Nutze die Schachtel für trockene, leichte Dinge, nicht für Lebensmittel.",
+        "alt": "Fertige geschlossene Pappbox mit Streifendekor und Briefe-Etikett",
+        "image": "/media/decor/schachtel-farbband-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/schachtel-farbband-3.svg"
+    }
+  },
+  {
+    "id": "filzuntersetzer-rundkante",
+    "title": "Filzuntersetzer mit runden Ecken",
+    "category": "Textiles Basteln",
+    "minutes": 20,
+    "difficulty": "einfach",
+    "description": "Ein einzelnes Stück dicker Filz wird ohne Nähen oder Kleben zum schlichten Untersetzer. Die Ecken sind weich gerundet.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bastelfilz, 3 mm dick, mindestens 12 × 12 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Papierschablone, 12 × 12 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift oder heller Stoffstift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere für Filz"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege die Papierschablone vor dich. Markiere an jeder Ecke auf beiden angrenzenden Seiten je 2 cm Abstand. Verbinde die beiden Punkte jeder Ecke mit einem weichen Bogen. Schneide die vier Papierecken entlang der Bögen ab.",
+        "alt": "KI-generierte Fotodarstellung: dieselbe weiße Papierschablone hat vier gleichmäßig rund abgeschnittene Ecken; vier kleine Papierecken liegen getrennt davor.",
+        "image": "/media/decor/filzuntersetzer-rundkante-01-template-1440.jpg"
+      },
+      {
+        "text": "Lege die Schablone auf den flachen Filz. Halte sie mit einer Hand ruhig und zeichne ihren Rand mit dem Stift nach. Schneide den Filz langsam entlang der Linie aus; halte die freie Hand außerhalb der Schneidrichtung.",
+        "alt": "KI-generierte Fotodarstellung: der abgerundete Umriss ist auf denselben dunkel-türkisen Filz gezeichnet; eine Stoffschere schneidet am unteren rechten Rand, die freie Hand bleibt außerhalb der Schneidrichtung.",
+        "image": "/media/decor/filzuntersetzer-rundkante-02-cutting-1440.jpg"
+      },
+      {
+        "text": "Lege den Untersetzer flach auf den Tisch und entferne lose Filzfasern. Prüfe mit einem leeren, breiten Becher, ob er ruhig steht. Nur für trockene Becher verwenden; kein Topfuntersetzer und kein geprüfter Hitze- oder Oberflächenschutz.",
+        "alt": "KI-generierte Fotodarstellung: ein leerer breiter Becher steht ruhig auf dem fertigen dunkel-türkisen Filzuntersetzer mit vier runden Ecken; daneben liegen Schablone, Werkzeuge und der zusammenhängende Restfilzrahmen.",
+        "image": "/media/decor/filzuntersetzer-rundkante-03-final-1440.jpg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Eigener Anleitungstext für Mein Alltag. Fotorealistische KI-generierte Bildfolge, erzeugt mit OpenAI gpt-image-2-medium über das freigegebene Entwicklungswerkzeug; keine aufgenommenen Fotos und kein Nachweis praktischer Durchführung.",
+      "mediaOrigin": "ai-generated",
+      "copyrightStatus": "Kein Nachweis exklusiver Urheberrechte an KI-Ausgaben; keine CC-Lizenz oder Drittanbieter-Fotolizenz behauptet."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-11-17",
+      "scope": "Eigener Anleitungstext, Materialien und Maße unverändert. Vier tatsächlich generierte Originalbilder einzeln auf Materialzahl, Schablonengeometrie, sicheren Schnittweg, Reihenfolge und Serienkontinuität geprüft. Keine praktische Durchführung oder unabhängige Fachprüfung; Hitze- und Oberflächenschutz bleiben ausdrücklich unbestätigt."
+    },
+    "rating": null,
+    "media": {
+      "type": "ai-generated-photo",
+      "cover": "/media/decor/filzuntersetzer-rundkante-03-final-1440.jpg",
+      "coverAlt": "KI-generierte Fotodarstellung: ein leerer breiter Becher steht ruhig auf dem fertigen dunkel-türkisen Filzuntersetzer mit vier runden Ecken; daneben liegen Schablone, Werkzeuge und der zusammenhängende Restfilzrahmen.",
+      "frames": [
+        {
+          "role": "materials",
+          "image": "/media/decor/filzuntersetzer-rundkante-00-materials-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: ein dunkel-türkises Filzquadrat, eine weiße quadratische Papierschablone, Lineal, Bleistift und geschlossene Stoffschere liegen getrennt auf einem hellen Holztisch."
+        },
+        {
+          "role": "step-1-template",
+          "image": "/media/decor/filzuntersetzer-rundkante-01-template-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: dieselbe weiße Papierschablone hat vier gleichmäßig rund abgeschnittene Ecken; vier kleine Papierecken liegen getrennt davor.",
+          "stepNumber": 1
+        },
+        {
+          "role": "step-2-cutting",
+          "image": "/media/decor/filzuntersetzer-rundkante-02-cutting-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: der abgerundete Umriss ist auf denselben dunkel-türkisen Filz gezeichnet; eine Stoffschere schneidet am unteren rechten Rand, die freie Hand bleibt außerhalb der Schneidrichtung.",
+          "stepNumber": 2
+        },
+        {
+          "role": "step-3-final",
+          "image": "/media/decor/filzuntersetzer-rundkante-03-final-1440.jpg",
+          "alt": "KI-generierte Fotodarstellung: ein leerer breiter Becher steht ruhig auf dem fertigen dunkel-türkisen Filzuntersetzer mit vier runden Ecken; daneben liegen Schablone, Werkzeuge und der zusammenhängende Restfilzrahmen.",
+          "stepNumber": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "winterkarte-huegel",
+    "title": "Wintergruß mit gerissenen Schneehügeln",
+    "category": "Grußkarten",
+    "minutes": 25,
+    "difficulty": "einfach",
+    "description": "Eine blaue Klappkarte bekommt zwei gerissene Schneehügel und einen persönlichen Wintergruß. Die Papierteile werden nicht fein ausgeschnitten.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "A5-Karton, 14,8 × 21 cm, blau"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Weißes Papier, 10 × 14 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Dunkler dicker Stift"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Falte den blauen A5-Karton in der Mitte der langen Seite zu einer A6-Klappkarte. Lege die geschlossene Karte mit der Faltkante links hin. Reiße das weiße Papier quer in zwei ungefähr 5 cm hohe Streifen mit welliger Oberkante.",
+        "alt": "Gefaltete blaue Karte neben zwei weißen Papierstreifen mit gerissenen Wellenkanten",
+        "image": "/media/decor/winterkarte-huegel-1.svg"
+      },
+      {
+        "text": "Lege die weißen Streifen unten auf die Vorderseite: zuerst den hinteren, darüber etwas tiefer den vorderen Hügel. Reiße überstehende Enden passend ab und klebe beide Streifen auf. Die Karte darf nicht über die Faltkante verklebt werden.",
+        "alt": "Zwei überlappende weiße Schneehügel auf der unteren Kartenvorderseite",
+        "image": "/media/decor/winterkarte-huegel-2.svg"
+      },
+      {
+        "text": "Schreibe mit dem dunklen Stift „Wintergruß“ oben auf die blaue Fläche und einen persönlichen Satz in die Karte. Lass sie offen nach Packungsangabe trocknen, bevor du sie schließt oder verschenkst.",
+        "alt": "Fertige blaue Winterkarte mit Schneehügeln und dunklem Gruß",
+        "image": "/media/decor/winterkarte-huegel-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/winterkarte-huegel-3.svg"
+    }
+  },
+  {
+    "id": "papier-webquadrat",
+    "title": "Kleines Webquadrat aus Papier",
+    "category": "Papierdeko",
+    "minutes": 35,
+    "difficulty": "mittel",
+    "description": "Zwölf breite Papierstreifen ergeben ein kleines zweifarbiges Webstück mit offenem Rand. Das Schachmuster entsteht durch Über-und-Unter-Weben.",
+    "materials": [
+      {
+        "amount": 6,
+        "unit": "Stück",
+        "name": "Papierstreifen in warmen Farben, je 2 × 16 cm"
+      },
+      {
+        "amount": 6,
+        "unit": "Stück",
+        "name": "Papierstreifen in Grün, je 2 × 16 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege die sechs warmfarbigen Streifen senkrecht nebeneinander, ohne Abstand. Richte mit dem Lineal ihre oberen Enden aus. Die Fläche ist 12 cm breit. Lege den ersten grünen Streifen quer ein: abwechselnd über und unter einen Längsstreifen.",
+        "alt": "Sechs senkrechte Streifen und ein grün quer eingeflochtener Streifen",
+        "image": "/media/decor/papier-webquadrat-1.svg"
+      },
+      {
+        "text": "Webe die restlichen fünf grünen Streifen daneben ein. Beginne die zweite Reihe unter dem ersten Längsstreifen und wechsle den Anfang danach in jeder Reihe. Schiebe die Querstreifen vorsichtig dicht zusammen; in der Mitte entsteht ein 12 × 12 cm großes Schachmuster.",
+        "alt": "Schachmuster aus sechs Längs- und sechs Querstreifen",
+        "image": "/media/decor/papier-webquadrat-2.svg"
+      },
+      {
+        "text": "Richte das Quadrat aus. Klebe die zwölf überstehenden Streifenenden jeder Richtung jeweils am äußersten kreuzenden Streifen fest. Lass die Arbeit flach nach Kleberangabe trocknen. Die Enden bleiben als kurzer Rand stehen. Nur als trockene Tischdekoration nutzen, nicht unter heiße oder nasse Gefäße legen.",
+        "alt": "Fertiges Papier-Webquadrat mit kurzen überstehenden Randenden",
+        "image": "/media/decor/papier-webquadrat-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/papier-webquadrat-3.svg"
+    }
+  },
+  {
+    "id": "wollbuchstabe-el",
+    "title": "Wollbuchstabe L zum Anlehnen",
+    "category": "Textiles Basteln",
+    "minutes": 35,
+    "difficulty": "einfach",
+    "description": "Ein gut schneidbares Papp-L wird mit dicker Wolle umwickelt und auf einem niedrigen Regal angelehnt. Es braucht keine Nadel.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Dünne Pappe, 15 × 20 cm, mit normaler Schere schneidbar"
+      },
+      {
+        "amount": 6,
+        "unit": "m",
+        "name": "Dicke Wolle, bei Bedarf Rest aufheben"
+      },
+      {
+        "amount": 4,
+        "unit": "Stück",
+        "name": "Klebebandstreifen, je 5 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Zeichne mit Lineal und Bleistift ein großes L auf die Pappe: 18 cm hoch und 13 cm breit, beide Balken 4 cm breit. Schneide die Form mit der Schere aus. Keine dicke Versandpappe und kein Messer verwenden.",
+        "alt": "Ausgeschnittenes großes L mit zwei vier Zentimeter breiten Pappbalken",
+        "image": "/media/decor/wollbuchstabe-el-1.svg"
+      },
+      {
+        "text": "Befestige den Wollanfang hinten am oberen Ende mit einem Klebestreifen. Wickle die Wolle locker quer um den senkrechten Balken, Reihe neben Reihe bis zur Ecke. Schneide den Faden ab und klebe das Ende hinten fest.",
+        "alt": "Senkrechter Balken des L mit quer gewickelter Wolle",
+        "image": "/media/decor/wollbuchstabe-el-2.svg"
+      },
+      {
+        "text": "Setze die restliche Wolle hinten an der linken Seite des unteren Balkens mit einem Klebestreifen an. Umwickle den waagerechten Balken bis rechts außen, auch über die Ecke hinweg. Schneide ab und sichere das Ende hinten mit dem letzten Streifen. Lehne das fertige L auf einem niedrigen Regal an eine Rückwand; es ist nicht freistehend und kein Spielzeug.",
+        "alt": "Vollständig umwickeltes L an einer Regalrückwand, ohne lose Wollenden",
+        "image": "/media/decor/wollbuchstabe-el-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/wollbuchstabe-el-3.svg"
+    }
+  },
+  {
+    "id": "foto-leporello",
+    "title": "Vier Bilder im Foto-Leporello",
+    "category": "Erinnerungen",
+    "minutes": 25,
+    "difficulty": "einfach",
+    "description": "Vier eigene Fotos oder Zeichnungen bekommen einen zusammenhängenden Kartonständer mit Ziehharmonikafalten. Zusammengelegt passt er in eine Schublade.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Kartonstreifen, 10 × 40 cm"
+      },
+      {
+        "amount": 4,
+        "unit": "Stück",
+        "name": "Eigene Papierfotos oder eigene Zeichnungen, je 7 × 8 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege den Kartonstreifen quer hin. Markiere mit Bleistift und Lineal bei 10, 20 und 30 cm je eine senkrechte Faltlinie. Falte dort abwechselnd nach vorn, nach hinten und wieder nach vorn. Du erhältst vier gleich breite Felder.",
+        "alt": "Vier gleich breite Kartonfelder mit abwechselnden Faltlinien",
+        "image": "/media/decor/foto-leporello-1.svg"
+      },
+      {
+        "text": "Öffne den Streifen flach. Lege auf jedes Feld ein eigenes Foto oder eine eigene Zeichnung, jeweils mit etwas Abstand zu den Falten. Prüfe die Reihenfolge von links nach rechts und klebe die vier Bilder fest.",
+        "alt": "Vier eigene Bilder auf dem flach geöffneten Kartonstreifen",
+        "image": "/media/decor/foto-leporello-2.svg"
+      },
+      {
+        "text": "Lass den Streifen flach nach Kleberangabe trocknen. Falte ihn danach locker als Ziehharmonika auf und stelle alle vier unteren Kanten auf eine ebene Regalfläche. Die Falten bleiben leicht geöffnet; wenn der Streifen kippt, zeige ihn lieber flach liegend.",
+        "alt": "Fertiger Foto-Leporello mit vier Bildern in leicht geöffneter Zickzackstellung",
+        "image": "/media/decor/foto-leporello-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/foto-leporello-3.svg"
+    }
+  },
+  {
+    "id": "stofftuch-geschenk",
+    "title": "Geschenk im wiederverwendbaren Tuch",
+    "category": "Geschenke",
+    "minutes": 15,
+    "difficulty": "einfach",
+    "description": "Ein kleines unzerbrechliches Geschenk wird in ein Baumwolltuch eingeschlagen. Das Tuch lässt sich danach wiederverwenden.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Sauberes quadratisches Baumwolltuch, 60 × 60 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Leichte geschlossene Geschenkschachtel, höchstens 15 × 10 × 5 cm"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege das Tuch als Raute flach hin und stelle die geschlossene Schachtel mittig darauf. Eine Ecke des Tuchs zeigt zu dir. Verwende nur ein leichtes, unzerbrechliches Geschenk.",
+        "alt": "Quadratisches Tuch als Raute mit kleiner Schachtel in der Mitte",
+        "image": "/media/decor/stofftuch-geschenk-1.svg"
+      },
+      {
+        "text": "Lege die untere Tuchecke über die Schachtel und schiebe ihre Spitze locker unter die obere Schachtelkante. Klappe die gegenüberliegende Tuchecke darüber. Glätte den Stoff, ohne die Schachtel zusammenzudrücken.",
+        "alt": "Untere und obere Tuchecke über der Schachtel, seitliche Ecken noch frei",
+        "image": "/media/decor/stofftuch-geschenk-2.svg"
+      },
+      {
+        "text": "Nimm die linke und rechte Tuchecke über der Schachtel zusammen. Kreuze sie, führe ein Ende unter dem anderen hindurch und ziehe behutsam an. Wiederhole das Kreuzen und Durchführen für einen zweiten Knoten. Ist das Tuch zu kurz, verwende ein größeres. Zum Tragen immer unter die Schachtel greifen, nicht am Knoten anheben.",
+        "alt": "Fertiges in Stoff eingeschlagenes Geschenk mit doppeltem Knoten oben",
+        "image": "/media/decor/stofftuch-geschenk-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/stofftuch-geschenk-3.svg"
+    }
+  },
+  {
+    "id": "serviettenring-pappband",
+    "title": "Serviettenring mit breitem Farbrand",
+    "category": "Tischdeko",
+    "minutes": 20,
+    "difficulty": "einfach",
+    "description": "Ein breiter Kartonstreifen wird zum Ring für eine Stoffserviette. Der Ring wird nicht geknickt und die Serviette bleibt locker.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Flexibler Kartonstreifen, 5 × 18 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Buntpapierstreifen, 2 × 18 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebeband, 5 cm lang"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Stoffserviette"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege den Kartonstreifen waagerecht hin. Klebe den schmaleren Buntpapierstreifen mittig der Länge nach darauf. Oben und unten bleibt je ein gleich breiter Kartonrand frei. Lass die Klebung nach Packungsangabe trocknen.",
+        "alt": "Langer Kartonstreifen mit mittigem schmalerem Farbband",
+        "image": "/media/decor/serviettenring-pappband-1.svg"
+      },
+      {
+        "text": "Biege den verzierten Streifen mit der Farbseite nach außen zu einem Ring. Lass seine kurzen Enden etwa 2 cm überlappen und sichere die Überlappung außen mit dem Klebeband. Drücke das Band glatt; keine Büroklammer verwenden.",
+        "alt": "Gebogener Kartonring mit zwei Zentimeter überlappenden Enden",
+        "image": "/media/decor/serviettenring-pappband-2.svg"
+      },
+      {
+        "text": "Falte die Stoffserviette locker zu einem schmalen Rechteck und schiebe ein Ende durch den Ring. Ziehe nur so weit, dass die Serviette nicht gequetscht wird. Der Ring ist nicht waschbar; nimm ihn vor dem Benutzen der Serviette ab.",
+        "alt": "Fertiger Serviettenring um eine locker gefaltete Stoffserviette",
+        "image": "/media/decor/serviettenring-pappband-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/serviettenring-pappband-3.svg"
+    }
+  },
+  {
+    "id": "notizbrett-waescheklammer",
+    "title": "Kleines Notizbrett mit Holzklammer",
+    "category": "Ordnung & Wohnen",
+    "minutes": 15,
+    "difficulty": "einfach",
+    "description": "Eine Holzklammer hält einen einzelnen gut lesbaren Notizzettel auf einer Pappunterlage. Das Brett bleibt auf einer niedrigen Fläche.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Feste Pappe, 15 × 20 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Holzwäscheklammer, etwa 7 cm lang"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Doppelseitiges Bastelklebepad, passend für 1 × 4 cm Fläche"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Notizzettel, etwa 8 × 8 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Dicker Stift"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege die feste Pappe hochkant hin. Halte die Wäscheklammer oben mittig darauf: Ihr drückbares Griffende zeigt nach oben, die öffnende Klemmseite nach unten. Prüfe durch Drücken, dass du den Griff gut erreichst.",
+        "alt": "Holzwäscheklammer liegt oben mittig auf einer Pappe, Klemmöffnung unten",
+        "image": "/media/decor/notizbrett-waescheklammer-1.svg"
+      },
+      {
+        "text": "Setze das doppelseitige Bastelklebepad auf die flache Rückseite der Klammer. Ziehe die zweite Schutzfolie ab und drücke die Klammer oben mittig auf die Pappe. Beachte die auf der Packung angegebene Wartezeit, bevor du die Klammer belastest.",
+        "alt": "Klebepad auf der flachen Klammer-Rückseite vor dem Andrücken",
+        "image": "/media/decor/notizbrett-waescheklammer-2.svg"
+      },
+      {
+        "text": "Schreibe mit dem dicken Stift eine kurze Notiz auf den Zettel. Öffne die Klammer durch Drücken am oberen Griff und schiebe den Zettel unten hinein. Lehne das Brett niedrig an eine Regalrückwand oder lege es flach hin. Nur Papier einklemmen; nicht an der Klammer tragen.",
+        "alt": "Fertiges angelehntes Notizbrett mit eingeklemmtem beschriftetem Zettel",
+        "image": "/media/decor/notizbrett-waescheklammer-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/notizbrett-waescheklammer-3.svg"
+    }
+  },
+  {
+    "id": "haus-silhouette-stand",
+    "title": "Kleines Papierhaus mit Standfuß",
+    "category": "Papierdeko",
+    "minutes": 25,
+    "difficulty": "einfach",
+    "description": "Ein Haus aus einem Stück Karton steht auf einem nach hinten gefalteten breiten Fuß. Tür und Fenster werden nur aufgemalt.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Farbkarton, 15 × 25 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere"
+      },
+      {
+        "amount": 2,
+        "unit": "Stück",
+        "name": "Dicke Farbstifte"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege den Karton hochkant hin. Zeichne unten eine waagerechte Linie 5 cm über der unteren Kante: Das wird der Standfuß. Zeichne darüber ein 12 cm breites Haus mit 10 cm hohen Wänden und einem 6 cm hohen Spitzdach. Der Hausboden liegt auf der Linie.",
+        "alt": "Hausumriss mit Spitzdach über einem ungeteilten fünf Zentimeter hohen Fußstreifen",
+        "image": "/media/decor/haus-silhouette-stand-1.svg"
+      },
+      {
+        "text": "Schneide den Hausumriss oberhalb der Linie aus; lasse den unteren 5 cm hohen Kartonstreifen vollständig als Standfuß stehen. Male mit den Farbstiften eine Tür und zwei Fenster auf das Haus. Schneide keine Fensteröffnungen aus.",
+        "alt": "Ausgeschnittene Hausform mit aufgemalter Tür und zwei Fenstern, Fuß noch flach",
+        "image": "/media/decor/haus-silhouette-stand-2.svg"
+      },
+      {
+        "text": "Falte den ganzen unteren Streifen an der markierten Linie nach hinten, ungefähr rechtwinklig zum Haus. Stelle die breite Fußfläche auf ein ebenes Regal, ohne sie über den Rand ragen zu lassen. Wenn das Haus kippt, zeige es flach liegend.",
+        "alt": "Fertige stehende Haus-Silhouette mit nach hinten gefaltetem breitem Standfuß",
+        "image": "/media/decor/haus-silhouette-stand-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/haus-silhouette-stand-3.svg"
+    }
+  },
+  {
+    "id": "tuerschild-willkommen",
+    "title": "Willkommensschild mit gerissenem Rand",
+    "category": "Wohndeko",
+    "minutes": 20,
+    "difficulty": "einfach",
+    "description": "Ein gut lesbares leichtes Willkommensschild erhält einen weichen Papierrand. Es wird ohne Schnur und ohne Bohren befestigt.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Karton, 12 × 22 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Helles Papier, 10 × 20 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Dicker dunkler Stift"
+      },
+      {
+        "amount": 2,
+        "unit": "Stück",
+        "name": "Ablösbare Klebestreifen für die vorhandene Oberfläche"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Reiße vom hellen Papier an allen vier Seiten einen schmalen Rand ab, sodass es ungefähr 8 × 18 cm misst. Lege es mittig auf den Karton. Der Karton bleibt ringsum als farbiger Rahmen sichtbar.",
+        "alt": "Helles Papier mit gerissenem Rand liegt mittig auf farbigem Karton",
+        "image": "/media/decor/tuerschild-willkommen-1.svg"
+      },
+      {
+        "text": "Schreibe mit dem dicken Stift „Willkommen“ auf das helle Papier. Klebe das Papier mittig auf den Karton und streiche es von innen nach außen glatt. Lass den Kleber nach Packungsangabe trocknen.",
+        "alt": "Beschriftetes Willkommensschild mit umlaufendem Kartonrahmen",
+        "image": "/media/decor/tuerschild-willkommen-2.svg"
+      },
+      {
+        "text": "Prüfe die ablösbaren Klebestreifen zuerst an einer unauffälligen Stelle der Oberfläche und beachte ihre Packungsangabe. Befestige das leichte Schild mit je einem Streifen links und rechts hinten in bequemer Greifhöhe an einer geeigneten Innentür. Griffe und Sichtfenster frei lassen; nicht auf einen Stuhl steigen. Bei ungeeigneter Fläche das Schild lieber auf eine Kommode legen.",
+        "alt": "Fertiges Willkommensschild an einer Innentür, Griff daneben bleibt frei",
+        "image": "/media/decor/tuerschild-willkommen-3.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Anleitung und selbst gezeichnete SVG-Schemata; keine fremden Texte oder Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-26",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und beschriebene SVG-Zwischenstände im Quelltext aufeinander abgestimmt. Nur redaktioneller Entwurf; nicht praktisch gebastelt, keine unabhängige Fachprüfung. Gerenderte SVG-Sichtprüfung noch offen."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/tuerschild-willkommen-3.svg"
+    }
+  },
+  {
+    "id": "ma-deco02-papierkette",
+    "title": "Vier große Ringe als Papierkette",
+    "category": "Papierdeko",
+    "minutes": 15,
+    "difficulty": "einfach",
+    "description": "Vier breite Papierstreifen werden ineinander zu einer kurzen bunten Kette verbunden. Die fertige Kette liegt auf dem Tisch; sie wird nicht aufgehängt.",
+    "materials": [
+      {
+        "amount": 4,
+        "unit": "Stück",
+        "name": "Bunte Papierstreifen, je 4 × 25 cm, bereits zugeschnitten"
+      },
+      {
+        "amount": 4,
+        "unit": "Stück",
+        "name": "Transparentes Klebeband, je 4 cm lang und 2 cm breit, bereits abgetrennt"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege die vier Papierstreifen nebeneinander. Markiere auf jedem Streifen mit Lineal und Bleistift eine Linie 2 cm von einem kurzen Ende entfernt. Das ist die Überlappung.",
+        "alt": "Vier verschiedenfarbige Streifen, jeder 25 cm lang und 4 cm breit, mit einer 2-cm-Markierung am Ende",
+        "image": "/media/decor/ma-deco02-papierkette-1.svg"
+      },
+      {
+        "text": "Biege den ersten Streifen ohne Knick zum Ring. Lege das andere Ende bis zur Markierung darüber: Die Enden überlappen 2 cm. Klebe einen Bandstreifen außen quer über die Naht und drücke ihn glatt.",
+        "alt": "Erster geschlossener Papier-Ring; eine Vergrößerung zeigt die 2 cm breite Überlappung und das Klebeband über der Naht",
+        "image": "/media/decor/ma-deco02-papierkette-2.svg"
+      },
+      {
+        "text": "Führe den zweiten noch offenen Streifen durch den ersten Ring. Schließe auch ihn mit 2 cm Überlappung. Sichere seine Naht außen mit dem zweiten Klebestreifen.",
+        "alt": "Offener zweiter Papierstreifen durch den ersten Ring; ein Pfeil zeigt, wie seine Enden zusammenkommen",
+        "image": "/media/decor/ma-deco02-papierkette-3.svg"
+      },
+      {
+        "text": "Fädle den dritten Streifen durch den zweiten Ring und schließe ihn genauso. Fädle den vierten durch den dritten und schließe ihn mit dem letzten Klebestreifen. Lege die Kette auf eine trockene Tischfläche. Nicht um Hals oder Körper legen; von kleinen Kindern fernhalten.",
+        "alt": "Fertige Kette aus genau vier verbundenen großen Papier-Ringen, flach als Tischdekoration ausgelegt",
+        "image": "/media/decor/ma-deco02-papierkette-4.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Texte und selbst erstellte SVG-Beispielzeichnungen; keine Fotos oder fremden Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-27",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und gezeichnete Zwischenstände aufeinander abgestimmt. Nicht praktisch gebastelt; keine unabhängige Fachprüfung. Schema- und Quelltextprüfung ersetzen keine gerenderte Sichtprüfung."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/ma-deco02-papierkette-4.svg"
+    }
+  },
+  {
+    "id": "ma-deco02-wollquaste",
+    "title": "Große Wollquaste als Liegedeko",
+    "category": "Textiles Basteln",
+    "minutes": 25,
+    "difficulty": "einfach",
+    "description": "Aus dicker Wolle entsteht eine etwa 15 cm lange Quaste mit gebundenem Kopf und offenen Fransen. Sie bleibt als Dekoration flach liegen.",
+    "materials": [
+      {
+        "amount": 8,
+        "unit": "m",
+        "name": "Dicke Wolle, etwa 4 mm stark; Reserve wird nicht mitverarbeitet"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Feste Pappkarte, 10 × 15 cm, bereits zugeschnitten"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Schere für Wolle"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Miss mit dem Lineal einen 30 cm langen und einen 40 cm langen Wollfaden ab und schneide sie ab. Lege beide beiseite. Wickle die übrige Wolle 20-mal um die 15 cm hohe Pappkarte, von oben nach unten und hinten zurück. Schneide den Arbeitsfaden unten ab. Halte die freie Hand außerhalb der Schneidrichtung.",
+        "alt": "Zwanzig Wicklungen über die 15 cm hohe Pappkarte; die separaten Fäden von 30 cm und 40 cm liegen daneben",
+        "image": "/media/decor/ma-deco02-wollquaste-1.svg"
+      },
+      {
+        "text": "Schiebe den 30-cm-Faden oben zwischen Pappe und Wicklungen hindurch. Binde alle oberen Schlaufen mit zwei aufeinanderfolgenden Knoten zusammen. Schiebe das gebundene Bündel vorsichtig von der Pappe. Die unteren Schlaufen bleiben geschlossen.",
+        "alt": "Oben zusammengebundenes Wollbündel wird von der Pappkarte geschoben; unten sind noch geschlossene Schlaufen",
+        "image": "/media/decor/ma-deco02-wollquaste-2.svg"
+      },
+      {
+        "text": "Lege das Bündel flach hin. Schneide nur die unteren Schlaufen auf, nicht den oberen Bindefaden. Arbeite langsam und schneide von der freien Hand weg. Streiche die nun offenen Fransen mit den Fingern nach unten.",
+        "alt": "Schere öffnet die unteren Schlaufen; rechts daneben ist das Bündel mit offenen Fransen gezeigt",
+        "image": "/media/decor/ma-deco02-wollquaste-3.svg"
+      },
+      {
+        "text": "Lege den 40-cm-Faden etwa 2 cm unter dem oberen Knoten um das Bündel. Wickle ihn zweimal herum und schließe ihn hinten mit zwei aufeinanderfolgenden Knoten. Lege alle Fadenenden zu den Fransen. Kürze nur überstehende Enden bündig. Räume Wollreste weg und lege die Quaste flach hin. Kein Spielzeug; von kleinen Kindern und Haustieren fernhalten.",
+        "alt": "Fertige Wollquaste mit zweimal umwickeltem Hals 2 cm unter dem oberen Knoten und geraden offenen Fransen",
+        "image": "/media/decor/ma-deco02-wollquaste-4.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Texte und selbst erstellte SVG-Beispielzeichnungen; keine Fotos oder fremden Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-27",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und gezeichnete Zwischenstände aufeinander abgestimmt. Nicht praktisch gebastelt; keine unabhängige Fachprüfung. Schema- und Quelltextprüfung ersetzen keine gerenderte Sichtprüfung."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/ma-deco02-wollquaste-4.svg"
+    }
+  },
+  {
+    "id": "ma-deco02-wellen-frottage",
+    "title": "Wellenbild mit Wachsmalstiften",
+    "category": "Basteln",
+    "minutes": 15,
+    "difficulty": "einfach",
+    "description": "Die Rippen einer offenen Wellpappe werden durch dünnes Papier sichtbar gerieben. Drei breite Farbbänder bilden ein einfaches Struktur-Bild ohne Kleber.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Offene einwellige Bastel-Wellpappe, A5 (14,8 × 21 cm), mit freiliegenden Rippen auf einer Seite"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Dünnes weißes Zeichenpapier, A5 (14,8 × 21 cm), etwa 80 g/m²"
+      },
+      {
+        "amount": 3,
+        "unit": "Stück",
+        "name": "Dicke Wachsmalblöcke ohne Papierhülle, in Blau, Grün und Orange"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege die Wellpappe quer auf eine ebene Tischfläche. Die offenen Rippen zeigen nach oben und laufen senkrecht. Lege das weiße Papier bündig darüber. Halte beide Lagen am linken Rand fest.",
+        "alt": "A5-Papier wird auf die offene, senkrecht gerippte A5-Wellpappe im Querformat gelegt",
+        "image": "/media/decor/ma-deco02-wellen-frottage-1.svg"
+      },
+      {
+        "text": "Halte den blauen Wachsmalblock flach auf seiner breiten Seite. Reibe leicht von links nach rechts über das obere Drittel des Papiers. Die Rippen zeichnen sich als senkrechte blaue Linien ab. Halte das Papier dabei am unbemalten Rand fest.",
+        "alt": "Breit aufgelegter blauer Wachsmalblock wird waagerecht über das obere Drittel bewegt; senkrechte blaue Rippen werden sichtbar",
+        "image": "/media/decor/ma-deco02-wellen-frottage-2.svg"
+      },
+      {
+        "text": "Reibe auf dieselbe Weise mit Grün über das mittlere Drittel und mit Orange über das untere Drittel. Halte die drei Farbbänder ungefähr gleich hoch. Verrutscht das Papier, richte es vor dem Weiterreiben wieder bündig aus.",
+        "alt": "Papier liegt noch auf der Wellpappe und zeigt drei breite geriebene Bänder in Blau, Grün und Orange",
+        "image": "/media/decor/ma-deco02-wellen-frottage-3.svg"
+      },
+      {
+        "text": "Hebe das Papier vorsichtig von der Pappe ab. Lege das fertige Wellenbild flach auf eine trockene Kommode. Bewahre die Wellpappe und die drei Wachsmalblöcke für ein weiteres Bild auf.",
+        "alt": "Fertiges abgehobenes A5-Strukturbild mit blauen, grünen und orangefarbenen Rippen; die Wellpappe liegt getrennt daneben",
+        "image": "/media/decor/ma-deco02-wellen-frottage-4.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste Texte und selbst erstellte SVG-Beispielzeichnungen; keine Fotos oder fremden Bilder übernommen. Keine Behauptung exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-27",
+      "scope": "Selbstredaktion: Materialmengen, Maße, Reihenfolge und gezeichnete Zwischenstände aufeinander abgestimmt. Nicht praktisch gebastelt; keine unabhängige Fachprüfung. Schema- und Quelltextprüfung ersetzen keine gerenderte Sichtprüfung."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/ma-deco02-wellen-frottage-4.svg"
+    }
+  },
+  {
+    "id": "ma-deco03-papierumschlag",
+    "title": "Papierumschlag mit breiter Verschlussklappe",
+    "category": "Papierdeko",
+    "minutes": 25,
+    "difficulty": "einfach",
+    "description": "Aus einem A4-Blatt entsteht ein flacher Umschlag für einen kleinen Papiergruß bis 12 × 11,5 cm. Außen etwa 17 × 13 cm bei geschlossener Klappe. Zeit nur geschätzt, zuzüglich der vom Kleber abhängigen Trockenzeit; nicht als Postversand-Verpackung geprüft.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Papierbogen A4, 21 × 29,7 cm, etwa 80 g/m²"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift für Papier"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal, mindestens 30 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Saubere abwischbare Bastelunterlage"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege das Blatt hochkant auf die Bastelunterlage: 21 cm breit und 29,7 cm hoch. Zeichne mit Lineal und Bleistift links und rechts je eine Linie 2 cm vom Rand. Zeichne zwei Querlinien: 13 cm und 26 cm von der unteren Kante gemessen. Oben bleibt eine 3,7 cm hohe Klappe.",
+        "alt": "A4-Blatt hochkant mit zwei seitlichen 2-cm-Streifen, Querlinien bei 13 und 26 cm von unten und 3,7-cm-Klappe oben",
+        "image": "/media/decor/ma-deco03-papierumschlag-1.svg"
+      },
+      {
+        "text": "Falte die beiden 2 cm breiten Seitenstreifen über die ganze Länge nach innen. Streiche die Falten mit den Fingern glatt. Das gefaltete Blatt ist jetzt 17 cm breit. Die beiden Querlinien bleiben als Orientierung sichtbar; noch keinen Kleber auftragen.",
+        "alt": "Beide Seitenstreifen sind nach innen gefaltet; die verbleibende Außenbreite beträgt 17 cm und beide Querlinien sind sichtbar",
+        "image": "/media/decor/ma-deco03-papierumschlag-2.svg"
+      },
+      {
+        "text": "Falte den unteren Abschnitt an der 13-cm-Linie nach oben. Seine obere Kante liegt nun an der 26-cm-Linie. Streiche die Faltkante glatt und klappe nur diesen unteren Abschnitt wieder herunter. Die Seitenstreifen bleiben nach innen gefaltet.",
+        "alt": "Unterer 13-cm-Abschnitt wird probeweise bis zur 26-cm-Linie hochgefaltet; ein Rückpfeil zeigt das Wiederöffnen",
+        "image": "/media/decor/ma-deco03-papierumschlag-3.svg"
+      },
+      {
+        "text": "Bestreiche nur die nach innen gefalteten Seitenstreifen zwischen den beiden Querlinien dünn mit Kleber. Lass die große Mitte und die obere Klappe kleberfrei. Falte den unteren Abschnitt wieder hoch und drücke seine seitlichen Ränder an. Lass die Tasche offen und nach Kleberangabe trocknen; nicht mit einem Finger in frischen Kleber greifen.",
+        "alt": "Kleber nur auf den beiden 2-cm-Seitenstreifen im mittleren 13-cm-Abschnitt; daneben die hochgeklappte Tasche mit offener Oberkante",
+        "image": "/media/decor/ma-deco03-papierumschlag-4.svg"
+      },
+      {
+        "text": "Erst wenn die Seitennähte trocken und fest sind, öffne die obere Taschenöffnung vorsichtig. Falte die 3,7 cm hohe obere Klappe an der 26-cm-Linie nach vorn über die Tasche und öffne sie wieder. Die Klappe überlappt die Vorderseite; die Tasche bleibt innen ungeklebt.",
+        "alt": "Getrocknete offene Tasche mit freier Mitte; die obere 3,7-cm-Klappe wird nach vorn gefaltet und wieder geöffnet",
+        "image": "/media/decor/ma-deco03-papierumschlag-5.svg"
+      },
+      {
+        "text": "Der Umschlag ist bereit für einen eigenen kleinen Papiergruß bis 12 × 11,5 cm; schiebe ihn nur ein, wenn er ohne Druck hineinpasst. Falte die Klappe zum Schließen herunter, ohne sie festzukleben. So lässt sie sich wieder öffnen. Räume Klebestift, Lineal und Bleistift weg und lege den Umschlag trocken ab.",
+        "alt": "Fertiger geschlossener Papierumschlag, außen 17 × 13 cm, mit heruntergefalteter 3,7-cm-Klappe und sichtbaren seitlichen Nähten",
+        "image": "/media/decor/ma-deco03-papierumschlag-6.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste eigene Texte und selbst erstellte originale SVG-Schemata; keine Fotos, fremden Texte oder Bilder übernommen. project-original ist eine interne Herkunftsklasse, keine öffentliche Standardlizenz und keine Zusage exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-31",
+      "scope": "Eigene Texte und originale SVG-Schemata auf Materialmengen, Maße und Schrittfolge redaktionell durchgesehen. Nicht praktisch gebastelt und nicht auf realen Endgeräten geprüft."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/ma-deco03-papierumschlag-6.svg"
+    }
+  },
+  {
+    "id": "ma-deco03-papierperlen-schnur",
+    "title": "Sechs große Papierperlen auf einer Dekoschnur",
+    "category": "Tischdeko",
+    "minutes": 40,
+    "difficulty": "einfach",
+    "description": "Sechs 4 cm lange Papierrollen mit großem Fädelloch liegen auf einer offenen Schnur. Zwei gefaltete Papierfähnchen sichern die Enden. Nur flach liegende Tischdekoration, kein Schmuck und kein Spielzeug. Zeit geschätzt, zusätzliche Trockenzeit nach Kleberangabe.",
+    "materials": [
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Buntes Papier A4, 21 × 29,7 cm, etwa 80 g/m²"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Dekoschnur, 70 cm lang, etwa 2 mm dick, mit festen nicht ausfransenden Enden; bereits zugeschnitten"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Glatter runder Stift mit geschlossener Kappe, etwa 10 mm Durchmesser; im Wickelbereich und bis zu einem Abziehende gleichmäßig glatt, ohne Absatz oder Clip"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Klebestift für Papier"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Lineal, mindestens 30 cm"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Bleistift"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Papierschere"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "name": "Saubere abwischbare Bastelunterlage"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Lege das A4-Blatt hochkant auf die Bastelunterlage. Markiere mit Lineal und Bleistift von oben bei 4, 8, 12, 16, 20 und 24 cm je eine Querlinie über die 21 cm breite Seite. So entstehen sechs Streifen von je 21 × 4 cm. Zeichne in den unteren Rest von 21 × 5,7 cm zwei Quadrate von je 5 × 5 cm nebeneinander.",
+        "alt": "A4-Zuschnittplan mit sechs Querstreifen von je 21 × 4 cm und zwei 5 × 5-cm-Quadraten im 21 × 5,7-cm-Rest",
+        "image": "/media/decor/ma-deco03-papierperlen-schnur-1.svg"
+      },
+      {
+        "text": "Schneide die sechs Streifen und die beiden Quadrate entlang der Linien aus. Halte die freie Hand außerhalb der Schneidrichtung und schneide langsam von ihr weg. Lege die zwei Quadrate beiseite. Räume den unbenötigten Papierrest weg und lege die geschlossene Schere zur Seite.",
+        "alt": "Genau sechs breite Papierstreifen und zwei große Quadrate liegen getrennt bereit; die geschlossene Schere liegt außerhalb des Arbeitsbereichs",
+        "image": "/media/decor/ma-deco03-papierperlen-schnur-2.svg"
+      },
+      {
+        "text": "Lege den geschlossenen runden Stift quer an eine 4 cm kurze Kante des ersten Streifens. Rolle das Papier ohne Kleber um den Stift entlang der 21-cm-Länge. Lass die letzten 2 cm zunächst frei. Bestreiche nur die Innenseite dieses äußeren Endes dünn mit Kleber und drücke es auf die Rolle. Halte die Naht fest und schiebe den Stift vorsichtig heraus, bevor der Kleber vollständig trocknet. Nicht den Stift oder das Fädelloch bekleben; sitzt er fest, nicht gewaltsam ziehen.",
+        "alt": "4-cm-breite Rolle auf geschlossenem Rundstift; nur die letzten 2 cm des äußeren Papierendes tragen Kleber, dann wird der Stift herausgezogen",
+        "image": "/media/decor/ma-deco03-papierperlen-schnur-3.svg"
+      },
+      {
+        "text": "Rolle die fünf übrigen Streifen genauso und entferne den Stift jedes Mal gleich nach dem Andrücken. Lege alle sechs Rollen mit der Klebenaht nach unten auf die Unterlage. Lass sie nach Kleberangabe vollständig trocknen. Fädle erst, wenn die Nähte halten und die großen Löcher frei sind; es gibt keine garantierte Trockenzeit.",
+        "alt": "Genau sechs einzelne 4-cm-Papierperlen trocknen ohne Stift und ohne Schnur; die runden Fädellöcher sind offen",
+        "image": "/media/decor/ma-deco03-papierperlen-schnur-4.svg"
+      },
+      {
+        "text": "Schiebe ein festes Ende der 70-cm-Schnur nacheinander durch die sechs trockenen Papierperlen. Nutze keine Nadel. Lässt sich das Ende nicht leicht durchführen, halte an und prüfe, ob das Loch frei ist. Verteile die Perlen etwa mittig und lege die Schnur offen hin; ihre beiden Enden werden nicht miteinander verbunden.",
+        "alt": "Eine offene Schnur führt durch alle sechs trockenen Papierperlen; beide freien Enden sind lang und nicht zum Kreis verbunden",
+        "image": "/media/decor/ma-deco03-papierperlen-schnur-5.svg"
+      },
+      {
+        "text": "Falte jedes 5-cm-Quadrat in der Mitte und öffne es wieder. Bestreiche eine innere Hälfte mit Kleber. Lege an jedem Schnurende die letzten 2,5 cm mittig darauf: Die Spitze reicht bis an die Faltkante, die Schnur tritt an der gegenüberliegenden offenen Kante aus. Klappe die andere Hälfte darüber und drücke sie fest. Lass beide 5 × 2,5 cm großen Endfähnchen nach Kleberangabe trocknen. Prüfe danach sanft, ob sie halten. Lege die fertige Schnur flach auf den Tisch; nicht daran tragen, aufhängen oder um den Körper legen. Von kleinen Kindern und Haustieren fernhalten. Räume die Werkzeuge weg.",
+        "alt": "Fertige offen liegende Dekoschnur mit genau sechs großen Papierperlen und je einem breiten gefalteten Papierfähnchen an beiden Enden; kein geschlossener Schmuckring",
+        "image": "/media/decor/ma-deco03-papierperlen-schnur-6.svg"
+      }
+    ],
+    "sourceId": "mein-alltag-original",
+    "rights": {
+      "license": "project-original",
+      "attribution": "Für Mein Alltag mit KI-Unterstützung neu verfasste eigene Texte und selbst erstellte originale SVG-Schemata; keine Fotos, fremden Texte oder Bilder übernommen. project-original ist eine interne Herkunftsklasse, keine öffentliche Standardlizenz und keine Zusage exklusiver Rechte an einfachen Bastelideen."
+    },
+    "review": {
+      "editorial": "checked",
+      "practical": "not-tested",
+      "reviewedOn": "2026-10-31",
+      "scope": "Eigene Texte und originale SVG-Schemata auf Materialmengen, Maße und Schrittfolge redaktionell durchgesehen. Nicht praktisch gebastelt und nicht auf realen Endgeräten geprüft."
+    },
+    "rating": null,
+    "media": {
+      "type": "original-svg",
+      "cover": "/media/decor/ma-deco03-papierperlen-schnur-6.svg"
+    }
+  }
+]

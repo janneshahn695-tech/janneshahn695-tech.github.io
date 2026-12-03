@@ -1,0 +1,48 @@
+{
+  "sourceName": "OpenThesaurus",
+  "publisher": "openthesaurus.de",
+  "publisherHomeURL": "https://www.openthesaurus.de",
+  "sourceURL": "https://www.openthesaurus.de/export/OpenThesaurus-Textversion.zip",
+  "downloadedAtUTC": "2026-10-31T09:24:22.006878+00:00",
+  "sourceGeneratedAtLiteral": "2026-10-30 23:20",
+  "sourceGeneratedTimezone": "not stated in export",
+  "copyrightVerbatim": "Copyright (C) 2003-2025 Daniel Naber (naber at danielnaber de)",
+  "creatorAsNamedInHeader": "Daniel Naber",
+  "contributors": {
+    "individualNames": [],
+    "limitation": "The retained text export does not enumerate other individual contributors; no roster or complete author list is claimed."
+  },
+  "attributionDisplay": "OpenThesaurus / openthesaurus.de — Copyright (C) 2003-2025 Daniel Naber. Weitere Beitragende sind im vorliegenden Text-Export nicht einzeln ausgewiesen.",
+  "grantEvidence": {
+    "includedLicense": "/data/thesaurus/LICENSE.txt",
+    "verbatimOpening": "You can choose which license you want the data of openthesaurus.de\nto use with, LGPL or CC-BY-SA 4.0. See below for the licenses:",
+    "publisherPolicyURL": "https://www.openthesaurus.de/about/download",
+    "publisherPolicyArchive": "provenance/retrieved/openthesaurus-policy.body",
+    "policySHA256": "f65f03b200c23f648ea61807fbf85979c317804bc0d4b9f93ef5c45147949e0b",
+    "scope": "Consumer integration expressly admitted by parent; CC-BY-SA-4.0 chosen. No independent legal guarantee."
+  },
+  "selectedDerivedDataLicense": "CC-BY-SA-4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.de",
+  "fullOriginalLicense": "/data/thesaurus/LICENSE.txt",
+  "licenseArchive": "provenance/retrieved/cc-by-sa-4-policy.body",
+  "licenseArchiveSHA256": "63831cbb84916bb7f92518a371a846c7a9c8205512324f3a5c5413f0c6bc6694",
+  "originalsUnchanged": true,
+  "wholeHeaderUnchangedIncludingLGPLNotice": true,
+  "changeIndication": "Lossless structural conversion to grouped JSON with source-line IDs and line endings; no groups, labels, ordering, duplicates or whitespace removed/changed. Optional normalized terminal-parenthesis search aliases affect search keys only, not lexical records.",
+  "futureConsumerConditions": [
+    "Keep attribution, source link, complete license reference and change indication visible/available.",
+    "Observe parent-required share-alike conditions for derived data.",
+    "Preserve original header and license and review the concrete consumer before integration.",
+    "Do not treat source group membership as a definition or universal interchangeability."
+  ],
+  "transport": "actualPythonurllib-rawHTTP-not-nativeweb.run",
+  "nativeWebClaims": "No native web.run claim used; see retained invalidation record.",
+  "sourceCitationIDs": [
+    1,
+    5,
+    6
+  ],
+  "localDataset": "/data/thesaurus/groups.json",
+  "localAttribution": "/data/thesaurus/attribution.json",
+  "consumerChangeIndication": "Separate read-only grouped search panel; exact grouped JSON and original full licence shipped. Search uses normalized keys and optional terminal qualification aliases only; no added definitions, morphology or sense numbers."
+}

@@ -1,0 +1,36 @@
+.words-module { display:grid; gap:1rem; min-width:0; overflow-wrap:anywhere; }
+.words-module *, .words-module *::before, .words-module *::after { box-sizing:border-box; }
+.words-module button,.words-module input,.words-module textarea { min-height:56px; min-width:56px; max-width:100%; font:inherit; }
+.words-module input,.words-module textarea { width:100%; padding:.7rem; border:2px solid #596c66; border-radius:.5rem; background:#fff; color:#142c27; }
+.words-module textarea { resize:vertical; line-height:1.5; }
+.words-module .personal-word-view p { white-space:pre-wrap; }
+.words-module button { white-space:normal; height:auto; padding:.85rem; line-height:1.45; overflow-wrap:anywhere; }
+.words-module .row { display:flex; flex-wrap:wrap; gap:.75rem; }
+.words-module .row>* { flex:1 1 12rem; }
+.words-module .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:.8rem; }
+.words-module .stack { display:grid; gap:.8rem; min-width:0; }
+.words-module .field { display:grid; gap:.5rem; }
+.words-module .card { padding:1rem; border:1px solid #b8c8c1; border-radius:.8rem; }
+.words-module :focus-visible { outline:4px solid #9a4300; outline-offset:3px; }
+.words-module [hidden] { display:none!important; }
+.words-module .notice:empty { display:none; }
+.words-module .words-online-save-status { padding:.65rem .8rem; font-size:.85rem; line-height:1.4; }
+.words-module button:disabled { opacity:.7; }
+.words-module .licensed-dictionary { margin-top:1rem; padding:1rem; border:2px solid #8ca9a0; border-radius:.8rem; background:#f3f8f6; }
+.words-module .licensed-dictionary>h3 { margin:0; }
+.words-module .licensed-dictionary .card { overflow-wrap:anywhere; }
+.words-module .licensed-detail { scroll-margin-top:5rem; }
+.words-module .licensed-detail>h4 { font-size:1.4rem; margin:0; }
+.words-module .licensed-senses { grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); }
+.words-module .licensed-content-warning { border-left:4px solid #9a4300; padding-left:.75rem; }
+.words-module .licensed-form-match { font-weight:700; }
+.words-module .licensed-result-preview { margin:0; }
+.words-module .licensed-source a { display:flex; align-items:center; min-height:44px; margin-block:.35rem; padding:.35rem .5rem; max-width:100%; border:1px solid #8ca9a0; border-radius:.5rem; overflow-wrap:anywhere; }
+.words-module .word-grammar ul { columns:2; column-width:15rem; padding-left:1.5rem; }
+@media (max-width:480px) {
+  .words-module .licensed-dictionary { padding:.75rem; }
+  .words-module .word-grammar ul { columns:1; }
+}
+@media (max-width:480px) {
+  .words-module > h2 { overflow-wrap:normal; word-break:normal; font-size:1.15rem; }
+}

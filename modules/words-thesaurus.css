@@ -1,0 +1,8 @@
+.words-thesaurus{min-width:0;overflow-wrap:anywhere;margin-block:1.25rem}
+.words-thesaurus[hidden]{display:none}
+.words-thesaurus h3,.words-thesaurus h4{margin-block:.4rem}
+.words-thesaurus ul{padding-inline-start:1.5rem;margin-block:.4rem}
+.words-thesaurus li{white-space:pre-wrap;overflow-wrap:anywhere;margin-block:.4rem}
+.words-thesaurus .thesaurus-source{margin-block-start:1rem}
+.words-thesaurus summary{cursor:pointer;overflow-wrap:anywhere}
+.words-thesaurus button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
