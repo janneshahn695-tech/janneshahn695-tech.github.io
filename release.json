@@ -8253,6 +8253,10 @@
       "bytes": 391463,
       "sha256": "de5b874d369505075f6c0b074d834c525eb95f569fa0fcee143e6d4bc511904c"
     },
+    "media/generated/apfel-streusel-20261203.jpg": {
+      "bytes": 267651,
+      "sha256": "b3772888027594c556b3cd085cd30d6b8a314fbb09ef74af26dba66df3d2f3d2"
+    },
     "media/generated/beeren-quark-20261203.jpg": {
       "bytes": 269234,
       "sha256": "59ab28ac648e5bb49e0b19a44d0a79e08d158077db79a56c35bdcd0fcf2fcc5d"
@@ -8261,9 +8265,21 @@
       "bytes": 318437,
       "sha256": "38d0c3bd336f387479be40d7a25b5fd6b9fa4eae9c0c55e3e5817398abe48bff"
     },
+    "media/generated/kartoffel-lauch-suppe-20261203.jpg": {
+      "bytes": 217168,
+      "sha256": "f808a0e0fe2bf5a72cd3a66a2581c918c3c30234ed17d4046d8848207132b160"
+    },
+    "media/generated/kichererbsen-salat-20261203.jpg": {
+      "bytes": 308398,
+      "sha256": "3e420d6e8f814605eeee472a60f1253da5ba02474f39e78c534012cea842bf66"
+    },
     "media/generated/kraeuter-quark-20261203.jpg": {
       "bytes": 298447,
       "sha256": "14b8892e5e9f9e8a5e98fd4ec95def52bccfcf8c8e0cd12b6762a88f49c4b74e"
+    },
+    "media/generated/pfannkuchen-20261203.jpg": {
+      "bytes": 350904,
+      "sha256": "22768a16b1f3450350e77bacd297797d8ca7bb41f49fb0e3a6eccae0ccb362bd"
     },
     "media/generated/tomaten-pasta-20261203.jpg": {
       "bytes": 291374,
@@ -12290,8 +12306,8 @@
       "sha256": "938a797f304bfab411eb9c596bbe6988295941e35f370270df1c305074106f66"
     },
     "modules/generated-recipe-images.mjs": {
-      "bytes": 3473,
-      "sha256": "9fad1daf5524ec670a6f2c4530fa4dccecef888949495e5b3c99817a2288b562"
+      "bytes": 5859,
+      "sha256": "0b52a5a9ee9374e1838c7c58b8ae8fe26222cba1d13bc259469b7ef56d1d012d"
     },
     "modules/help-domain.js": {
       "bytes": 795,
@@ -12524,7 +12540,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "35f5e38cb5842233",
+  "release": "afe2fad0258976a7",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -12772,9 +12788,13 @@
       "/media/decor/wollbuchstabe-el-2.svg",
       "/media/decor/wollbuchstabe-el-3.svg",
       "/media/generated/apfel-haferbrei-20261102.jpg",
+      "/media/generated/apfel-streusel-20261203.jpg",
       "/media/generated/beeren-quark-20261203.jpg",
       "/media/generated/gemuese-reispfanne-20261203.jpg",
+      "/media/generated/kartoffel-lauch-suppe-20261203.jpg",
+      "/media/generated/kichererbsen-salat-20261203.jpg",
       "/media/generated/kraeuter-quark-20261203.jpg",
+      "/media/generated/pfannkuchen-20261203.jpg",
       "/media/generated/tomaten-pasta-20261203.jpg",
       "/media/help/alarm-handy-1.svg",
       "/media/help/alarm-handy-2.svg",
@@ -13746,6 +13766,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 31065520
+    "bytes": 32212027
   }
 }
