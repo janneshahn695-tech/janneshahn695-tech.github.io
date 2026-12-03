@@ -7702,16 +7702,16 @@
       "sha256": "9eed95261a4e0339fc92269b071ab994f1b57703b05b61e7cbd1162d3982bc03"
     },
     "data/help-lessons.js": {
-      "bytes": 708148,
-      "sha256": "97d1666fb9e09e36eb36b0bf084ebced098e5a19925834efa4e1bbeb08b8962c"
+      "bytes": 709430,
+      "sha256": "2591a1e2105a80b109629f7e62f7fc8b04b1ed255c6c5a24f17255a2bc2b3ee4"
     },
     "data/help-recording-evidence.js": {
       "bytes": 1474,
       "sha256": "310a89d1deff65cf8801507364827e6e6c7ad0384a99ab841c3be33d553bbeb1"
     },
     "data/help-sources.js": {
-      "bytes": 9149,
-      "sha256": "e2962fc443ce4f528d19ac6c7b517bc639ea8137a7c4b86b26900a539579d989"
+      "bytes": 10613,
+      "sha256": "8ebc0bb078209938a01cd9a0461c9559944df3faf41356e57c0d738a0c993534"
     },
     "data/recipes-sources.json": {
       "bytes": 257118,
@@ -12524,7 +12524,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "6c6f3ddfa69271f9",
+  "release": "35f5e38cb5842233",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -13746,6 +13746,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 31062774
+    "bytes": 31065520
   }
 }

@@ -7631,13 +7631,13 @@ export const currentLessons = [
       "handy": {
         "steps": [
           "Am iPhone 13 sind die beiden Lautstärketasten links am Gehäuse.",
-          "Wenn gerade etwas abgespielt wird: Drücke eine der beiden Tasten kurz. Beobachte, ob die Lautstärke steigt oder sinkt.",
+          "Während Musik oder ein Video läuft: Drücke eine Lautstärketaste einmal kurz. So änderst du die Lautstärke der Wiedergabe.",
           "Beginne leise. Drücke zum Leiserstellen die passende Taste mehrmals kurz.",
-          "Klingelton und Stummschaltung können getrennt eingestellt sein. Der kleine Schalter links am iPhone 13 schaltet das Klingeln stumm; orange bedeutet stumm.",
+          "Klingelton und Stummschaltung können getrennt eingestellt sein. Der kleine Schalter links am iPhone 13 schaltet das Klingeln stumm; orange bedeutet stumm. Öffne für Toneinstellungen „Einstellungen“ > „Töne & Haptik“. Die Zeichnung zeigt nur ein vereinfachtes Beispiel „Töne“, nicht den genauen iPhone-Menünamen.",
           "Wenn trotz Ton nichts hörbar ist, können Kopfhörer verbunden sein. Lass das prüfen, bevor du sehr laut stellst.",
           "Für einen helleren Bildschirm öffne auf dem iPhone die App „Einstellungen“.",
-          "Suche in den Einstellungen nach „Helligkeit“. Öffne den passenden Eintrag für den Bildschirm. Der Name kann „Anzeige & Helligkeit“ oder „Bildschirm & Helligkeit“ sein.",
-          "Bewege dort den Helligkeitsregler vorsichtig ein kleines Stück. Prüfe, ob du den Text gut lesen kannst. Lass dir diese Bewegung bei Bedarf persönlich zeigen."
+          "Tippe in „Einstellungen“ auf „Anzeige & Helligkeit“. Fehlt der Eintrag, suche dort nach „Helligkeit“ und öffne die Einstellung für den Bildschirm.",
+          "Bewege den Helligkeitsregler vorsichtig ein kleines Stück. Prüfe danach, ob du den Text gut lesen kannst. Lass dir das bei Bedarf persönlich zeigen."
         ],
         "frames": [
           {
@@ -7655,7 +7655,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/volume-handy-2.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Lautstärke und Helligkeit, Schritt 2. Wenn gerade etwas abgespielt wird: Drücke eine der beiden Tasten kurz. Beobachte, ob die Lautstärke steigt oder sinkt.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Lautstärke und Helligkeit, Schritt 2. Während Musik oder ein Video läuft: Drücke eine Lautstärketaste einmal kurz. So änderst du die Lautstärke der Wiedergabe.",
             "scene": "hardware",
             "targets": [
               "volume"
@@ -7681,7 +7681,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/volume-handy-4.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Lautstärke und Helligkeit, Schritt 4. Klingelton und Stummschaltung können getrennt eingestellt sein. Der kleine Schalter links am iPhone 13 schaltet das Klingeln stumm; orange bedeutet stumm.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Lautstärke und Helligkeit, Schritt 4. Klingelton und Stummschaltung können getrennt eingestellt sein. Der kleine Schalter links am iPhone 13 schaltet das Klingeln stumm; orange bedeutet stumm. Öffne für Toneinstellungen „Einstellungen“ > „Töne & Haptik“. Die Zeichnung zeigt nur ein vereinfachtes Beispiel „Töne“, nicht den genauen iPhone-Menünamen.",
             "scene": "sound",
             "targets": [
               "sound"
@@ -7720,7 +7720,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/volume-handy-7.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Lautstärke und Helligkeit, Schritt 7. Suche in den Einstellungen nach „Helligkeit“. Öffne den passenden Eintrag für den Bildschirm. Der Name kann „Anzeige & Helligkeit“ oder „Bildschirm & Helligkeit“ sein.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Lautstärke und Helligkeit, Schritt 7. Tippe in „Einstellungen“ auf „Anzeige & Helligkeit“. Fehlt der Eintrag, suche dort nach „Helligkeit“ und öffne die Einstellung für den Bildschirm.",
             "scene": "brightness-search",
             "targets": [
               "search"
@@ -7733,7 +7733,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/volume-handy-8.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Lautstärke und Helligkeit, Schritt 8. Bewege dort den Helligkeitsregler vorsichtig ein kleines Stück. Prüfe, ob du den Text gut lesen kannst. Lass dir diese Bewegung bei Bedarf persönlich zeigen.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPhone, Lautstärke und Helligkeit, Schritt 8. Bewege den Helligkeitsregler vorsichtig ein kleines Stück. Prüfe danach, ob du den Text gut lesen kannst. Lass dir das bei Bedarf persönlich zeigen.",
             "scene": "brightness",
             "targets": [
               "slider"
@@ -7745,18 +7745,23 @@ export const currentLessons = [
             "scope": "Eigenes Oberflächenbeispiel; Positionen und Wortlaut können abweichen. Kein Screenshot."
           }
         ],
-        "image": "/media/help/v2/volume-handy-1.svg"
+        "image": "/media/help/v2/volume-handy-1.svg",
+        "note": "Versionshinweis: Anordnung und Tasten können je nach Modell und Systemversion abweichen. Die Zeichnungen sind eigene Beispiele, keine Apple-Bildschirmfotos. Geprüft wurde die Dokumentation, nicht die Bedienung am Gerät. Apples iPhone-Seite verwendet widersprüchlich auch „Bildschirm & Helligkeit“. Nutze bei abweichender Anzeige die Suche nach „Helligkeit“; eine identische Menüansicht ist nicht bestätigt.",
+        "sources": [
+          "apple-volume-handy-20261203",
+          "apple-brightness-handy-20261203"
+        ]
       },
       "tablet": {
         "steps": [
           "Am iPad liegen zwei Lautstärketasten am Gehäuserand. Die Lage und Wirkung beim Drehen hängen vom Modell ab.",
-          "Wenn gerade etwas abgespielt wird: Drücke eine der beiden Tasten kurz. Beobachte, ob die Lautstärke steigt oder sinkt.",
+          "Während Musik oder ein Video läuft: Drücke eine Lautstärketaste einmal kurz. So änderst du die Lautstärke der Wiedergabe.",
           "Beginne leise. Drücke zum Leiserstellen die passende Taste mehrmals kurz.",
-          "Klingelton und Stummschaltung können getrennt eingestellt sein. Suche in „Einstellungen“ nach „Töne“. Ein iPad hat nicht zwingend einen Stummschalter.",
+          "Klingelton und Stummschaltung können getrennt eingestellt sein. Suche in „Einstellungen“ nach „Töne“. Ein iPad hat nicht zwingend einen Stummschalter. Öffne dafür „Einstellungen“ > „Töne“.",
           "Wenn trotz Ton nichts hörbar ist, können Kopfhörer verbunden sein. Lass das prüfen, bevor du sehr laut stellst.",
           "Für einen helleren Bildschirm öffne auf dem iPad die App „Einstellungen“.",
-          "Suche in den Einstellungen nach „Helligkeit“. Öffne den passenden Eintrag für den Bildschirm. Der Name kann „Anzeige & Helligkeit“ oder „Bildschirm & Helligkeit“ sein.",
-          "Bewege dort den Helligkeitsregler vorsichtig ein kleines Stück. Prüfe, ob du den Text gut lesen kannst. Lass dir diese Bewegung bei Bedarf persönlich zeigen."
+          "Tippe in „Einstellungen“ auf „Anzeige & Helligkeit“. Fehlt der Eintrag, suche dort nach „Helligkeit“ und öffne die Einstellung für den Bildschirm.",
+          "Bewege den Helligkeitsregler vorsichtig ein kleines Stück. Prüfe danach, ob du den Text gut lesen kannst. Lass dir das bei Bedarf persönlich zeigen."
         ],
         "frames": [
           {
@@ -7774,7 +7779,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/volume-tablet-2.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Lautstärke und Helligkeit, Schritt 2. Wenn gerade etwas abgespielt wird: Drücke eine der beiden Tasten kurz. Beobachte, ob die Lautstärke steigt oder sinkt.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Lautstärke und Helligkeit, Schritt 2. Während Musik oder ein Video läuft: Drücke eine Lautstärketaste einmal kurz. So änderst du die Lautstärke der Wiedergabe.",
             "scene": "hardware",
             "targets": [
               "volume"
@@ -7800,7 +7805,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/volume-tablet-4.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Lautstärke und Helligkeit, Schritt 4. Klingelton und Stummschaltung können getrennt eingestellt sein. Suche in „Einstellungen“ nach „Töne“. Ein iPad hat nicht zwingend einen Stummschalter.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Lautstärke und Helligkeit, Schritt 4. Klingelton und Stummschaltung können getrennt eingestellt sein. Suche in „Einstellungen“ nach „Töne“. Ein iPad hat nicht zwingend einen Stummschalter. Öffne dafür „Einstellungen“ > „Töne“.",
             "scene": "sound",
             "targets": [
               "sound"
@@ -7839,7 +7844,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/volume-tablet-7.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Lautstärke und Helligkeit, Schritt 7. Suche in den Einstellungen nach „Helligkeit“. Öffne den passenden Eintrag für den Bildschirm. Der Name kann „Anzeige & Helligkeit“ oder „Bildschirm & Helligkeit“ sein.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Lautstärke und Helligkeit, Schritt 7. Tippe in „Einstellungen“ auf „Anzeige & Helligkeit“. Fehlt der Eintrag, suche dort nach „Helligkeit“ und öffne die Einstellung für den Bildschirm.",
             "scene": "brightness-search",
             "targets": [
               "search"
@@ -7852,7 +7857,7 @@ export const currentLessons = [
           },
           {
             "image": "/media/help/v2/volume-tablet-8.svg",
-            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Lautstärke und Helligkeit, Schritt 8. Bewege dort den Helligkeitsregler vorsichtig ein kleines Stück. Prüfe, ob du den Text gut lesen kannst. Lass dir diese Bewegung bei Bedarf persönlich zeigen.",
+            "alt": "Eigene Erklärgrafik, kein Bildschirmfoto: iPad, Lautstärke und Helligkeit, Schritt 8. Bewege den Helligkeitsregler vorsichtig ein kleines Stück. Prüfe danach, ob du den Text gut lesen kannst. Lass dir das bei Bedarf persönlich zeigen.",
             "scene": "brightness",
             "targets": [
               "slider"
@@ -7864,7 +7869,12 @@ export const currentLessons = [
             "scope": "Eigenes Oberflächenbeispiel; Positionen und Wortlaut können abweichen. Kein Screenshot."
           }
         ],
-        "image": "/media/help/v2/volume-tablet-1.svg"
+        "image": "/media/help/v2/volume-tablet-1.svg",
+        "note": "Versionshinweis: Anordnung und Tasten können je nach Modell und Systemversion abweichen. Die Zeichnungen sind eigene Beispiele, keine Apple-Bildschirmfotos. Geprüft wurde die Dokumentation, nicht die Bedienung am Gerät.",
+        "sources": [
+          "apple-volume-tablet-20261203",
+          "apple-brightness-tablet-20261203"
+        ]
       }
     }
   },
