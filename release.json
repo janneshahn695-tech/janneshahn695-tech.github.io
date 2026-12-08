@@ -9722,8 +9722,8 @@
       "sha256": "a1c9ec83b35eb1cbbc76b63288eac12bac527527a8b875251c43c581feb684b9"
     },
     "media/help/v2/home-handy-4.svg": {
-      "bytes": 2414,
-      "sha256": "97725a6bfec7b4a62fa8f17f2f451c41b0ae2b2e227abf5878ff3251e0deaf00"
+      "bytes": 1630,
+      "sha256": "ba28aae4bd027b4b48dcd6f2862a2a1e2df2cd36c0c4bccde615a050c0783d16"
     },
     "media/help/v2/home-handy-5.svg": {
       "bytes": 4298,
@@ -10170,8 +10170,8 @@
       "sha256": "db6b3c8c61ad416dc35e8d0fb5ea908af76f960476deaf49c662ab8c9404fdc9"
     },
     "media/help/v2/scroll-handy-2.svg": {
-      "bytes": 2368,
-      "sha256": "22462ea453602cb65f0d4784ed978332c3017805109b4d0c4491d9a1f782406e"
+      "bytes": 2266,
+      "sha256": "9dd4330956f2f1eeccc13a5685835f33d1fd3be829189086d9778dfe0b8daffd"
     },
     "media/help/v2/scroll-handy-3.svg": {
       "bytes": 2323,
@@ -12572,7 +12572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "232c58d290d6a62c",
+  "release": "741aedcd225025de",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -13806,6 +13806,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 34772885
+    "bytes": 34771999
   }
 }
