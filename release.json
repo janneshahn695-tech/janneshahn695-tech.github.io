@@ -8257,6 +8257,10 @@
       "bytes": 267651,
       "sha256": "b3772888027594c556b3cd085cd30d6b8a314fbb09ef74af26dba66df3d2f3d2"
     },
+    "media/generated/bananen-kastenkuchen-20261208.jpg": {
+      "bytes": 435070,
+      "sha256": "88ed642fdbc726770002c4235b1fb468d594850b866648072b6d293eb74995c6"
+    },
     "media/generated/beeren-quark-20261203.jpg": {
       "bytes": 269234,
       "sha256": "59ab28ac648e5bb49e0b19a44d0a79e08d158077db79a56c35bdcd0fcf2fcc5d"
@@ -8268,6 +8272,10 @@
     "media/generated/gemuese-reispfanne-20261203.jpg": {
       "bytes": 318437,
       "sha256": "38d0c3bd336f387479be40d7a25b5fd6b9fa4eae9c0c55e3e5817398abe48bff"
+    },
+    "media/generated/kakao-griess-fruehstueck-20261208.jpg": {
+      "bytes": 405792,
+      "sha256": "b6a89fae7c75ead4e034f517bb609139def4f92e97b77c01aa3897e9eeb9224c"
     },
     "media/generated/kartoffel-lauch-suppe-20261203.jpg": {
       "bytes": 217168,
@@ -8292,6 +8300,14 @@
     "media/generated/pfannkuchen-20261203.jpg": {
       "bytes": 350904,
       "sha256": "22768a16b1f3450350e77bacd297797d8ca7bb41f49fb0e3a6eccae0ccb362bd"
+    },
+    "media/generated/pilz-klappomelett-20261208.jpg": {
+      "bytes": 369981,
+      "sha256": "aebc815ed3ccfb2089ecd144d2289867b992c4288cee2bfd0bb69f0d233346c7"
+    },
+    "media/generated/schinken-erbsen-nudeln-20261208.jpg": {
+      "bytes": 327300,
+      "sha256": "473983eba94015c66bfcc8cf88f81cf91a07aa379ae8678c48c186ec216f4baf"
     },
     "media/generated/spinat-ruehrei-20261208.jpg": {
       "bytes": 266438,
@@ -12322,8 +12338,8 @@
       "sha256": "77be30c9c5da8365a80592d24cebb5b8f2a66d04b21e9087617432dc45d5e0c7"
     },
     "modules/generated-recipe-images.mjs": {
-      "bytes": 8326,
-      "sha256": "50df1bd5a039781e5fabb16a042df4de0560d7003ce6b70ad058eddbf0078c79"
+      "bytes": 10776,
+      "sha256": "f9c5cc8428b878b3a62f685c205760de8336a3fe5d9fe99b18ded3f28c72406a"
     },
     "modules/help-domain.js": {
       "bytes": 795,
@@ -12556,7 +12572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "f9f8d86266944b3b",
+  "release": "7d76bf2be2f90414",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -12805,15 +12821,19 @@
       "/media/decor/wollbuchstabe-el-3.svg",
       "/media/generated/apfel-haferbrei-20261102.jpg",
       "/media/generated/apfel-streusel-20261203.jpg",
+      "/media/generated/bananen-kastenkuchen-20261208.jpg",
       "/media/generated/beeren-quark-20261203.jpg",
       "/media/generated/couscous-zucchini-20261208.jpg",
       "/media/generated/gemuese-reispfanne-20261203.jpg",
+      "/media/generated/kakao-griess-fruehstueck-20261208.jpg",
       "/media/generated/kartoffel-lauch-suppe-20261203.jpg",
       "/media/generated/kichererbsen-salat-20261203.jpg",
       "/media/generated/kraeuter-quark-20261203.jpg",
       "/media/generated/linsen-tomaten-topf-20261208.jpg",
       "/media/generated/ofen-wurzelgemuese-20261208.jpg",
       "/media/generated/pfannkuchen-20261203.jpg",
+      "/media/generated/pilz-klappomelett-20261208.jpg",
+      "/media/generated/schinken-erbsen-nudeln-20261208.jpg",
       "/media/generated/spinat-ruehrei-20261208.jpg",
       "/media/generated/tomaten-pasta-20261203.jpg",
       "/media/help/alarm-handy-1.svg",
@@ -13786,6 +13806,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 33232277
+    "bytes": 34772870
   }
 }
