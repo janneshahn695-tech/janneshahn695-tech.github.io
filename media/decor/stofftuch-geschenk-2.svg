@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title"><rect width="640" height="420" fill="#fffaf0"/><g transform="translate(32 0) scale(0.9)"><title id="title">Untere und obere Tuchecke über der Schachtel, seitliche Ecken noch frei</title><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L8 3L0 6" fill="none" stroke="#a44629" stroke-width="2"/></marker></defs><rect width="640" height="420" fill="#fffaf0"/><g stroke="#34495e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><polygon points="320,45 570,210 320,380 70,210" fill="#9fb9ce"/><rect x="235" y="150" width="170" height="110" fill="#e0bb8b" /><polygon points="235,260 405,260 380,150 260,150" fill="#bfd1df"/><polygon points="235,150 405,150 350,240 290,240" fill="#8baac0"/><path d="M320 90 L320 140" fill="none" stroke="#a44629" marker-end="url(#arrow)"/></g></g><text x="18" y="410" fill="#263d4a" font-size="20" font-family="sans-serif">Schritt 2 · Eigene Beispielzeichnung – kein Foto</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Geschenk im Tuch, Schritt 2: Spitze einschieben und obere Ecke darüberklappen</title>
+  <desc id="desc">Zwei Zeichnungen aus derselben Schrägsicht. Links liegt die untere Tuchecke über der geschlossenen Schachtel. An ihrer hinteren, oberen Kante biegt die Spitze um und steckt locker darunter; die verdeckte Spitze ist gestrichelt. Die obere Tuchecke liegt noch hinten. Rechts liegt sie über der ersten Ecke. Die Seitenzipfel bleiben in beiden Zeichnungen frei.</desc>
+  <defs>
+    <g id="fixed" stroke="#34495e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <!-- The same exposed side corners and box are used in both panels. -->
+      <path d="M14 165 136 89 278 165 161 220Z" fill="#9fb9ce"/>
+      <path d="M17 165 93 164M277 165 214 159" fill="none" stroke="#677f95"/>
+      <path d="M69 163H193V207H69Z" fill="#e0bb8b"/>
+      <path d="M193 163 231 111V155L193 207Z" fill="#c79e6f"/>
+      <path d="M69 163 107 111H231L193 163Z" fill="#f2d5a9"/>
+    </g>
+    <path id="lower" d="M69 201C80 190 90 177 97 162L135 113Q149 95 167 99Q175 99 180 106Q175 107 172 114L167 119Q158 133 146 162Q136 190 124 206H69Z" fill="#bfd8e8" stroke="#2c526b" stroke-width="2.6" stroke-linejoin="round"/>
+    <marker id="motion" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M1 1 11 6 1 11" fill="none" stroke="#963a20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="640" height="420" fill="#fffaf0"/>
+  <g fill="#f8f2e7" stroke="#d7cebe" stroke-width="2">
+    <rect x="12" y="12" width="302" height="344" rx="16"/>
+    <rect x="326" y="12" width="302" height="344" rx="16"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#263d4a">
+    <text x="163" y="52" font-size="29" font-weight="700">A · Einschieben</text>
+    <text x="477" y="52" font-size="29" font-weight="700">B · Darüberklappen</text>
+    <text x="163" y="294" font-size="27" font-weight="650">Untere Spitze</text>
+    <text x="163" y="326" font-size="26">locker unter die Kante</text>
+    <text x="477" y="294" font-size="27" font-weight="650">Obere Ecke</text>
+    <text x="477" y="326" font-size="26">über die erste legen</text>
+    <text x="320" y="385" font-size="25" font-weight="600">Seitliche Ecken bleiben frei</text>
+    <text x="320" y="411" font-size="20">Schritt 2 · Eigene Zeichnung – kein Foto</text>
+  </g>
+  <g transform="translate(17 48)">
+    <!-- Upper (far) corner still resting on the surface. -->
+    <path d="M82 144 202 35 218 74 245 144 151 165Z" fill="#8baac0" stroke="#34495e" stroke-width="2.6" stroke-linejoin="round"/>
+    <use href="#fixed"/>
+    <use href="#lower"/>
+    <!-- The lower flap turns at the far top edge. The continuation is hidden beneath it. -->
+    <path d="M172 114Q177 112 182 114L193 123 172 131" fill="none" stroke="#2c526b" stroke-width="2.7" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <path d="M135 111H170" fill="none" stroke="#2c526b" stroke-width="2" opacity=".55"/>
+    <path d="M197 85Q211 88 209 101Q208 111 195 117" fill="none" stroke="#963a20" stroke-width="4" stroke-linecap="round" marker-end="url(#motion)"/>
+    <path d="M102 164H137" fill="none" stroke="#668ba3" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(331 48)">
+    <use href="#fixed"/>
+    <use href="#lower"/>
+    <!-- The same far corner now folds forward, covering the tuck. -->
+    <path d="M107 111Q149 101 231 111L193 163Q185 181 170 187Q145 170 130 151Z" fill="#8baac0" stroke="#34495e" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M132 118Q167 111 206 117M102 164H134" fill="none" stroke="#526e84" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

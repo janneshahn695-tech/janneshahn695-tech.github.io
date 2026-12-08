@@ -50,6 +50,7 @@ export async function mount(root,ctx){
  const simpleGame=k=>['connect4','tictactoe','numbers'].includes(k);
  const nextGame=k=>['sudoku','checkers','ludo','crossword','wordsearch'].includes(k);
  const reducedGame=k=>simpleGame(k)||nextGame(k);
+ let memoryRevealEntry=false;
  let nextLevel=1,nextFeedback='',checkersRevealTurn=false,puzzleRevealResult=null;
  let simpleLevel=1,simpleFeedback='',connect4RevealTurn=false,simpleRevealResult=null;
  // Unsubmitted crossword text belongs only to this mounted UI, never the saved schema.
@@ -202,7 +203,7 @@ export async function mount(root,ctx){
  async function start(level=current()?.level||1,humanColor=kind==='chess'&&current()&&chessHumanSide(current())===-1?'black':'white'){
   if(disposed||session.busy||!readable(kind)||((kind==='memory'||reducedGame(kind))&&dirty.has(kind)))return;const targetKind=kind,requestedLevel=level,requestedColor=humanColor;session.busy=true;
   try{let candidate=newGame(targetKind,requestedLevel,Math.random,{humanColor:requestedColor,...(targetKind==='crossword'?{crosswordVariety:true,previousCrossword:current()}: {})});if(targetKind==='chess'){chessTurns.cancel();dirty.add('chess');chessPhase='saving';chessRevealBoard=true;}
-   focusSession++;focusOperation++;claim('status');focusContext=context();states[targetKind]=candidate;if(targetKind==='crossword')crosswordDrafts=[];dismissedResult=null;selected=null;confirming=null;screen='play';claim('status');focusContext=context();ignoreActive=true;if(nextGame(targetKind)){nextFeedback='';notice='';}else if(simpleGame(targetKind)){simpleFeedback='';notice='';if(targetKind==='connect4')connect4RevealTurn=true;}else if(targetKind==='memory')notice=memoryStatus(candidate);else if(targetKind==='chess')notice='';else announce('Neues Spiel begonnen. '+statusText(candidate));render();if(targetKind==='chess'){const result=await chessTurns.continueComputer(candidate);if(result.status==='engine-failed'&&live()&&kind==='chess'&&screen==='play')announce('Die Partie ist gespeichert. Der Computer konnte nicht ziehen. Bitte „Computerzug spielen“ erneut versuchen.');}else await save(targetKind);
+   focusSession++;focusOperation++;claim('status');focusContext=context();states[targetKind]=candidate;if(targetKind==='crossword')crosswordDrafts=[];dismissedResult=null;selected=null;confirming=null;screen='play';claim('status');focusContext=context();ignoreActive=true;if(nextGame(targetKind)){nextFeedback='';notice='';}else if(simpleGame(targetKind)){simpleFeedback='';notice='';if(targetKind==='connect4')connect4RevealTurn=true;}else if(targetKind==='memory'){notice=memoryStatus(candidate);memoryRevealEntry=true;}else if(targetKind==='chess')notice='';else announce('Neues Spiel begonnen. '+statusText(candidate));render();if(targetKind==='chess'){const result=await chessTurns.continueComputer(candidate);if(result.status==='engine-failed'&&live()&&kind==='chess'&&screen==='play')announce('Die Partie ist gespeichert. Der Computer konnte nicht ziehen. Bitte „Computerzug spielen“ erneut versuchen.');}else await save(targetKind);
   }catch(err){ctx.reportError?.(err,'games.start');announce('Das neue Spiel konnte nicht begonnen werden. Der bisherige Stand bleibt unverändert.');}finally{session.busy=false;render();}
  }
  function showRules(){if(kind==='chess')chessTurns.cancel();if(screen!=='rules')rulesOrigin=screen;screen='rules';render();}
@@ -210,7 +211,7 @@ export async function mount(root,ctx){
  function resumeRunning(k){
   if(!readable(k)||!states[k]||states[k].winner!==null)return;
   kind=k;screen='play';selected=null;confirming=null;reloadConfirm=null;dismissedResult=null;
-  if(k==='memory')memoryLevel=states[k].level||1;
+  if(k==='memory'){memoryLevel=states[k].level||1;memoryRevealEntry=true;}
   if(simpleGame(k)){simpleLevel=states[k].level||1;simpleFeedback='';if(k==='connect4')connect4RevealTurn=true;}
   if(nextGame(k)){nextLevel=states[k].level||1;nextFeedback='';if(k==='checkers')checkersRevealTurn=true;}
   if(k==='chess'){chessDraft={level:states[k].level||1,humanColor:chessHumanSide(states[k])===-1?'black':'white'};chessRevealBoard=true;}
@@ -292,7 +293,7 @@ export async function mount(root,ctx){
   }
   if((screen==='intro'&&s?.winner===null)||!s){
    const panel=el('section','','games-memory-preparation');add(panel,el('h3',s?'Dein Spiel wartet auf dich':'Wie viele Paare möchtest du finden?'),el('p',s?`${s.matches.length/2} von ${s.board.length/2} Paaren gefunden. Dein Spiel bleibt beim Fortsetzen unverändert.`:'Decke jeweils zwei Karten auf und finde die gleichen Bilder. Ohne Uhr, ganz in deinem Tempo.'));
-   if(s)panel.append(button('Weiterspielen',()=>{screen='play';notice=unsaved?notice:'';render();},'',true));
+   if(s)panel.append(button('Weiterspielen',()=>{screen='play';notice=unsaved?notice:'';memoryRevealEntry=true;render();},'',true));
    const label=el('label','Spielumfang auswählen','field'),select=el('select');select.id='games-level';select.setAttribute('aria-label','Spielumfang auswählen');select.setAttribute('data-g-focus','memory-level');for(const [value,text]of [['1','6 Paare · 12 Karten'],['2','12 Paare · 24 Karten']]){const option=el('option',text);option.value=value;select.append(option);}select.value=String(memoryLevel);select.addEventListener('change',()=>{memoryLevel=Number(select.value);});label.append(select);
    const begin=button(s?'Neues Spiel starten':'Spiel starten',()=>{memoryLevel=Number(select.value);return requestStart(memoryLevel);},s?'secondary':'');begin.setAttribute('data-g-focus','memory-start');begin.disabled=dirty.has(kind);add(panel,label,begin,button('So geht das Spiel',showRules,'secondary',true),button('Zurück zu den Spielen',exitGame,'secondary',true));parent.append(panel);return;
   }
@@ -463,6 +464,21 @@ export async function mount(root,ctx){
   const activeGame=Boolean(session.busy||dirty.size||(kind&&current()?.winner===null&&(screen==='play'||(screen==='rules'&&rulesOrigin==='play')))||crosswordDrafts.some(value=>value));
   ctx.setUpdateActivity?.('game',activeGame);
   syncBack();finishFocus();rendering=false;
+  if(memoryRevealEntry){
+   if(kind!=='memory'||screen!=='play')memoryRevealEntry=false;
+   else if(!session.busy){
+    memoryRevealEntry=false;
+    const view=doc.defaultView,entered=current();
+    if(hosted&&view?.matchMedia?.('(max-width: 480px)').matches)view.requestAnimationFrame(()=>{
+     if(!live()||kind!=='memory'||screen!=='play'||current()!==entered)return;
+     const status=root.querySelector('.games-memory-status'),card=root.querySelector('.games-memory-card');
+     const nav=doc.querySelector('.site-header > nav')?.getBoundingClientRect();
+     if(!status||!card||!nav)return;
+     const top=status.getBoundingClientRect().top,bottom=card.getBoundingClientRect().bottom;
+     if(top<nav.bottom||bottom>view.innerHeight)view.scrollBy({top:top-nav.height-8,behavior:'instant'});
+    });
+   }
+  }
   if(checkersRevealTurn&&!session.busy&&kind==='checkers'&&screen==='play'){
    checkersRevealTurn=false;
    const reveal=()=>{const stage=root.querySelector?.('.games-checkers-turn');if(!stage)return;const rect=stage.getBoundingClientRect?.(),height=doc.defaultView?.innerHeight||0,navBottom=Math.max(0,...[...(doc.querySelectorAll?.('.site-header > nav, nav')||[])].map(node=>node.getBoundingClientRect?.().bottom||0));if(rect&&height&&(rect.top<navBottom||rect.bottom>height))stage.scrollIntoView?.({block:'center',behavior:'instant'});};

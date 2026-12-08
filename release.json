@@ -8178,8 +8178,8 @@
       "sha256": "53b53afc4413395a096f45eed941f06dd889386b4dd7f0670cfe01ef1db7427d"
     },
     "media/decor/stofftuch-geschenk-2.svg": {
-      "bytes": 1110,
-      "sha256": "d66a315874eea87785928dfdf112c4554386613259affe33c29c813f5c77d508"
+      "bytes": 3961,
+      "sha256": "9f4433b19dad5a7664c0a1941af3300c735817b00c28466ece3047719f09c4c8"
     },
     "media/decor/stofftuch-geschenk-3.svg": {
       "bytes": 1000,
@@ -12334,8 +12334,8 @@
       "sha256": "4467e4b952582ef3779bcef3b13de4c115212948c78b5fb1c750768c0e44558f"
     },
     "modules/games.js": {
-      "bytes": 83934,
-      "sha256": "648da3012cf6fcd9186ee8861a5d2ab28521d2a28a2a23034a5c71150e966fc6"
+      "bytes": 84851,
+      "sha256": "9987374ee9b7d8ba7ea30a6c3d8311c6bccfdde96e3b4d0a904af9086962516d"
     },
     "modules/generated-recipe-images.mjs": {
       "bytes": 10776,
@@ -12572,7 +12572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "741aedcd225025de",
+  "release": "e8bfc8cb94ecb0a3",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -13806,6 +13806,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 34771999
+    "bytes": 34775767
   }
 }
