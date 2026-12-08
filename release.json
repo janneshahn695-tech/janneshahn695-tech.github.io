@@ -2,8 +2,8 @@
   "version": "0.1.0",
   "files": {
     "app.js": {
-      "bytes": 17383,
-      "sha256": "9822fa7492dded79170d31d987a1eda0405ca54001fb1a6af88268c03da93f74"
+      "bytes": 17324,
+      "sha256": "7594f908cb5f61bc18b9932743500eb2ce50907f689fab9bcaa2d9e9326e681d"
     },
     "backup.js": {
       "bytes": 6610,
@@ -12556,7 +12556,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "23446ebe77f2fbe2",
+  "release": "f9f8d86266944b3b",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -13786,6 +13786,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 33232336
+    "bytes": 33232277
   }
 }
