@@ -225,6 +225,7 @@
 /* Chess preparation and inline result keep the board central. */
 .games-chess-preparation { max-width: 40rem; padding: 1rem; border: 1px solid var(--games-line); border-radius: 18px; background: var(--games-paper); }
 .games-chess-preparation > button, .games-chess-result > button { width: 100%; margin-top: .65rem; }
+.games-chess-preparation > button[data-g-focus="chess-start"] { margin-top: .25rem; }
 .games-chess-result { padding: 1rem; border: 2px solid var(--games-forest); border-radius: 18px; background: #eaf1e5; }
 .games-chess-result h3 { font-size: clamp(1.4rem, 4vw, 2rem); }
 .games[data-games-kind="chess"] > h2 { margin-block: .25rem; }

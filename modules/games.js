@@ -260,14 +260,14 @@ export async function mount(root,ctx){
   const s=current();
   if(screen==='rules'){rules(parent);parent.append(button(rulesOrigin==='play'?'Zurück zum Spiel':'Zurück zur Vorbereitung',()=>{screen=rulesOrigin;render();},'',true));return;}
   if(!s||(screen==='intro'&&s.winner===null)){
-   const panel=el('section','','games-chess-preparation');add(panel,el('h3',s?'Deine Partie wartet auf dich':'Eine Partie in deinem Tempo'),el('p','Wähle deine Farbe und die Herausforderung. Weiß beginnt. Tippe später eine eigene Figur und dann ein markiertes Ziel an.'));
+   const panel=el('section','','games-chess-preparation');if(s)panel.append(el('h3','Deine Partie wartet auf dich'));
    if(s)panel.append(button('Weiterspielen',()=>{screen='play';notice=unsaved?notice:'';chessRevealBoard=true;render();},'',true));
    const field=(name,focus,values,value)=>{const label=el('label',name,'field'),select=el('select');select.setAttribute('aria-label',name);select.setAttribute('data-g-focus',focus);for(const [v,t]of values){const option=el('option',t);option.value=String(v);select.append(option);}select.value=String(value);label.append(select);panel.append(label);return select;};
    const level=field('Schwierigkeit des Computers','chess-level',CHESS_PROFILES.map(p=>[p.level,`${p.level} · ${p.label}`]),chessDraft.level);level.id='games-level';
    const color=field('Deine Farbe im neuen Spiel','chess-color',[['white','Weiß · du beginnst'],['black','Schwarz · der Computer beginnt']],chessDraft.humanColor);
    level.addEventListener('change',()=>{chessDraft.level=Number(level.value);});color.addEventListener('change',()=>{chessDraft.humanColor=color.value;});
-   panel.append(el('p','Zehn unterschiedliche Computer-Einstellungen. Die Spielstärke ist nicht als Turnierwertung gemessen.','muted'));
-   const begin=button(s?'Neues Spiel starten':'Spiel starten',()=>requestStart(Number(level.value),color.value),s?'secondary':'');begin.setAttribute('data-g-focus','chess-start');begin.disabled=dirty.has('chess');add(panel,begin,button('So geht das Spiel',showRules,'secondary',true),button('Zurück zu den Spielen',exitGame,'secondary',true));parent.append(panel);return;
+    const begin=button(s?'Neues Spiel starten':'Spiel starten',()=>requestStart(Number(level.value),color.value),s?'secondary':'');begin.setAttribute('data-g-focus','chess-start');begin.disabled=dirty.has('chess');add(panel,begin,button('So geht das Spiel',showRules,'secondary',true));
+  add(panel,el('p','Wähle deine Farbe und die Herausforderung. Weiß beginnt. Tippe später eine eigene Figur und dann ein markiertes Ziel an.'),el('p','Zehn unterschiedliche Computer-Einstellungen. Die Spielstärke ist nicht als Turnierwertung gemessen.','muted'),button('Zurück zu den Spielen',exitGame,'secondary',true));parent.append(panel);return;
   }
   const focused=root.hasAttribute('data-chess-focused');
   const boardParent=focused?el('div','','games-chess-board-area'):parent;
