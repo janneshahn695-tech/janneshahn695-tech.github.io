@@ -34,3 +34,6 @@
 @media (max-width:480px) {
   .words-module > h2 { overflow-wrap:normal; word-break:normal; font-size:1.15rem; }
 }
+
+/* Separate full-width touch targets for the dictionary attribution links. */
+.words-module .licensed-expansion details > a { display:flex; align-items:center; min-height:44px; margin-block:.35rem; padding:.45rem .6rem; }
