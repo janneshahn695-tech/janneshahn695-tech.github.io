@@ -19454,8 +19454,8 @@
       "sha256": "790f38010e5ae1bcc47af02d6a059031fdc8d6d434f9a58d0426826bc317d446"
     },
     "modules/texts.js": {
-      "bytes": 31482,
-      "sha256": "3715c9cb92c5d4b848e862905ceeb9d19c90dfdbc0cc94f2581b5cac6e2664ef"
+      "bytes": 31904,
+      "sha256": "0fba012ddf678aea344708a35382f21a62f56b7ff08d29f3f5b60aad3ef19009"
     },
     "modules/update-candidate-notice.mjs": {
       "bytes": 5052,
@@ -19572,7 +19572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "a900f6a4804ba3e8",
+  "release": "b5848f14178f446c",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -20827,6 +20827,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 42030710
+    "bytes": 42031132
   }
 }

@@ -203,6 +203,12 @@ export function mount(root,ctx) {
       if(lastCorrection)corrections.append(button('Letzte Korrektur rückgängig machen',()=>{
         if(draft.value!==lastCorrection.after){correctionsStatus.textContent='Der Text wurde inzwischen geändert. Die frühere Korrektur wird deshalb nicht automatisch rückgängig gemacht.';return;}
         const previous=lastCorrection.before;lastCorrection=null;draft.value=previous;literals.text=previous;lineEndHint();dirty();correctionSnapshot=previous;showCorrections('Letzte Korrektur rückgängig gemacht.');
+        const restored=corrections.querySelector('[data-text-correction] button');
+        if(restored){
+          restored.focus({preventScroll:true});
+          const box=restored.getBoundingClientRect(),navBottom=document.querySelector('.site-header>nav')?.getBoundingClientRect().bottom??0;
+          if(box.top<Math.max(0,navBottom)||box.bottom>window.innerHeight)restored.scrollIntoView({block:'center'});
+        }
       },true));
       correctionsStatus.textContent=message;corrections.append(correctionsStatus);
     }
