@@ -31,13 +31,16 @@ export function createDictionary({load,indexPin,maxCachedShards=4}) {
   const pin=idx.shards.find(s=>s.path===path);if(!pin)throw new Error('unadmitted shard');
   const x=await read(path,pin,65536);cache.set(path,x);while(cache.size>maxCachedShards)cache.delete(cache.keys().next().value);return x;
  }
- return Object.freeze({metrics,async lookup(query,{limit=5,fuzzy=true}={}){
+ return Object.freeze({metrics,async lookup(query,{limit=5,fuzzy=true,preferNormalizedLemma=false}={}){
   if(typeof query!=='string'||query.length>100||/[\u0000-\u001f\u007f]/.test(query))return {matches:[],total:0,mode:'invalid'};
   const q=normalize(query);if(!q)return {matches:[],total:0,mode:'empty'};
   limit=Math.min(5,Math.max(1,Number.isInteger(limit)?limit:5));const idx=await index();
   let words=Object.hasOwn(idx.aliases,q)?idx.aliases[q]:[];if(!Array.isArray(words))throw new Error('alias schema');let mode='exact-or-declared-form';
   if(!words.length&&fuzzy&&q.length>=3){words=Object.keys(idx.locations).filter(w=>near(q,normalize(w)));mode='typo-suggestion';}
-  words=[...new Set(words)].sort((a,b)=>(a===query?-1:b===query?1:a<b?-1:a>b?1:0));const total=words.length;const matches=[];
+  const historical=(a,b)=>(a===query?-1:b===query?1:a<b?-1:a>b?1:0);
+  const lemmaRank=w=>w===query?0:normalize(w)===q?1:2;
+  const compare=preferNormalizedLemma&&mode==='exact-or-declared-form'?(a,b)=>lemmaRank(a)-lemmaRank(b)||historical(a,b):historical;
+  words=[...new Set(words)].sort(compare);const total=words.length;const matches=[];
   for(const w of words.slice(0,limit)){const body=await shard(idx,idx.locations[w]);if(!Object.hasOwn(body,w)||!body[w].entries?.length)throw new Error('missing headword');matches.push(body[w]);}
   return {matches,total,mode,datasetId:idx.datasetId};
  },clear(){cache.clear();indexPromise=undefined;}});
