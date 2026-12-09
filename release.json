@@ -15233,9 +15233,21 @@
       "bytes": 308398,
       "sha256": "3e420d6e8f814605eeee472a60f1253da5ba02474f39e78c534012cea842bf66"
     },
+    "media/generated/klare-gemuese-nudelsuppe-20261209.jpg": {
+      "bytes": 314170,
+      "sha256": "4c9c2a409503562f01883e6ba13fa697c2d3ab7b101ebca0cbe2ed1c0cf395b8"
+    },
     "media/generated/kraeuter-quark-20261203.jpg": {
       "bytes": 298447,
       "sha256": "14b8892e5e9f9e8a5e98fd4ec95def52bccfcf8c8e0cd12b6762a88f49c4b74e"
+    },
+    "media/generated/kuerbis-ingwer-suppe-20261209.jpg": {
+      "bytes": 212089,
+      "sha256": "0e59c4c6c55199f015c2450b2ef3c2fd04d205c908d4ecef9894490ae1586a8b"
+    },
+    "media/generated/linsen-kartoffelhaube-20261209.jpg": {
+      "bytes": 381434,
+      "sha256": "ef7e6b7b43c170c22d5dafb795ed8f163c3b38dc17aea6725e55f8983d702826"
     },
     "media/generated/linsen-tomaten-topf-20261208.jpg": {
       "bytes": 247989,
@@ -19294,8 +19306,8 @@
       "sha256": "4f68ff6a3cc6b9b93475f399808049af7ceec83c5c5eab80ff7975ef31c101d3"
     },
     "modules/generated-recipe-images.mjs": {
-      "bytes": 16425,
-      "sha256": "580abc0966f0c2c77e8a724cbf56163bf37c505ad3f698cf1c256ee2bb2f8c00"
+      "bytes": 18618,
+      "sha256": "97af05284ac926cca09070df23bc5b297800a301177bee76af424875a85e0d41"
     },
     "modules/help-domain.js": {
       "bytes": 795,
@@ -19528,7 +19540,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "60937431aca4c746",
+  "release": "07199285b3100e34",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -19792,7 +19804,10 @@
       "/media/generated/kartoffel-pfannenfladen-20261209.jpg",
       "/media/generated/kichererbsen-kokos-curry-20261209.jpg",
       "/media/generated/kichererbsen-salat-20261203.jpg",
+      "/media/generated/klare-gemuese-nudelsuppe-20261209.jpg",
       "/media/generated/kraeuter-quark-20261203.jpg",
+      "/media/generated/kuerbis-ingwer-suppe-20261209.jpg",
+      "/media/generated/linsen-kartoffelhaube-20261209.jpg",
       "/media/generated/linsen-tomaten-topf-20261208.jpg",
       "/media/generated/ofen-wurzelgemuese-20261208.jpg",
       "/media/generated/pfannkuchen-20261203.jpg",
@@ -20772,6 +20787,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 38066719
+    "bytes": 38976605
   }
 }
