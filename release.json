@@ -12446,8 +12446,8 @@
       "sha256": "ad8915a955988b26d638d8a830e32fea6d1a3a1e37dd3a685d7368fe093d8911"
     },
     "modules/text-print.css": {
-      "bytes": 2064,
-      "sha256": "15f9741b7635d68778ae57b8b281646aea42926f7c750c73acde0206681229d0"
+      "bytes": 2223,
+      "sha256": "988cc9e7c849440761b74714c1fc263fa7723ffb170ab549b6e389473ce23edb"
     },
     "modules/text-print.mjs": {
       "bytes": 4387,
@@ -12588,7 +12588,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "853236930e2b6817",
+  "release": "bf8633d27e270822",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -13826,6 +13826,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 36494105
+    "bytes": 36494264
   }
 }
