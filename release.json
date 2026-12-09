@@ -19290,8 +19290,8 @@
       "sha256": "a84ed8136ece1843aa9e274f1e77ae8c6b74334080ff7362aa1dee5eb5a8da8a"
     },
     "modules/decor.js": {
-      "bytes": 15376,
-      "sha256": "34f982f534183cc9247f7c969b732a01c65d1bc450fa29c0b9d0ca69b0f36d6f"
+      "bytes": 15741,
+      "sha256": "d2146ccd86b28da95c5d779f578584263826863ebbcb0f719a9d19055fec4a59"
     },
     "modules/deployment-capabilities.mjs": {
       "bytes": 296,
@@ -19572,7 +19572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "b5848f14178f446c",
+  "release": "8de877d64d09cad4",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -20827,6 +20827,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 42031132
+    "bytes": 42031497
   }
 }
