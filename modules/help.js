@@ -362,7 +362,7 @@ export async function mount(root, ctx) {
     const feedback=el('p',kind === 'type' && practiceText ? 'Dein Text steht nur in diesem Übungsfeld.' : kind === 'tap' && tapFeedback ? tapFeedback : 'Du kannst dir Zeit lassen.','help-feedback');feedback.setAttribute('role','status');
     if(kind === 'tap') {
       let tapControl;
-      tapControl=button('◎ Hier tippen',event => {practiceTapCount++;feedback.textContent=practiceTapCount===1 ? 'Gut gemacht! Du hast einmal getippt.' : `Gut gemacht! ${practiceTapCount} einzelne Tipps. Es wird nichts bestellt oder verschickt.`;if(event?.detail===0&&document.activeElement===tapControl)feedback.scrollIntoView({block:'center'});});
+      tapControl=button('◎ Hier tippen',event => {practiceTapCount++;feedback.textContent=practiceTapCount===1 ? 'Gut gemacht! Du hast einmal getippt.' : `Gut gemacht! ${practiceTapCount} einzelne Tipps. Es wird nichts bestellt oder verschickt.`;feedback.scrollIntoView({block:event?.detail===0&&document.activeElement===tapControl?'center':'nearest'});});
       panel.append(tapControl);
     } else if(kind === 'type') {
       const label=el('label','Dein Übungswort'); label.htmlFor='help-practice-word';
