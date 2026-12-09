@@ -15189,6 +15189,10 @@
       "bytes": 269234,
       "sha256": "59ab28ac648e5bb49e0b19a44d0a79e08d158077db79a56c35bdcd0fcf2fcc5d"
     },
+    "media/generated/blumenkohl-kaese-gratin-20261209.jpg": {
+      "bytes": 461660,
+      "sha256": "2b48b41db4c0ecd4d0b256683a6a74e9f71e4e3b3c38f4ac1bb1f8da692246c7"
+    },
     "media/generated/bohnen-fruehstueck-toast-20261209.jpg": {
       "bytes": 397613,
       "sha256": "ad74438f46d639660188d714b2fc45650034d96abe367fbf311ae51ea34e49e4"
@@ -15208,6 +15212,14 @@
     "media/generated/gemuese-reispfanne-20261203.jpg": {
       "bytes": 318437,
       "sha256": "38d0c3bd336f387479be40d7a25b5fd6b9fa4eae9c0c55e3e5817398abe48bff"
+    },
+    "media/generated/graupen-pilz-eintopf-20261209.jpg": {
+      "bytes": 343139,
+      "sha256": "8eb8d9fe97ee2274b05b46574a2876fbb558ac9104172621fc1e179df7925434"
+    },
+    "media/generated/haehnchen-paprika-schmortopf-20261209.jpg": {
+      "bytes": 409175,
+      "sha256": "04f4f607dc325bbc633bb8c1c0b1e8fd7f0d558c7cc3e3b4acb563c7d5cba319"
     },
     "media/generated/hefeknoten-broetchen-20261209.jpg": {
       "bytes": 428087,
@@ -15268,6 +15280,10 @@
     "media/generated/pilz-risotto-20261209.jpg": {
       "bytes": 316676,
       "sha256": "a0a49b4844c7266feefe5a7151140832148c454cbfae4a588724a6cfdbae9c29"
+    },
+    "media/generated/rind-kohl-schmortopf-20261209.jpg": {
+      "bytes": 429850,
+      "sha256": "1397a56aedc390fa90d0eb2ad74d85f92fa3384593d08571c80a1a05dcf4438e"
     },
     "media/generated/schinken-erbsen-nudeln-20261208.jpg": {
       "bytes": 327300,
@@ -19306,8 +19322,8 @@
       "sha256": "4f68ff6a3cc6b9b93475f399808049af7ceec83c5c5eab80ff7975ef31c101d3"
     },
     "modules/generated-recipe-images.mjs": {
-      "bytes": 18618,
-      "sha256": "97af05284ac926cca09070df23bc5b297800a301177bee76af424875a85e0d41"
+      "bytes": 21744,
+      "sha256": "82656f3a255f6dd21a3f769176b66ede5d0acf6b2e1d220dd1f4b105f9c93b0c"
     },
     "modules/help-domain.js": {
       "bytes": 795,
@@ -19540,7 +19556,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "07199285b3100e34",
+  "release": "d6fcae0ffe07b54d",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -19793,11 +19809,14 @@
       "/media/generated/apfel-streusel-20261203.jpg",
       "/media/generated/bananen-kastenkuchen-20261208.jpg",
       "/media/generated/beeren-quark-20261203.jpg",
+      "/media/generated/blumenkohl-kaese-gratin-20261209.jpg",
       "/media/generated/bohnen-fruehstueck-toast-20261209.jpg",
       "/media/generated/bohnen-mais-chili-20261209.jpg",
       "/media/generated/couscous-zucchini-20261208.jpg",
       "/media/generated/erdnuss-tofu-nudeln-20261209.jpg",
       "/media/generated/gemuese-reispfanne-20261203.jpg",
+      "/media/generated/graupen-pilz-eintopf-20261209.jpg",
+      "/media/generated/haehnchen-paprika-schmortopf-20261209.jpg",
       "/media/generated/hefeknoten-broetchen-20261209.jpg",
       "/media/generated/kakao-griess-fruehstueck-20261208.jpg",
       "/media/generated/kartoffel-lauch-suppe-20261203.jpg",
@@ -19813,6 +19832,7 @@
       "/media/generated/pfannkuchen-20261203.jpg",
       "/media/generated/pilz-klappomelett-20261208.jpg",
       "/media/generated/pilz-risotto-20261209.jpg",
+      "/media/generated/rind-kohl-schmortopf-20261209.jpg",
       "/media/generated/schinken-erbsen-nudeln-20261208.jpg",
       "/media/generated/spinat-ruehrei-20261208.jpg",
       "/media/generated/tomaten-pasta-20261203.jpg",
@@ -20787,6 +20807,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 38976605
+    "bytes": 40623555
   }
 }
