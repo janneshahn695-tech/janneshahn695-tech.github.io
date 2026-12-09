@@ -15265,6 +15265,10 @@
       "bytes": 247989,
       "sha256": "3279e6758fbdc0d59d4e49ae3ff8633b41a2fb862d143bc7c09897d3816f8e40"
     },
+    "media/generated/milchreis-pfirsich-auflauf-20261209.jpg": {
+      "bytes": 279171,
+      "sha256": "a79b403635e63b624e5a60be42273a39b051a6da8ba68debf7ee08bd265c6e8b"
+    },
     "media/generated/ofen-wurzelgemuese-20261208.jpg": {
       "bytes": 262422,
       "sha256": "c9451ca3ed2ceb2e7f0db59b5ba650a15cd1284a2ceffc1345e6815f60f35d68"
@@ -15281,6 +15285,10 @@
       "bytes": 316676,
       "sha256": "a0a49b4844c7266feefe5a7151140832148c454cbfae4a588724a6cfdbae9c29"
     },
+    "media/generated/pochierte-birnen-schokolade-20261209.jpg": {
+      "bytes": 326082,
+      "sha256": "d1498965a2866be126f70a9dbf9117b334a99c7d0dba2b0da9c66f866c000298"
+    },
     "media/generated/rind-kohl-schmortopf-20261209.jpg": {
       "bytes": 429850,
       "sha256": "1397a56aedc390fa90d0eb2ad74d85f92fa3384593d08571c80a1a05dcf4438e"
@@ -15289,6 +15297,10 @@
       "bytes": 327300,
       "sha256": "473983eba94015c66bfcc8cf88f81cf91a07aa379ae8678c48c186ec216f4baf"
     },
+    "media/generated/spinat-ricotta-cannelloni-20261209.jpg": {
+      "bytes": 506133,
+      "sha256": "5eec765fffdb26b61d448d25662986e568389b9da8522a7ab7e3eb48fb078030"
+    },
     "media/generated/spinat-ruehrei-20261208.jpg": {
       "bytes": 266438,
       "sha256": "49f61f34b9097c35df226193d3c82084d57f9828cac32aabaf104f859d4cca86"
@@ -15296,6 +15308,10 @@
     "media/generated/tomaten-pasta-20261203.jpg": {
       "bytes": 291374,
       "sha256": "b49226d1dadd32ae6b68c706b276b71bea1622981287ef81ae3732c4d2adea21"
+    },
+    "media/generated/vanillepudding-beerensosse-20261209.jpg": {
+      "bytes": 292086,
+      "sha256": "f6a107b47e0f52fb7fa97e59b4472b4fc4e975afb1bc6d58340b78978b42d826"
     },
     "media/generated/zwiebel-tarte-ohne-hefe-20261209.jpg": {
       "bytes": 414734,
@@ -19322,8 +19338,8 @@
       "sha256": "4f68ff6a3cc6b9b93475f399808049af7ceec83c5c5eab80ff7975ef31c101d3"
     },
     "modules/generated-recipe-images.mjs": {
-      "bytes": 21744,
-      "sha256": "82656f3a255f6dd21a3f769176b66ede5d0acf6b2e1d220dd1f4b105f9c93b0c"
+      "bytes": 24564,
+      "sha256": "9423d3ab44c6fd9c933ed5969af4596a50f9f09434a191a560bede1022fcb007"
     },
     "modules/help-domain.js": {
       "bytes": 795,
@@ -19556,7 +19572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "d6fcae0ffe07b54d",
+  "release": "20ac79b8e231217e",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -19828,14 +19844,18 @@
       "/media/generated/kuerbis-ingwer-suppe-20261209.jpg",
       "/media/generated/linsen-kartoffelhaube-20261209.jpg",
       "/media/generated/linsen-tomaten-topf-20261208.jpg",
+      "/media/generated/milchreis-pfirsich-auflauf-20261209.jpg",
       "/media/generated/ofen-wurzelgemuese-20261208.jpg",
       "/media/generated/pfannkuchen-20261203.jpg",
       "/media/generated/pilz-klappomelett-20261208.jpg",
       "/media/generated/pilz-risotto-20261209.jpg",
+      "/media/generated/pochierte-birnen-schokolade-20261209.jpg",
       "/media/generated/rind-kohl-schmortopf-20261209.jpg",
       "/media/generated/schinken-erbsen-nudeln-20261208.jpg",
+      "/media/generated/spinat-ricotta-cannelloni-20261209.jpg",
       "/media/generated/spinat-ruehrei-20261208.jpg",
       "/media/generated/tomaten-pasta-20261203.jpg",
+      "/media/generated/vanillepudding-beerensosse-20261209.jpg",
       "/media/generated/zwiebel-tarte-ohne-hefe-20261209.jpg",
       "/media/help/alarm-handy-1.svg",
       "/media/help/alarm-handy-2.svg",
@@ -20807,6 +20827,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 40623555
+    "bytes": 42029847
   }
 }
