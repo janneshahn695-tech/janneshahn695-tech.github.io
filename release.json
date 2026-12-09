@@ -7697,6 +7697,2970 @@
       "bytes": 3212,
       "sha256": "bfa9aed2ab7b6eec7b7e9a89d538584552c350b2575d86636e11e1fef7074d49"
     },
+    "data/german-dictionary-final-9651-20261209/index.json": {
+      "bytes": 1517696,
+      "sha256": "8f26e399ea46c0803255e98085b4130d7d9d314f326ad0beac36b055f271bf97"
+    },
+    "data/german-dictionary-final-9651-20261209/notice.html": {
+      "bytes": 2394,
+      "sha256": "d7f2984b7066a1d60c33db13aab92db710463bee2d1c6cc9f2c6367f0b45b6b8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0000.json": {
+      "bytes": 64604,
+      "sha256": "67e29f5f77c049312b0dbf5ddd44af8ecc61fbafd0ac08013fafd0b1f49a0f0a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0001.json": {
+      "bytes": 65449,
+      "sha256": "495bc89ac30b40952be5d494451fe7c2538c7ec51cb450f72a2751b128d062bf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0002.json": {
+      "bytes": 63004,
+      "sha256": "45ce5feb3be44aef08415485ab4da1e3429433ef0d05aafc9795df8dd3c9fe98"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0003.json": {
+      "bytes": 65214,
+      "sha256": "982929daa7a20f5b4d8aa878e906c06f2b9c01e560ba58a625319b856c58aba6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0004.json": {
+      "bytes": 64754,
+      "sha256": "dbb510a3b378101b9d5d832d3f2bd9dddd9067ca22566bc6e50138294015f57f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0005.json": {
+      "bytes": 64301,
+      "sha256": "d9f945b633164aa8bbfeecf6eaf8402b98c6274b43512dbebc519d94d173dc5e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0006.json": {
+      "bytes": 65222,
+      "sha256": "ac3e04b5e578412c1b47c8780b8d2aa4afa52c546f0687c2bca7d54e686f2458"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0007.json": {
+      "bytes": 64351,
+      "sha256": "0b21e964bd35d6401e1cd6a1ab8c5c0d7382793d015976cbc75b0e95b5232703"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0008.json": {
+      "bytes": 65456,
+      "sha256": "1aed4614d20e40d67cdf25e52a05ac9fd056e97fb35969b8b5ddb1f18b49cfcb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0009.json": {
+      "bytes": 65229,
+      "sha256": "99402cd8fe50f0c81bbc2ee0a2f2264a539b9b4013f7f53dff4544e2fea120f8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0010.json": {
+      "bytes": 64271,
+      "sha256": "a40ee138c3397cdcc21475d1bd8e42ee7ce3348a2dff77cc289998405f4f7e44"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0011.json": {
+      "bytes": 65475,
+      "sha256": "1bdf1530be0d46a8a0aed0eed8b377323ea60d51a55686aab2faf45ef9653e9c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0012.json": {
+      "bytes": 64599,
+      "sha256": "36aa9696b69a90930ee1ab868f3e5b471ae741fb89e085f4daf8d0cdc0b592f1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0013.json": {
+      "bytes": 64616,
+      "sha256": "d68513f2dbfc336749179a98980ec04c29b3f94c16cf5f1fe71cee745efe0496"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0014.json": {
+      "bytes": 65349,
+      "sha256": "4b11ac831302329281ccbcd013c520d015a482516dac8e340236082d8d2115e4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0015.json": {
+      "bytes": 64949,
+      "sha256": "b9c6f9fc789c7f820c378c61d824cf18eae09c33b5e1fce8f6cc022c720f0edc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0016.json": {
+      "bytes": 64096,
+      "sha256": "de6a90e74d1bc223d53c00d67e8c600cb9dbb8a3fbf792634320df8eab87dce8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0017.json": {
+      "bytes": 64971,
+      "sha256": "3d24a84e9f2b94cb7209b3bfea4275353fc97cef316531bac87bd2036d22be14"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0018.json": {
+      "bytes": 65501,
+      "sha256": "839d40dfa23c1abe1f6348b22200b0b5f90f45d9bdbd0804c98c1fa624d235b2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0019.json": {
+      "bytes": 65449,
+      "sha256": "4dbce30e1c083501958d231b37949471a5be50ecb6017dd0d20b143e28070694"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0020.json": {
+      "bytes": 63901,
+      "sha256": "bdd000d7b7fc1829d4bdbabab189f1a3e0b80333b521a86f4a8d12dfc8c441bf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0021.json": {
+      "bytes": 65053,
+      "sha256": "6da60efca993e634f37bb8c38a7252824b087fc1d002c65ce68252b3e42023c1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0022.json": {
+      "bytes": 64637,
+      "sha256": "acd132793e1bcc263cb34cfdcbfb4a98dd28fa5c5e1901c8c24d9d97befbfdc3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0023.json": {
+      "bytes": 65000,
+      "sha256": "417addcf7a40b83ca70707977ece289d83e7e2808b1323b5fb7651496c687a92"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0024.json": {
+      "bytes": 64842,
+      "sha256": "b06a3001c1757e380cd27b6ef94602da6bc8cc1bdd0d50f737a41bec3c387f59"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0025.json": {
+      "bytes": 64343,
+      "sha256": "63ef85d5e00d97ac676bbe4d1f81fb3f21c453cd4d3b2ea98c195ae0df52cea6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0026.json": {
+      "bytes": 64638,
+      "sha256": "4931f83aea1e551fd31b0380671c018a9dc9751c02c2851677be3d5e31f67be3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0027.json": {
+      "bytes": 65517,
+      "sha256": "e0d9e654edcfadd567c3801e04657dc839cefca5482d51916e372a0c64aaffec"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0028.json": {
+      "bytes": 65147,
+      "sha256": "3f959eef895a90463843cdff66ee29c5e2bac12d832a820d18fa5cf5dbd991f2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0029.json": {
+      "bytes": 64025,
+      "sha256": "247682d0d56f26759dd27d6b08826f0093f04869b72bf2a48b33c9143500ece9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0030.json": {
+      "bytes": 63759,
+      "sha256": "fe6368d4e605295bda1ed471a48716d426cb6cdc44b4efed6050e6fc89814fc6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0031.json": {
+      "bytes": 65385,
+      "sha256": "c54d5ee209186bfc5f9919bc57f788552251a0f4a40ae81d4578bcaa736a7ad0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0032.json": {
+      "bytes": 65256,
+      "sha256": "27e5f6f2fb261e8a79304c0e336fdd3596e7c701d27e85bf3520dbaaa8fc3ec8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0033.json": {
+      "bytes": 65058,
+      "sha256": "e22d50fd0fca237ce4d10b704439c63813f63d540d0a29f37423a07f17bbc8fc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0034.json": {
+      "bytes": 64848,
+      "sha256": "e38abb9b54adaa5a7037b54486b551a12687568ebd45b48013a762a9ac3c7df7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0035.json": {
+      "bytes": 64661,
+      "sha256": "cb528cee4f6979972cc3e572745647887f039e8f521da48aa211b17399db59e7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0036.json": {
+      "bytes": 64602,
+      "sha256": "f13303bdc4467bb0ecb4a69a95e663484e9790b2c02409b6ccb78f1103eecb9c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0037.json": {
+      "bytes": 64973,
+      "sha256": "993cfeaf7053b4e4a6d021f04fb0ed878668194d6773012f489919baa1b4f6b3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0038.json": {
+      "bytes": 63452,
+      "sha256": "24126f54b78555e2ece9f48d32caf6bb74d81fa5259b5a633548f0e9f6e63ca0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0039.json": {
+      "bytes": 65454,
+      "sha256": "8415fca9d485f2f7d4b2404ee2efaf49e210d44fce02eea6973e8e4cf4290b7b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0040.json": {
+      "bytes": 64357,
+      "sha256": "b991c74a87e1bfe2034621c596993c23939e7710205d2558ee071c40cb4ea2f9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0041.json": {
+      "bytes": 64130,
+      "sha256": "bc994b3fa68dfe7f3d6e5575f79b8ef4422c6998ce33312352d090a383aa8056"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0042.json": {
+      "bytes": 63648,
+      "sha256": "83ba67446153b3913c13afd2526711003e245227ab35952cf44b47ee7db01365"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0043.json": {
+      "bytes": 65061,
+      "sha256": "78080a863c860d47394e96412b44a9bbdd84c3f12e037893b1e3852dd5a063d8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0044.json": {
+      "bytes": 65292,
+      "sha256": "0be4db0a2d70ba1ebd8d54087a6e5b74c157d0e95cf2fbdf4a112b6040f59d6b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0045.json": {
+      "bytes": 65367,
+      "sha256": "f9ac1f9812ae19083513a7e61665f0aae6b4e6de2fb863e1d3eb584c3cc7db60"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0046.json": {
+      "bytes": 64373,
+      "sha256": "0dddc0f8ea2e1fdd7442b9ad12b8a16d5c8571af2739cf59c628d9d0585a48df"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0047.json": {
+      "bytes": 64604,
+      "sha256": "826837ef03b4ac1cce36f86f92a95e3c59251e8660907d229ed691242a40d856"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0048.json": {
+      "bytes": 64817,
+      "sha256": "fe7e455d99c65cb02092492929c693b616f1c9f8a037b57fbe56cb15fd14d0ca"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0049.json": {
+      "bytes": 64912,
+      "sha256": "56d56c1231e71b80a80d857f487ed97ea3e656b7a1070ca53b6bdb266fcac696"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0050.json": {
+      "bytes": 65329,
+      "sha256": "812ef86c9372df96e824042af11b06391a80680f32e99cd5167d3c667b00f381"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0051.json": {
+      "bytes": 64883,
+      "sha256": "adc883e9285ef7e76c9f2985d6ddcf35fd5f0aafee420125644208bb7859aef9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0052.json": {
+      "bytes": 65066,
+      "sha256": "5a0c921779cae0dd932d94922f8b7cc7af98a0609325609931e27faba6b5a1a5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0053.json": {
+      "bytes": 64947,
+      "sha256": "b80aa9f1c003ad5aff22ed1e4d5ee0780ec9e5cfd151067efb94f32e4085f35a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0054.json": {
+      "bytes": 65227,
+      "sha256": "ef4ff942a6ba743e0e52b094e6279e999780b171391030fa85fdef342c92fb5c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0055.json": {
+      "bytes": 63714,
+      "sha256": "7415c537c81d0c1cccd119d8f611ca147d2263928df202d12f583c92a8188cfc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0056.json": {
+      "bytes": 62237,
+      "sha256": "63358d7f50e8222fb4a654269ed36c1f9dff16c585db965967f23e338eda3670"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0057.json": {
+      "bytes": 65517,
+      "sha256": "8b75a8359c9b2aa72ae41c4e074460eb6c6afcbe504bd13e3fbf0347906bc179"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0058.json": {
+      "bytes": 64335,
+      "sha256": "7214a9607b63a7c745ade691ad0be101e008419c6a962ab9a96c373629d0b2a6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0059.json": {
+      "bytes": 65101,
+      "sha256": "ed4f247a55f001c09a8eb7d67b0f414ae3ce26b6dd818e8ec3fe8c0333df2da1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0060.json": {
+      "bytes": 65260,
+      "sha256": "ecc6f45ffa01e50e2bf3511dfaed7da2e4e4b93f2f8e4b0232c52dce773071ca"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0061.json": {
+      "bytes": 65397,
+      "sha256": "e0a75be32ec814c9386d1b0e693bfcd4f0a840c76fd1cb4517da18b7ea95bd44"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0062.json": {
+      "bytes": 64724,
+      "sha256": "f55fae1fcfa29e9848caf08b795ff5e5582c362a50a5c92127c1d24834a7e252"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0063.json": {
+      "bytes": 64719,
+      "sha256": "d1961034878c020f388f1dcc20cb6f18443a2e7e9e76d450352914bd703eb3dd"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0064.json": {
+      "bytes": 64609,
+      "sha256": "2495d90dbb927b3d335699b28e24f9c346cebda9ae9de3a6326433b576b3d7f5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0065.json": {
+      "bytes": 64463,
+      "sha256": "c6ad22d68a409ba1dc6567878917aff2d78fbe1662cbaedc3cc9a228a0681b24"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0066.json": {
+      "bytes": 64734,
+      "sha256": "3a459852de95aabe0d42e64ce06a4226fe0d563041836fb18a92c8c2547c3f5c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0067.json": {
+      "bytes": 65080,
+      "sha256": "565ae1c737c15dc3a611f2ce1b0af4a9dd3533d39e26e4fed035c8c4970756fe"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0068.json": {
+      "bytes": 65072,
+      "sha256": "ea3c192f0332803657997c7c5df9e59d46bd56e856435195e63a2235c1d880e0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0069.json": {
+      "bytes": 65385,
+      "sha256": "a2583968d0a41be10b7a46f3d62c0731c575f108c0bb1a33d9ec5fdbdc2f5a41"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0070.json": {
+      "bytes": 65133,
+      "sha256": "d7f733e16ee573be779e80d2a8cb097b84e9980d40810e8de27bcffc7ebcb113"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0071.json": {
+      "bytes": 64569,
+      "sha256": "de05dbc123d2f4a5ae1f8c83a9b59aafc61bdf0d58744b183f5e18b8d9dfc450"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0072.json": {
+      "bytes": 65009,
+      "sha256": "a800180aad4edd496236f935b15bf6ba0bc0094ea0966e514fdc92b4ee4c5c01"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0073.json": {
+      "bytes": 65518,
+      "sha256": "3f812175deb27872e81d88f5721831e628aec5e88e8e2e6876fb6d2544d8c10c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0074.json": {
+      "bytes": 65077,
+      "sha256": "336c3b7078f3a8a2e8c5e7fe6bb94f2face859d94cbded576de208100593ccdd"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0075.json": {
+      "bytes": 64309,
+      "sha256": "a992f042bd5c93934da4259618ed05d38c6ab4acca7a0d533fdf15236affd57f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0076.json": {
+      "bytes": 64644,
+      "sha256": "638279251efc9b66635cfbad93e153c81984baa982bae58e4ffbbe9886ef0c34"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0077.json": {
+      "bytes": 65218,
+      "sha256": "e4b5eea15121d39de91ff8e0c3daf239bd5cc7f06751028f462ce7f3915090a2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0078.json": {
+      "bytes": 65499,
+      "sha256": "7d20b08562d1165e6c82ee43fe24ecd80d8e4c849475cd5dbcac08980b423874"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0079.json": {
+      "bytes": 65081,
+      "sha256": "cb212a73b5a71b32775af561937de2633c99f01fdef88f91cfb5ee352baad5cf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0080.json": {
+      "bytes": 63765,
+      "sha256": "8e5970362cb1f128a1e18a1b2ef216ca431e9a3140773d9ae2ad527bb37c21ae"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0081.json": {
+      "bytes": 64735,
+      "sha256": "032a1040b11b03eac9067dab5c5f2706bd07df59ffae37073469e941236f7917"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0082.json": {
+      "bytes": 63842,
+      "sha256": "1a74e9dbb7834b6c015211351eed8677c00e0005f2bc25987c4e3c1a72fb7dc8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0083.json": {
+      "bytes": 64415,
+      "sha256": "4cc9452ff7dd8919e617c1f1feb53aec4bcf5b47a61e757f32dfb511eccbe3ee"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0084.json": {
+      "bytes": 64946,
+      "sha256": "1d4679c308635d36319f651176623a2eb950d6816963ff4c89d0246363468901"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0085.json": {
+      "bytes": 65449,
+      "sha256": "bfa1f7dab47a9e88121a2b49647dbe987857a127d24730e15d2648e8428c7944"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0086.json": {
+      "bytes": 64613,
+      "sha256": "1a9a77c7e9fbc6442bc7c6faf3394d3406fe8075422538a26600d20ff83ce3a4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0087.json": {
+      "bytes": 64928,
+      "sha256": "8dc16f15abf53eeb77c8e8efffab9cf182cbbf7b06ea034eaa435be16d82ceee"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0088.json": {
+      "bytes": 64784,
+      "sha256": "899f5e00f1c21ba5e1ac20cf841454d65e359d1ba4cd6544fd887323238445e0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0089.json": {
+      "bytes": 64861,
+      "sha256": "f1f0c5fc82198ca0fb003f87939e9c020bfcb323243c84011f4369956d3bd99c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0090.json": {
+      "bytes": 64722,
+      "sha256": "ccc33cb6ed5d5e96e0689f5e3c2516885483a4a92021d477ce888ff3de482ea6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0091.json": {
+      "bytes": 64622,
+      "sha256": "373879f4a30405a84fed6c047b1feac9c54691dbc8974c34581253210c1743a8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0092.json": {
+      "bytes": 65047,
+      "sha256": "91d503cae28ab8d98449b3e706e14952983214be38d5f0de857cd6f15690132c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0093.json": {
+      "bytes": 64898,
+      "sha256": "78dcb908b18a488cb90139b9cc71c0602ebd5011e797c37fe9764bd4b00586e6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0094.json": {
+      "bytes": 64556,
+      "sha256": "eab353b6e95891f121454295d22bb61c5bc047e418d18cb65dd0100927770a11"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0095.json": {
+      "bytes": 64679,
+      "sha256": "7e9a9ddfd34c0dbad6d71c87f7b39b25ac4c5c12f6ba0614b211f283a75d400c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0096.json": {
+      "bytes": 65156,
+      "sha256": "c7e9c8aa9532fa065f1dca29eeb31746fc83c51d9124666de19fee08d20db455"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0097.json": {
+      "bytes": 65431,
+      "sha256": "062c164440793812a0bab651d9470d74bb11b9bacae2004364e43271a04fcd34"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0098.json": {
+      "bytes": 64641,
+      "sha256": "6db0a213ef9fc999d8996f8a0dcda1e252265e06b5645bf358a792e3723c6e0a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0099.json": {
+      "bytes": 64977,
+      "sha256": "dda4fab7fd9dce8ebc78cd8da10e6cb82982a9aae89da0fd298d890939840cd2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0100.json": {
+      "bytes": 64788,
+      "sha256": "9017eebaca114c4f42aa9598bf9f41456c6c5b9a9a443c33b0ec1e9be0d8f8fe"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0101.json": {
+      "bytes": 65118,
+      "sha256": "07384a64cf52c01d1cae56801434fd1cc23b35fa6a63586f68ec5d5cc1892625"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0102.json": {
+      "bytes": 65124,
+      "sha256": "ef8df13736ff2f4badc8d6fcffcfacd5680326b3f562e94c3412ebbaf00463d0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0103.json": {
+      "bytes": 63765,
+      "sha256": "ebac10acda9ec94c99452268c9554af28b92a8cd61e3e3f9eaa06e941ed4d4fb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0104.json": {
+      "bytes": 64205,
+      "sha256": "6eeb1f124d710ba51b12dc99a6b4c4e25dae0b2da72b84ad71488ca19541e907"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0105.json": {
+      "bytes": 65402,
+      "sha256": "44c600302f075dc9847f82472e6c6bf37c5016fb42d8388dd88405730fcd711c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0106.json": {
+      "bytes": 64985,
+      "sha256": "968cb1fe779e9b01e2f523e40ef27afd79b766529475ebf3973348642b4b32f4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0107.json": {
+      "bytes": 65290,
+      "sha256": "7a95f9b84ae03ba6fb73b84640588a32cc85ea94377ed564eedd979ad5967256"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0108.json": {
+      "bytes": 64389,
+      "sha256": "e21128597668a543c0abde5abd12d98ac39c745ab0eec87d070f403a442c0bb4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0109.json": {
+      "bytes": 64508,
+      "sha256": "e64c4bd49edb6a22bab918106bde6e79751c5abd7128753452024512282aa93d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0110.json": {
+      "bytes": 64623,
+      "sha256": "05847d47326d8b0e171811ff8c6bb440b15834ebe332592724661358e5bb8019"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0111.json": {
+      "bytes": 64259,
+      "sha256": "2aece84e2ed58c42a6f906d59b9397ebca7abf5a6d27359ae7daaf6b4c141377"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0112.json": {
+      "bytes": 64998,
+      "sha256": "aace81664cf178cd8e4fe8f12d1dfaeb5e04f0afaa9c61ae55acd92dd07b1e66"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0113.json": {
+      "bytes": 64595,
+      "sha256": "ba356062489a299090c7ed4bf0d57cf51733aec66cb2747f407dda06e552d5c7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0114.json": {
+      "bytes": 65119,
+      "sha256": "e4685883c5f495f8e8196bc988a1e360cd3604431b662bc88390c05e4d7d9e0f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0115.json": {
+      "bytes": 65515,
+      "sha256": "2691d1ba7c7aea46096fc9960c7ab4b6b616b3eb7af293452d1cb6cbd34866a8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0116.json": {
+      "bytes": 63995,
+      "sha256": "4971f94ac2ee322ecb57b1c3428dd3586b4bc09b30181b206b7d9c69d7028f9b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0117.json": {
+      "bytes": 65514,
+      "sha256": "7ac73743ff68c43630f311fd70fd04255b8ddf6a2b80e8708318eeebf23a0a59"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0118.json": {
+      "bytes": 64661,
+      "sha256": "d238b48285d2ceed6b62ca1b739b6b63097fd014bfaf352378588001fa25feb2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0119.json": {
+      "bytes": 64879,
+      "sha256": "2c267a97de9a62a0f848a7672ee14152a0980723409650c91767f26bdfb08e32"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0120.json": {
+      "bytes": 65466,
+      "sha256": "265ed7c80f187a0d33bde731c40a5f11c1bcda74f988b5b24c95b11a44cdd8b9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0121.json": {
+      "bytes": 65439,
+      "sha256": "089b3711e36d3d493a1032ae4240b4f177e567bb5fa7d6353fd71d18947f9cc0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0122.json": {
+      "bytes": 64479,
+      "sha256": "5f44e263b876c92dbd69fa633ca3bf4ee7e049a70c548d7e8569793c99299519"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0123.json": {
+      "bytes": 65199,
+      "sha256": "f27951fb1c5041d358e988f033298ca4071bbc384882bf0e178ba7b7d2d979df"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0124.json": {
+      "bytes": 65092,
+      "sha256": "f14b232e71bcfa5cf094b41608a97fd8c8d75308821f0d1d9efa50028fb6bd83"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0125.json": {
+      "bytes": 64570,
+      "sha256": "5bb14f18892720217b42d52f09ee6b62b912c3c84c7f827dfd00f0b0dca6c4f6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0126.json": {
+      "bytes": 65277,
+      "sha256": "a20514871fc164c93401102c0fa724c79b030fc33d25720c411732b50fbcb75a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0127.json": {
+      "bytes": 64338,
+      "sha256": "414520ed3a3987053c45de39889114162e8c2c79d39df679a1194a921efe503c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0128.json": {
+      "bytes": 65304,
+      "sha256": "5674786cbeec4a2610421a59719b90067ac511550c1a4a11ae05fcb77ff86fc5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0129.json": {
+      "bytes": 65239,
+      "sha256": "3c7a1f67f3bc97dc0ccd3a957d5efb2202cc2ee914dfe06881c90ef2f55dc5a7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0130.json": {
+      "bytes": 64864,
+      "sha256": "452a20fd39102ad438f4a208c38a98e859ea6f90db312a9b36870378731a77e9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0131.json": {
+      "bytes": 65136,
+      "sha256": "5900b2e7021542d817c6c845dcfbea5a02f210b645ae49936cdeb9f7a7cece13"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0132.json": {
+      "bytes": 65100,
+      "sha256": "f47f19512e516de14a42e7030bf446296e7ee0bce882a1babd81425a2e81426a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0133.json": {
+      "bytes": 65282,
+      "sha256": "ec654c72bacac2d256be85f12ff89245c34c95ddb84b1b0087a07ebb538fb774"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0134.json": {
+      "bytes": 64249,
+      "sha256": "614f68b8e9a41b95d189ffffba0da49f71fe3342e5bb0c33888dd0b6447de804"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0135.json": {
+      "bytes": 64460,
+      "sha256": "f90c4cbd572cbaef10f460af8856094ee7075b9a1d6dc49390f8a54d5579d7bc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0136.json": {
+      "bytes": 64843,
+      "sha256": "7a8cdb836495d99d3b16cde0a93b6a84a615554b319eb4cc7e96d7d7d51c0218"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0137.json": {
+      "bytes": 62878,
+      "sha256": "dd0c23cf7307ebbd240a49df7bf221b84f2e0e1ff8d588ffa07f718076df7020"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0138.json": {
+      "bytes": 64988,
+      "sha256": "c3f98c6843b9a142c2264546390a34cd70b97756b0851b3a5732288b06f1df87"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0139.json": {
+      "bytes": 64870,
+      "sha256": "8d421cdf47d90786de795c0c70f03dc0bd9fb12f24266f9536bab38115e27941"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0140.json": {
+      "bytes": 64490,
+      "sha256": "42559327bc9a00275b5909c991739c5983254a1b72cd0b2a22479a1be4518ed2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0141.json": {
+      "bytes": 65034,
+      "sha256": "26e88298a6bf7c96bd2dd1eb690ef44a6c3090c09358841b08120ef241369bae"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0142.json": {
+      "bytes": 65333,
+      "sha256": "35c9ef3ce4c6754c28815f3215ee55ffab28536283151942e0d38b6c87d1ea1b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0143.json": {
+      "bytes": 65288,
+      "sha256": "22e2025f25d6eb77829d43ca88f9494bd51286c1cf644ec7b45a384e90b97c59"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0144.json": {
+      "bytes": 65528,
+      "sha256": "09ec3cef6bfae95dac9e811ed3dd3d67607b029b37ce53e38c5b0cb7107214e1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0145.json": {
+      "bytes": 65077,
+      "sha256": "85664e1deb90e1b3e94d60e647d7d0ab1df592801b51d9def29f9b5d9b1547a9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0146.json": {
+      "bytes": 64868,
+      "sha256": "c31442c56fe89f5c230b702810ef150266689d022dfdca840f434c54c13e6d9b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0147.json": {
+      "bytes": 64816,
+      "sha256": "77d80b5af5d70d972fec5d088a3c2b23364ee07621590c0f95b1380eefc145ad"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0148.json": {
+      "bytes": 64397,
+      "sha256": "4c15a15e25a6474a7e487f69ca3b1a9c534047c3de0a34c0c84209cc0d4bbfc3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0149.json": {
+      "bytes": 65491,
+      "sha256": "caeb6b21613421b8064c16a1c4cd1a5bbd52d7a02c970e15217d37a16c884400"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0150.json": {
+      "bytes": 64495,
+      "sha256": "46d4326bbfdfac9613edaf92ae5aa5bf8b05ef7792df5f31972b93eaea226f37"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0151.json": {
+      "bytes": 64690,
+      "sha256": "972c8889a43aa1ee08de1549ac9172995ec273c204d73fffd87c0d6d6c7023ab"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0152.json": {
+      "bytes": 65214,
+      "sha256": "c49e4ffcfdf7d05ded91c2c0666a1d63eebe15d49267a831e0e128170ea01e9f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0153.json": {
+      "bytes": 65032,
+      "sha256": "39e3bebecfc2e21a76fc7bbb94fac6fec1820b61586b15fb5c8b83ddfcb4afdb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0154.json": {
+      "bytes": 65454,
+      "sha256": "0b2160fa0005ea5b090e09525bab3c2213af8566bb970798927b45173d17e891"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0155.json": {
+      "bytes": 64954,
+      "sha256": "8557b42051e466f0f2421b330746e15c118e298b7c304a122dfe07fdb6e7cfd0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0156.json": {
+      "bytes": 64765,
+      "sha256": "1ca72f30a6346f3b95d245bc4d37fa61b7ebb133fe15f4acc1c0a5c13e0eee2c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0157.json": {
+      "bytes": 65353,
+      "sha256": "da7edfe7f7390da074c3e981f1ac00d7718e37f71ff2a42a819a952ebeee9887"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0158.json": {
+      "bytes": 64198,
+      "sha256": "1e3eb05ca29a96d866b22347d83281a780c9be5ae8aa4cc85125302c57c3960c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0159.json": {
+      "bytes": 65454,
+      "sha256": "5cda2f2b6476a64625122d9c2cdb67ad162208c34bad053edef898713e61e26d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0160.json": {
+      "bytes": 65342,
+      "sha256": "dc61524eba8e8b9e09344bc1180590078fa87643bf9576923f63984988090dba"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0161.json": {
+      "bytes": 64624,
+      "sha256": "48c6ca16de6b37ba798039a9e2b4f60c900b35e9815835c08df25f525d7b08ab"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0162.json": {
+      "bytes": 64259,
+      "sha256": "9e08ca7b85a080122227d578b72b7b6c61a17739cc2f5966c6c141bb034942b3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0163.json": {
+      "bytes": 32720,
+      "sha256": "1c0c8887c4c9658157a7ed19f9b0cf0349d416634bb49cf01877f15e1a269120"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0164.json": {
+      "bytes": 38480,
+      "sha256": "b1d176829ef1114646ae1fcf5377ebec2a7c1dfada9eb6f14c7926d0d4b67915"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0165.json": {
+      "bytes": 37028,
+      "sha256": "172d777620d09094a1019cd2766165ff3367d4875c64ecdc1abb776aa67560a0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0166.json": {
+      "bytes": 37219,
+      "sha256": "8256197e6cc73f70c2cfa15dca9d3af90258df5b60e02664ec9f383de24adb46"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0167.json": {
+      "bytes": 37428,
+      "sha256": "619661a57fc3330529d2644f733a2393f2d0d34b134d49d04a4972095af45e59"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0168.json": {
+      "bytes": 64935,
+      "sha256": "9940bc88c78b6702f21e7129b7205120537fa68eda1fc8e94d9794a3e0e55ca7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0169.json": {
+      "bytes": 58688,
+      "sha256": "914a1547eb45f8c382883a9b4570cc500bc171c8c28bd03f1cabb2d6b65fe093"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0170.json": {
+      "bytes": 39956,
+      "sha256": "17e52e25f7196a8b8dbdedafabe33bdfc82994cfa29f1adc31b3708acef49d82"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0171.json": {
+      "bytes": 38561,
+      "sha256": "596b82f4e6721bf14941dee853f2028297ffc34d401cea9626739587f15fa7dd"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0172.json": {
+      "bytes": 39458,
+      "sha256": "364b2ab24af2bfc584b5b4606ce5a037d9b04a13e523a7eacafd4141b76787ea"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0173.json": {
+      "bytes": 39135,
+      "sha256": "2a2e3605c2b8e8b20d964bf8d5049b799a5df045cbb17acb1db0803527cc40e9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0174.json": {
+      "bytes": 61118,
+      "sha256": "e7f13d138ba7eed7ad46a340300bc235f04f0c2e78aee7d0cb808bee88e19a3d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0175.json": {
+      "bytes": 62463,
+      "sha256": "f3c1e8cd16f325dde5d12baff98022cf87c61d21d01a59b2e44665359d01cdc7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0176.json": {
+      "bytes": 43718,
+      "sha256": "1f6509934d8a55ef63a2f611d8ad8165cd948a745ed269a82bd6dc2031c3ba00"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0177.json": {
+      "bytes": 36469,
+      "sha256": "2e8b228be66fc23b3d6229d6efc1e952631aaa5c9c543f52447b94c12f17be0f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0178.json": {
+      "bytes": 58421,
+      "sha256": "67d74534148efb9af393b1eb2a9aec4aadd9fb56446151b6bdb6fad86ed784b2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0179.json": {
+      "bytes": 36678,
+      "sha256": "05fc6216ff9f097c671e1a9dd951cd4b885f8416fd52a02da6c835c920525f9e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0180.json": {
+      "bytes": 37590,
+      "sha256": "ce593fdb5374fcf27ac1a523a2a5d0438dfce3eed094dc0da0a353eafdb2eeb2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0181.json": {
+      "bytes": 37084,
+      "sha256": "80f8de5e6737e223f8b0ea7378434c73ea066249c36bbdb5c5c340972ce5482e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0182.json": {
+      "bytes": 43952,
+      "sha256": "6156553d89aea81e480576050f535023219b460aab968772c3b2fe77a1e3ca5f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0183.json": {
+      "bytes": 39721,
+      "sha256": "1ee0dfd1f642bac857268ecfec8be3ca3d9d888019e2c8db1ace25cf0ee1d737"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0184.json": {
+      "bytes": 37770,
+      "sha256": "6705556b32e7be35a8930eff3b0c62b4976cee54efa1263775339d8a6f379fae"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0185.json": {
+      "bytes": 65380,
+      "sha256": "4a2dc13f82955fa7332dc78cf1926bf2c603194e239df3b03d100cb5b766603c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0186.json": {
+      "bytes": 36597,
+      "sha256": "55295da0f30b96d22c6d5ba50523e5fd5b1014895f75a72be13683517b8409b9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0187.json": {
+      "bytes": 41132,
+      "sha256": "f8afb72bf6838b9f3565f8f3b83092dc70beec265936b15e10cbcc9f4c2a83f4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0188.json": {
+      "bytes": 38607,
+      "sha256": "630101174735830ebc6335f2fdf6e1245f48a24645520332f8d9b1ad8ac4c87d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0189.json": {
+      "bytes": 37316,
+      "sha256": "a5ca35acfc8094b52bee8875c43b44f75dd9be23741246d5214fb6b3791df9bc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0190.json": {
+      "bytes": 39430,
+      "sha256": "c25b069a07b279100c4294669093df046d2b270b94230cfb6df3d5a36809a404"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0191.json": {
+      "bytes": 36711,
+      "sha256": "f6c34e307bec28906fc24d385e831a021716f8d415aea2d1b41e841f2589f953"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0192.json": {
+      "bytes": 40048,
+      "sha256": "b99aaa11099889130f26aacea3061dcf69a39923223f04f1acca4d3138ea3d24"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0193.json": {
+      "bytes": 63105,
+      "sha256": "b51338f4fb2b938921a44ead8ce5704281f99cc63334d168af26f1d02402e933"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0194.json": {
+      "bytes": 51285,
+      "sha256": "fb0e4e982a9c58b7472cfdddc615d7aafb8f05812c7de451e0ca28bb810f0269"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0195.json": {
+      "bytes": 48424,
+      "sha256": "d096b574f60b50be16e39b4c112a22dc401b3abd956ea92b803b1c595364d38e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0196.json": {
+      "bytes": 63917,
+      "sha256": "61eb12d860412fb1d35933f29e796459efa55234b3ec755521fb8e9b1f521110"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0197.json": {
+      "bytes": 52502,
+      "sha256": "a631823ab9717ba6565707ff7deb70fe1a80b350da06e1afc19661148a7dc035"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0198.json": {
+      "bytes": 56971,
+      "sha256": "b97cb831a138ccf82d0bc2554f2512fafb5c5c71b3e196cfc24a4305a3fabb60"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0199.json": {
+      "bytes": 61362,
+      "sha256": "8c699578e9bf41a7da9116a7aac8a05331e8139983cacbabb62c02cc5eb7e0b3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0200.json": {
+      "bytes": 62785,
+      "sha256": "3fdba48e4eed4f945d25b94816e6c8b328c0ed2d986e8698f3bc9c4f7d0b2d07"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0201.json": {
+      "bytes": 49121,
+      "sha256": "b4d572d03349c533d3fc487fa04fa2c55bdb64fd69fc59c52fd484fe6bc12cfc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0202.json": {
+      "bytes": 61122,
+      "sha256": "1b1f4b0d089319363500e19ed3bfbedb091f116efec85f2c2a068e323d1a990c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0203.json": {
+      "bytes": 64507,
+      "sha256": "265fc8b46e58463aefb4ff1c19e51524b1643b6e174c1f30447dedee7eb10200"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0204.json": {
+      "bytes": 53682,
+      "sha256": "6ce68599ad9a3df2b1e2cfcb169aa6732f86d3e4f346030a56c2b602db44af1e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0205.json": {
+      "bytes": 45978,
+      "sha256": "8698f73a5c7b2dba1af56f3494ecdae4678c559733901c6f7bd6d0c734165a38"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0206.json": {
+      "bytes": 37257,
+      "sha256": "4b03812d82fa1716ecc2de351bd8fa8c2346c3d9820b45623bb8570c4d478fee"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0207.json": {
+      "bytes": 62172,
+      "sha256": "f92e3d3e62932dc44aa3e024244d308a813d66e2338ae035e0aa9034ec77b9f0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0208.json": {
+      "bytes": 44598,
+      "sha256": "0dcfead8ec6db585ee9a2cb9043c5af1e58310a2563188e24025d6d296479c33"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0209.json": {
+      "bytes": 51513,
+      "sha256": "c52d038ed21a24e5527693a50956acfab8daabd11cfe9efa50bfc41c363a949c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0210.json": {
+      "bytes": 56513,
+      "sha256": "e4c92c61945e88a8173c81f1322e5b27a0396b79a4361fe5fe042c2296c9fe36"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0211.json": {
+      "bytes": 47021,
+      "sha256": "55b4301d74bb11f8f025352174f21eb533c2a540cf64d35641357bd339118b85"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0212.json": {
+      "bytes": 53020,
+      "sha256": "440150d7a591e13a2c8624a7ee21eaceb52da96b379364c9ee10f53efc596ca0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0213.json": {
+      "bytes": 55879,
+      "sha256": "26ed06ff3b12d139eb0456919ab944f14dc95995ba7a9ec2afbd4319d2b288c3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0214.json": {
+      "bytes": 44595,
+      "sha256": "c33a206643627716da6f0a4870b97153a111915dec13640434b1fda0d7e84de1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0215.json": {
+      "bytes": 64151,
+      "sha256": "6f292037bd0fa46d7a378a0cd56bbc836876e288e6e4520f7f8311f80cef8f87"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0216.json": {
+      "bytes": 58247,
+      "sha256": "28398e5a8dbc82bc567a7fbf9f33d19fd09158d0043d47d0f3c1a808907d6d3e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0217.json": {
+      "bytes": 49082,
+      "sha256": "7aad40f337b537e0f80bd00a22d2af70eff060e0c29a6ef0fc9ece05bed2f26e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0218.json": {
+      "bytes": 38864,
+      "sha256": "f21f8cf25808a5cc3be45b3687bbac98a5a31759b3dbfb53adda0f0625cc67da"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0219.json": {
+      "bytes": 37001,
+      "sha256": "36a12fcaff196c4d8c57d1e526baf37e10593f14ff723fa635c72f4f6291971b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0220.json": {
+      "bytes": 64347,
+      "sha256": "392b61fd55ed16ef3456e9d82f0dd17a4f2211302508936c1ad4c70ead8577b0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0221.json": {
+      "bytes": 58272,
+      "sha256": "dce8fb53f4b243c2a15baf9e9e436499646f25109696eb93e7be7d4564e6899a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0222.json": {
+      "bytes": 44483,
+      "sha256": "652548e9e3c991b6817d286dbcb0fededcd0b3e31724b6f9df759e38df31942c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0223.json": {
+      "bytes": 58058,
+      "sha256": "a1f1931581c7e503d9cfcd528e97bb0996f82572eb0d91ae6296e8e4cb09117b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0224.json": {
+      "bytes": 56028,
+      "sha256": "4cbddc00e1d2d25896fbae1a634c8192286b624352cf09fab40cebb2c2fee522"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0225.json": {
+      "bytes": 61508,
+      "sha256": "7cd3670e12e1189852872482bc3178aba9e4e0e00cbcdf619a1bd03e6dcf6548"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0226.json": {
+      "bytes": 64294,
+      "sha256": "e3d5c0557a2c512a7e8be0c0ecaa450d698e4da501f1aa7ab95d213733974ae7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0227.json": {
+      "bytes": 39568,
+      "sha256": "bd156506d8c28f16ddabc7c53b4b332c32c571ac783c4cfc9b57ce2bd9e34785"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0228.json": {
+      "bytes": 39072,
+      "sha256": "128a489e5de68555025b3eebfe9023871d57dcfab23e8633ed2b154a582b1003"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0229.json": {
+      "bytes": 36767,
+      "sha256": "79aabbc84622c245c861d273f734f047b337187d9bf051ce16121387060c2f20"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0230.json": {
+      "bytes": 37439,
+      "sha256": "55789af19242e944b164ff9278a731de37001c079debcda0cc9abf2510a4d15a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0231.json": {
+      "bytes": 49003,
+      "sha256": "0a091723787afd264950c7d68d834957756a8c35caf58a4bd11f924617b3f44f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0232.json": {
+      "bytes": 60099,
+      "sha256": "66dbe5015a6c9b953c468ead769ab5e0b6c031a7026c0bc8d82a7e7dde849a5d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0233.json": {
+      "bytes": 45108,
+      "sha256": "d7804836e2a8d6c430e403252ac5161bbeae159566d468393b3fa928656410e2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0234.json": {
+      "bytes": 50011,
+      "sha256": "6f8b70b8963d68cb45e6611cb28d26c4557fc05d5741fc27f089e551465701e1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0235.json": {
+      "bytes": 59704,
+      "sha256": "f50397e617d1351135242f7d370e15f10199f2dce52cc2a2164e9f1665e327bf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0236.json": {
+      "bytes": 41465,
+      "sha256": "38fc15f52c7d2b34eb35118398de412eb1759d08093ea9a0565b4f275415576d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0237.json": {
+      "bytes": 64385,
+      "sha256": "36bfbf64ebe10ac125b99ed66c1dc4d9335d0717ffa64d4fd3c7294e91f58ca6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0238.json": {
+      "bytes": 64331,
+      "sha256": "3bd6302f14f78f0244e79e19d68b04c46c6f6d0ec4a025b797eef88e3006cb29"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0239.json": {
+      "bytes": 38636,
+      "sha256": "396e5355ed95d8b45feedfef66d0cfb3ca9c6b64b638b284fb25b526c23709e0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0240.json": {
+      "bytes": 65053,
+      "sha256": "01907f680f496f7865ab637b23a1d37c7546b4eeb06370f864747301d72f127b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0241.json": {
+      "bytes": 61946,
+      "sha256": "b364458c4cc1fae7be74ee19388ffa62a88cad7b43c2c9a8f1b5a4195cdfcac6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0242.json": {
+      "bytes": 62488,
+      "sha256": "6dc94b4a31b1e89b84421db71488810da4dafaf6b49539f031e538f8c2c2cf01"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0243.json": {
+      "bytes": 57920,
+      "sha256": "f1a8840c8e99e5999b348c1cb1a86cbbee9830fc4e81f24715a01a21447aa913"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0244.json": {
+      "bytes": 62088,
+      "sha256": "f9af27bc02769c363c6a68e12d7d3111efba1de9510aeae22ae8dbe28043d6ac"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0245.json": {
+      "bytes": 63142,
+      "sha256": "69ef1475434219f15c5fef3db84e424ea5bdf3033a7dfd93db8d5d8fd40521ef"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0246.json": {
+      "bytes": 65293,
+      "sha256": "96c3cc9a99717fd9424805eb1c4690969acacd6a1e96060b60428936e95f4808"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0247.json": {
+      "bytes": 59300,
+      "sha256": "0776b48f7ad33ce00a09b6892cc31143a51fa9c4c86117ccd8520eb792cf1297"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0248.json": {
+      "bytes": 62815,
+      "sha256": "01ce77672c87fe2c03c2ba3879d5204c779c6187189ab16a11cb1ddc252c871b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0249.json": {
+      "bytes": 65097,
+      "sha256": "fc7f5f7fbe3f9404d36657d19e3e57d18d97c9d35528294a8def5b312f58f6da"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0250.json": {
+      "bytes": 55086,
+      "sha256": "e2f37807abedf0d03d749e4844ce74d0b6c360c4349edb64a9654b1908609e1b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0251.json": {
+      "bytes": 41687,
+      "sha256": "69005e750c519ec8b93ba628253db3d3a6f2addea35f8274fa60b40723db1f62"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0252.json": {
+      "bytes": 57219,
+      "sha256": "81a0981a3885bfada59a22458e93799714b1fa5b74e10af70cfd58fb78968c46"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0253.json": {
+      "bytes": 58661,
+      "sha256": "003f2c3011ae49da808beee201be1091c3c77687c96f591995b5b82472c6bc45"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0254.json": {
+      "bytes": 33667,
+      "sha256": "b7c410885c01918bf8e2d7a6676a71d5d358ab38dc40a8be0f04cd6e541af8c8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0255.json": {
+      "bytes": 60668,
+      "sha256": "152fe379f466539df016002d5f5dce519eee68a51ecb8a804260d3511d367e5b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0256.json": {
+      "bytes": 61426,
+      "sha256": "1ca5728fbfde3ce81f515fc50611c1d744e4ba17a2fea74b3b708750dca26b4c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0257.json": {
+      "bytes": 49090,
+      "sha256": "9cb5bfb76759f3b10a659d39b9a63f1e89a8217d46ab51a91e8d78cbd634d0fe"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0258.json": {
+      "bytes": 41463,
+      "sha256": "d76e44effaf0fda537358c2ac069cd41df58e4a376868add270d450d628830e2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0259.json": {
+      "bytes": 64067,
+      "sha256": "a47a25a3be71a9aee2ae4c3d26a409b91c9dfbf3de577c0650fc2bb9914ef71e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0260.json": {
+      "bytes": 56686,
+      "sha256": "84edb37883621d17f2bcd0b48d2664d94edb6c7421f9e874d6d0903b9a989485"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0261.json": {
+      "bytes": 39167,
+      "sha256": "87ecd534fc4d4fdeb431bb5152c15e282a5329f119e041198b67f21c1a1dba75"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0262.json": {
+      "bytes": 39255,
+      "sha256": "d0435a25bc1399abc00f96a71033368a8940e21732ea1e9b6e06a7390a840f09"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0263.json": {
+      "bytes": 45235,
+      "sha256": "7b2381e5fed3812d3d9d3e41226aa365069dbf896e845c052780834195bb3a4d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0264.json": {
+      "bytes": 54368,
+      "sha256": "9bb3eeaf3e061ccd3ae720f059bbf5029ba4cf53aa66f97d730294cf2218e5ae"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0265.json": {
+      "bytes": 53097,
+      "sha256": "9e1140b26d2b33bef9ea53377af07556b459dc30104df16a79bb98672895295b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0266.json": {
+      "bytes": 61509,
+      "sha256": "300e2343de65a70996492ac444df42bfadc8a3d68551b29cbb9c3f52bef63e0a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0267.json": {
+      "bytes": 61931,
+      "sha256": "e775680a61ab6dcc85150376909508abc64176944b27fab66fae594913d08c11"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0268.json": {
+      "bytes": 60164,
+      "sha256": "b3606518b371b2a66d792ffb46ffc3d588668799f84f493940e69837d4dce3a3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0269.json": {
+      "bytes": 53329,
+      "sha256": "9111c3f71b839f9db3b10aa73b71bdba7b7809a1b303aa54fd32566de9aaca85"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0270.json": {
+      "bytes": 52626,
+      "sha256": "82c2fe9e751a086663f9cf16640ecc4a18c456153263f5c11eca6c85ccfe13cf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0271.json": {
+      "bytes": 62598,
+      "sha256": "7130b1b60cbcaee4aa7f20390238e0e46f1e3245dde667eb225d4059136aa7fb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0272.json": {
+      "bytes": 63647,
+      "sha256": "cfc770dadac2e4e32a1f452d43cdfc55ec96e9c566ef5254ef96ec811f93a803"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0273.json": {
+      "bytes": 53815,
+      "sha256": "0139b97e164244f1f41d251f24b31fe7504a9d538f4bd3ad8e858341fe56cedc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0274.json": {
+      "bytes": 44573,
+      "sha256": "b34aa2fd4dfe1bdaf07e8768a77c68fee3c51bcca110d73c83b615919da6b0a7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0275.json": {
+      "bytes": 64299,
+      "sha256": "5383c45df719f22fe7bba88ea57a59e3daa0e38f3f20c0ac9562e5cbfe601b3f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0276.json": {
+      "bytes": 64008,
+      "sha256": "e08aad23785088e8ae907e0bea607f60095137b973ff91bad24a42d0a5c52dfb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0277.json": {
+      "bytes": 60261,
+      "sha256": "4306c8b1aaa1a783cdce15f6e83f49613465fdbac2b06eec85e2931b754f00ac"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0278.json": {
+      "bytes": 51144,
+      "sha256": "72bff28cccad2d576736e072d33f3dad4fa8f2a3fac6f3416b54a9158011f426"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0279.json": {
+      "bytes": 40353,
+      "sha256": "5b76f396103667b2c273ffeebfce1718f0be1bb24194b1cde94e7155fa1bc2b1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0280.json": {
+      "bytes": 53917,
+      "sha256": "c9e06efc67356d760021d32f405907109f58cff38f3b94f6bcb3539bfb146b5a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0281.json": {
+      "bytes": 41638,
+      "sha256": "3616cb2afabf611944930ded4f0c15ae5b322048786385c9837c63bf0764056b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0282.json": {
+      "bytes": 64993,
+      "sha256": "db3d8890cb6bd64bea43d4b2932ffbaf9b42dbfa215a7f1281309622ea3a6656"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0283.json": {
+      "bytes": 40217,
+      "sha256": "a101d853ee1ad53272ea0b676b6f32403e23c2e8c9ecad4bd423f812f157b3f4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0284.json": {
+      "bytes": 62393,
+      "sha256": "ac0bb901a254401901fa83a92d8464d740eae9144c82797a7a7f7b64df04b9c4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0285.json": {
+      "bytes": 55708,
+      "sha256": "8ab85d23c8f02148ff1dccdc9ecd368d5a9004f3307010ffb10925adde51911a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0286.json": {
+      "bytes": 41557,
+      "sha256": "b93772454832af5bbad66c0e874a92fb0b434dc9d85ea6eb4cf9cdf29ecfb03e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0287.json": {
+      "bytes": 32356,
+      "sha256": "750f918ab0b7eccbc3b57529781ab56f2a6049f32537b9d2128eb08e0994b032"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0288.json": {
+      "bytes": 52673,
+      "sha256": "074a37271e424f50e2dc97219046a89e94329ee6a4b434d7bb682c1bf723a847"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0289.json": {
+      "bytes": 52882,
+      "sha256": "a01fcc76ac3d35306246dafc53d39f223faf61f5b32e4fb777980232f87020f7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0290.json": {
+      "bytes": 33717,
+      "sha256": "fac80c7b9a58a9a333a401296719be3e5220d2156483199261b18d0e868c3063"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0291.json": {
+      "bytes": 32598,
+      "sha256": "4b153dd5b78758d999973af014c30121f67fae526ed8893768a3029519142fa0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0292.json": {
+      "bytes": 46034,
+      "sha256": "5a152d8f7aa1ebead0047b4049bff08489361d273159bdcdf12f4c855aeec181"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0293.json": {
+      "bytes": 53365,
+      "sha256": "90e71ab2ee5d1b00f40847d3f0e8bb64b3487c8e56e79004b72d128829753a1c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0294.json": {
+      "bytes": 48585,
+      "sha256": "def68cade3d2b1053c1fbf4707cf784c977d1a2cf0aae9618e55534910c432c3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0295.json": {
+      "bytes": 64798,
+      "sha256": "79d2fb064dd7deced02b3fbdbc9a2de8cad0d16ec46469aaa42c247167ce18d0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0296.json": {
+      "bytes": 62209,
+      "sha256": "11fbb91e4ab932f8bc9ee7977c2942accba145e252ad7df5b95baa799a4cee1c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0297.json": {
+      "bytes": 54094,
+      "sha256": "5b10f985773748d5649d89130464b72e797332ed8383ee00abdd411742311279"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0298.json": {
+      "bytes": 60115,
+      "sha256": "80023ef3dc5e3ecb4307bf986803ba28d1494eb6f3e669a57d1ae1919002f01e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0299.json": {
+      "bytes": 65169,
+      "sha256": "47bdf36a247eabd22251afc78bb3c576fc7ee7a7cf9b78da275e41396777cbe2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0300.json": {
+      "bytes": 58677,
+      "sha256": "ac4d886edc6c92ed9a819c89ea77f6e51ba3189d6d1e2ffaade94dff979dedb2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0301.json": {
+      "bytes": 61273,
+      "sha256": "a754c9fa73041537291e720eeca24bb683d06ebd9e614350615ea6aa37d00ef2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0302.json": {
+      "bytes": 47948,
+      "sha256": "12e08e79bca654fb66d869db475ee5712d911c8d27654c3291d6577cd0c249a8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0303.json": {
+      "bytes": 64909,
+      "sha256": "f12a8111458177bea3469427d6125c98b80b94086d98eda24d37efdac7fc6200"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0304.json": {
+      "bytes": 45787,
+      "sha256": "8bbe597c705c568528ac9e2bbc026e10085653586f49a3ff90de74187c25b063"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0305.json": {
+      "bytes": 57103,
+      "sha256": "9b18a12edc7009544046bdab1a87a7c1b90579ff02cf43f05eee14e5cfec4774"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0306.json": {
+      "bytes": 58569,
+      "sha256": "74e7ec609c7cac4c2dc41b4aa4e01e5265c6d90664354a384e26e1763eb8a976"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0307.json": {
+      "bytes": 65309,
+      "sha256": "1af46f7093391adc6be804a7431f2f953d86aeb26617b6e231b14727dae5a8a5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0308.json": {
+      "bytes": 61819,
+      "sha256": "b4aa6fcd2313c48167f3335e2a666e12b31bbc39ff7ce9ea73bd8995771c67f1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0309.json": {
+      "bytes": 64021,
+      "sha256": "69de2af812f9270d3e201cf309466f3ecaf5affb3b197733bd1f8b21d5824d17"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0310.json": {
+      "bytes": 58726,
+      "sha256": "64fd336c0823caa982882d107ec76842423c551dec470dc89040b662dd45e87f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0311.json": {
+      "bytes": 60797,
+      "sha256": "be052c8c43b6d4fd7c41f27a7a08c2237d686760dbb9301af321bdb5382f620f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0312.json": {
+      "bytes": 36768,
+      "sha256": "c53083451898cf1ab7c479fc4a610301804e9efd5db0e58a64eabf5cfc714245"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0313.json": {
+      "bytes": 59559,
+      "sha256": "0bb37ef64b5601db93e6a2d78995f6f6d1fa331dfdaa5e8f32d4b6453f87cee8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0314.json": {
+      "bytes": 59454,
+      "sha256": "39ab13bf64c263f708a73e31351a47d30696fc5d157719bded2f974ba3379722"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0315.json": {
+      "bytes": 64154,
+      "sha256": "0617d4a36d1a21b4d749f770e3ac3b7e26d3b68787aaa2b47f6a2d74b9d2dff0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0316.json": {
+      "bytes": 44845,
+      "sha256": "8f12f2dd838634da1ee46fe265cc4f5b95e027eabb07d39003969ae83dd94309"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0317.json": {
+      "bytes": 36980,
+      "sha256": "82f036ccc9b083ccc9b6ea5548986ae1b6060e73bd61a70482b16c73863721ef"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0318.json": {
+      "bytes": 64940,
+      "sha256": "5c2c949f12c07605106ad914a94b4579e34ab031dbb2e553ef940e362dd46925"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0319.json": {
+      "bytes": 61712,
+      "sha256": "7366284134072849241eecb18d4ccb803f7468528bc721509b9b37619d6f9f4b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0320.json": {
+      "bytes": 47550,
+      "sha256": "a7d177d915a54928261abfcdfc19aa97fb679b1c6c5554d34e93734475556bd5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0321.json": {
+      "bytes": 55299,
+      "sha256": "247a145f39330209ea7217b54bd77deefb87fd1e98a4a7f7046856836a6e9745"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0322.json": {
+      "bytes": 64048,
+      "sha256": "45ee340b05a41c117211e2f59a5e67ef226435bffa5d79670ea4f711dee589e6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0323.json": {
+      "bytes": 52311,
+      "sha256": "0690375d7a1493f42a50acf98c5991b289185075d3570941640398015886a68b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0324.json": {
+      "bytes": 65494,
+      "sha256": "ed51f0efdb1d047bc0a3ed25300ec0fef1d38d48c2912f6b840b4270509d8c5c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0325.json": {
+      "bytes": 46266,
+      "sha256": "27223202e57a6fcd05fc6ca4de7b315d56df1edb20ab1376fc80297acbcafdc2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0326.json": {
+      "bytes": 37187,
+      "sha256": "a9aff938e2825e4b9c1974cd3d8c2d198ab1b00e5a3921e3d64dfa4f29057385"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0327.json": {
+      "bytes": 40692,
+      "sha256": "cde1d013a049ae241ffe18b17afc968c423c13ada807bdeca4c70fa8e73fd618"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0328.json": {
+      "bytes": 52957,
+      "sha256": "6702f9afae2e98103498865dfd5b3f5fb637fb1672e94aff927af1bc2e14c756"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0329.json": {
+      "bytes": 62959,
+      "sha256": "b70d15ad44987153790b3d41e0b723fe7f69053260286358c30d5bc041f35b9d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0330.json": {
+      "bytes": 60819,
+      "sha256": "e2a3e2029d876577e34397e4c5cb11a897fbeda77a1d96a63d3f4abd33785cb8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0331.json": {
+      "bytes": 54259,
+      "sha256": "2e33a62482a06367d061885654070ce84989f01370cf230eec2799834f6aa306"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0332.json": {
+      "bytes": 52196,
+      "sha256": "410a1a76bbcf3cf9c781f9ceb98dc3075937c24086382d20b9841506fd872ae7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0333.json": {
+      "bytes": 60610,
+      "sha256": "b09f4a88fa6f6aaa79e31c4dd2d8b0babac5c2bbb05075e0c8c89fc36fcf17d1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0334.json": {
+      "bytes": 53594,
+      "sha256": "4b6da416610b890819b4acf738d643bb3e78789929c012b185338583dffa0075"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0335.json": {
+      "bytes": 62693,
+      "sha256": "d304f3a26b98ea6da13182b84fbd486e419157dfbf7891f503b88d7ea03d23b8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0336.json": {
+      "bytes": 38328,
+      "sha256": "3e236c23e1382cd6817422d1ebb6e71beee377697cc57d6c48d5d20e14eb6901"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0337.json": {
+      "bytes": 42137,
+      "sha256": "a76675e6e6d2f90fae1f5410427c333fa120b4f678ff6362d81f459faa7f9a0f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0338.json": {
+      "bytes": 57422,
+      "sha256": "8cd14e41d636f5956e687ded12d8f502629ab0d863044152d005762beb9608c6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0339.json": {
+      "bytes": 64621,
+      "sha256": "1cedb77c1c174b63a0aec4f34dde010befc8222269d4c44e5582b0bd187dac89"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0340.json": {
+      "bytes": 56751,
+      "sha256": "02c28810b41cead78d0c0f0c41301f140ce8a4117e78efab89a92fb476a40360"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0341.json": {
+      "bytes": 59634,
+      "sha256": "d5b86d6543310ae5279feead84edd6bdf66b55cc26980951126925539eeddf74"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0342.json": {
+      "bytes": 64703,
+      "sha256": "7150a0090f1dbd6e5a169f4a769ce9a0d31090c9b682d7218ad26cecde4f8c07"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0343.json": {
+      "bytes": 50664,
+      "sha256": "7d2610881ef6a8f0598a7749ee14316df490708107a373771893ce89309550cc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0344.json": {
+      "bytes": 39796,
+      "sha256": "00ea58b951b8744f1cbcd952babc783d2d8320f206b64aa07b92f7b307738e16"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0345.json": {
+      "bytes": 57885,
+      "sha256": "4debdd3c2a26319de3eb7a3d4e15508ab1908b15d3aac91a90c022c2967d93ed"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0346.json": {
+      "bytes": 65526,
+      "sha256": "4f9de7828b3dcf1528a4fcb0287b4850e57be71872a5565e3cb241dffc0ad73e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0347.json": {
+      "bytes": 34636,
+      "sha256": "9085e57597f630d38e0e8d87ed2cc082bf782d6650f6cd8562a1b6859656307e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0348.json": {
+      "bytes": 62508,
+      "sha256": "9e25a58a21b96144dbdc3f5dbb5b61a25a594cd64b958fa5ad09f6bf1492b693"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0349.json": {
+      "bytes": 49497,
+      "sha256": "506a48d89ae426d2a090a553ff5132b1b5320990ce1ae0cb33de72dcd807047a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0350.json": {
+      "bytes": 64604,
+      "sha256": "947db589a93aeb1d00efa6f5fb460b362057d915d277ca32b20bac5d8b1be511"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0351.json": {
+      "bytes": 57625,
+      "sha256": "d3e36e9fa93b0cca06c19889e086ea2b178b3e8174332da625c6eaec64b17bd6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0352.json": {
+      "bytes": 61421,
+      "sha256": "68a1649e9a5a83141ac06f0c3f85bbdd2deb0ba2d626aa7ed19d9e7c8e4f4e4b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0353.json": {
+      "bytes": 62655,
+      "sha256": "22f11e6cbbe624e853efbb57f8fc5393a583e35fdf83c0dcefb10d606c9c70c2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0354.json": {
+      "bytes": 64080,
+      "sha256": "eb3f97541b5772844094abed111f3a53eac4d52b12d111a7b650597ff38ab1e9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0355.json": {
+      "bytes": 60256,
+      "sha256": "910d3a95d3f06b2443dd23d819fcdba587696f917a975bd4e28a720c3c5e3093"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0356.json": {
+      "bytes": 39155,
+      "sha256": "292a6f6620afad6dfa3a218054c278a48931359babf837d9dd9d4db1709cbc14"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0357.json": {
+      "bytes": 50238,
+      "sha256": "e90a95dd6fc7f9f099a67df7028cd10f1160adce12a92cfe8e0f755fa0b55a3f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0358.json": {
+      "bytes": 46708,
+      "sha256": "9608f5215c036af3c223a7d11fd9a9483961fdf59406ce4a04fb9a04f12fb0f1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0359.json": {
+      "bytes": 51085,
+      "sha256": "0a52872988e4663059e2733b4e3b6d3ee30a136b790da5fb272573cac5739953"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0360.json": {
+      "bytes": 60166,
+      "sha256": "d765e73cbce150130692c27080a91866be2a07a09f388623294765e3e8e7904c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0361.json": {
+      "bytes": 62673,
+      "sha256": "dfa0eea04b21ce619c9947e70f16fd179b8a066169384061669fb14afcfc5938"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0362.json": {
+      "bytes": 59196,
+      "sha256": "1103e413c99068e90d15c4bd5d84185eebdaea42c33301bc5a3b8a908d2733c3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0363.json": {
+      "bytes": 54355,
+      "sha256": "6cfb0bb68a3382e14c3866b4491ca7cef930f8fa2d5e8fca7448cd7d04796dae"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0364.json": {
+      "bytes": 63644,
+      "sha256": "213a1f6b0128ebefec4cd1589874efaf0c0138fafb0b9253d5a3993ee87b3987"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0365.json": {
+      "bytes": 48404,
+      "sha256": "eb2b6a9fdc125b181ac8a9b7330c956885e90b70cfcc3c84e35a6bb9e0404cd1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0366.json": {
+      "bytes": 49942,
+      "sha256": "903ccdc206e6d8b76d3803ff6d23e8f16f18551b5aa024f2cf110ef8de0c05c2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0367.json": {
+      "bytes": 65513,
+      "sha256": "0e323e46102b19dd4d7bb0de318085136d12b9cfa00aaece3bdd62b5d40037ba"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0368.json": {
+      "bytes": 48557,
+      "sha256": "49b5e5c94bed20dc1746cd937f520cdf7ef613261e67183b1ccaa02f28a916b4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0369.json": {
+      "bytes": 53165,
+      "sha256": "11a3ad607e7c69e7e274f51c7f1f2ad3ae9aecd01319f0efdd10c25ebd244c61"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0370.json": {
+      "bytes": 39359,
+      "sha256": "585d417bbd2e8cc79e973e746fa46ed218c9047cfc893ac4fdd5719af77556f6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0371.json": {
+      "bytes": 58724,
+      "sha256": "a75f66711268bbfee70019dafb785c94280c2b24981aa17f1a8d887fd5e9a2aa"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0372.json": {
+      "bytes": 61625,
+      "sha256": "8a140d515467ec3e6825de80f06b4e603a7c9c1feea926044dc587c2756d179a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0373.json": {
+      "bytes": 61538,
+      "sha256": "7063c438d912114f0b25a068bbfa5bea08cb4853a7386359390c8d0b045291f4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0374.json": {
+      "bytes": 59614,
+      "sha256": "8f78f99616b7e3cc179a43ea8e8e6c64d2ad87ccc5ed4f655712ace697d97604"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0375.json": {
+      "bytes": 58692,
+      "sha256": "1b752f6716ddce5a870359a835a40f9a30ebdedcaab72460caad896db549f6a5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0376.json": {
+      "bytes": 63393,
+      "sha256": "a3f2a6c78fdac633e6094302a8fce401270aaa48fd05ba78dbd904dd4805a63e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0377.json": {
+      "bytes": 59162,
+      "sha256": "1680cc8433898d8403e250ab4dcacc9d3dd599818a5fffb5c42bf950d0a82c4c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0378.json": {
+      "bytes": 59851,
+      "sha256": "0c8f02f2f3dc901b4317822607725a54e440e934254d229731a2eb015320c7b4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0379.json": {
+      "bytes": 35743,
+      "sha256": "cc39e834a89fa4b9d1004cc11b571392603d4f58c0a83fd78ae649eeaed16f54"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0380.json": {
+      "bytes": 46624,
+      "sha256": "706565be4c049dd799acc70a2b708722bd71f6f300e7f0d18339033640c02107"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0381.json": {
+      "bytes": 61097,
+      "sha256": "a6832e6d9823dbeafc8979f15a29739ab15f36a4e9a2e3aebbb9cb7dae541922"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0382.json": {
+      "bytes": 54019,
+      "sha256": "e736d8f7dce429190c8f3302a1fa6e5012a527af7857b813bfb7585a07bf6956"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0383.json": {
+      "bytes": 64727,
+      "sha256": "b1c5222271db6565af0739cbe21589d4f816c510329a45dd00c97aefce592287"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0384.json": {
+      "bytes": 62691,
+      "sha256": "5ce72b5c28811971bf3684ca2901d7e6e40a9f796ab0b6cb219a4278da2f5142"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0385.json": {
+      "bytes": 63081,
+      "sha256": "e3f4b9272ff3023a3aadc3fb1346d5b2a1746df4372c1a88170e4147cc4ac521"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0386.json": {
+      "bytes": 61075,
+      "sha256": "659b7bf7db8b9eb74af42adfa9130efe6f0a7293ee65d165d873bedd44a1b916"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0387.json": {
+      "bytes": 54618,
+      "sha256": "e2e4c19b39fa997d8d03c177495d6fc18c4b169fdf629e7e8513b8faa255fdf6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0388.json": {
+      "bytes": 64919,
+      "sha256": "bd5a8935f01249e60d9ada423d5942d96166c503227a5bd545f8c91d4603dc45"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0389.json": {
+      "bytes": 53696,
+      "sha256": "548be78ba98c0323e7ea9b85aff3e48660d15c3299ab0c4599dab3336a4b68cd"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0390.json": {
+      "bytes": 48868,
+      "sha256": "bc3c6937d055eeb4e84dd94c62d515db75859b49eff0eb9d115ecc298c5e085e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0391.json": {
+      "bytes": 51787,
+      "sha256": "95ee382be5995672ff454816f07bc293cd1458c630058df8a5db5859458b0bd4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0392.json": {
+      "bytes": 40081,
+      "sha256": "b7349d20bc3e57540bf3c43600fe09e3a4eb50a3d364c88f3b00f6602b8a9735"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0393.json": {
+      "bytes": 52198,
+      "sha256": "d8d948d69d8f9f62e106343da15d6a7604f7c0919b06e63c84edeeda07d9704b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0394.json": {
+      "bytes": 58018,
+      "sha256": "9d2a0518a8d4d3cfdb387a7f1ad3f65f955713d482a963d2987f3f2eaa06a6ae"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0395.json": {
+      "bytes": 60750,
+      "sha256": "3782dc960d427587659476f6570e75fac1416b25a254e2aa9703ac37875bc73f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0396.json": {
+      "bytes": 61921,
+      "sha256": "108d757fedc02a9c9cd02783eb8a4e7870db23d69366e942a93a88d82da00119"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0397.json": {
+      "bytes": 57130,
+      "sha256": "8ee46c833e03db834112e054bcc8cdf6726315e9e0733cc4d2c9ba4a970ac145"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0398.json": {
+      "bytes": 63635,
+      "sha256": "5716f89385eae8ec4424383bc66ce3d60913ec43521e4a8ba7577056d0aa6806"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0399.json": {
+      "bytes": 62920,
+      "sha256": "53a546bb92ff649957a40485c00285b69cd62d302fc9e152d9d57f8fec398660"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0400.json": {
+      "bytes": 51636,
+      "sha256": "b973f5136d868a6c87a7ae1a52e98a93d851d35b563c09ad83d7a3a3baaaaca3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0401.json": {
+      "bytes": 43778,
+      "sha256": "49f49b83f3d1e33dc94a56cb242d8aac13d9e839ae1cef6dffcabdd26149d272"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0402.json": {
+      "bytes": 50876,
+      "sha256": "6d3334aa6518ba0e209f006b67942c831e409f63a4f3d9c5131f791030fe31cc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0403.json": {
+      "bytes": 59605,
+      "sha256": "c91a943a70d1073ed612373c4683827d48ecd8cc1abb3d5de1012438dee9445f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0404.json": {
+      "bytes": 62012,
+      "sha256": "289660cb5b9b9bc33106cb668e2c5d500624edf47b71704b323845f6768e8b8d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0405.json": {
+      "bytes": 41443,
+      "sha256": "853234c36b3bdaa7a4ac1f7e57d68978e3a568835101b91b48cb47d8f6530926"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0406.json": {
+      "bytes": 46009,
+      "sha256": "f9a371af14902459e14eea924adb3da95b292eb239aa51102233559f43d951ff"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0407.json": {
+      "bytes": 46141,
+      "sha256": "86076964ad1b4be8a2d4697a9d1a2b488e24ba02bf7907b4521195763090942e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0408.json": {
+      "bytes": 58458,
+      "sha256": "2bea7c767d8ece66aef0de468f4efecaa31262a51a719aa86fe55012110b016c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0409.json": {
+      "bytes": 50049,
+      "sha256": "ed8989171af92aee859472387bd31f84ec26c789e362d9fe1e04bf6681ef62e9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0410.json": {
+      "bytes": 31928,
+      "sha256": "9ade84a0e00e05bb9e026499b72f2c1a70dd725b7c52da0286774be55fd99ba3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0411.json": {
+      "bytes": 65149,
+      "sha256": "cbc52fbd771876147d7d812deecfc3d0fe314f96f914f8151a039da1d0f412bc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0412.json": {
+      "bytes": 63085,
+      "sha256": "4f3858f6fe2fc9c29ee906d6b7a505a10a750a1840840eb3ce662e53129a0634"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0413.json": {
+      "bytes": 37822,
+      "sha256": "518e23a364b0362c4821cb583ba3918e2fa0650f7ee702c7815db2dd50a24404"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0414.json": {
+      "bytes": 32410,
+      "sha256": "e5e9029df857499fc00659fa3c353b2068c9ed487e72966de0a8d179e5ec93b3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0415.json": {
+      "bytes": 49505,
+      "sha256": "537dd4d08136abf8485100c26b15904dd1de821a995eb7784b29632b7cf91af6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0416.json": {
+      "bytes": 48731,
+      "sha256": "4c13a74dcf2c04fba498906944b0c0387e486e0ff4dc14bb28f56fdc6ebd749d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0417.json": {
+      "bytes": 58020,
+      "sha256": "4806bdec47d2c4737382f491fbfde835fedd32919d27e725eefed80f1dcf20e2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0418.json": {
+      "bytes": 53717,
+      "sha256": "666c0976344dd1f9db36f08ca73f99ec03353c159521ac3031129d6d8aab41aa"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0419.json": {
+      "bytes": 58343,
+      "sha256": "a48c6f46ecfd402f77f818c4be297f35379fddd13290005f3942d35b73852199"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0420.json": {
+      "bytes": 29079,
+      "sha256": "883430a09ba1e831348341e5271f5f6293989ada72360267b6e51c6020eab7f0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0421.json": {
+      "bytes": 61443,
+      "sha256": "7e93ca877b04e313fcab8d6695623c625d0dd0b3571243646a2ec6c63434b64d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0422.json": {
+      "bytes": 57605,
+      "sha256": "38fa801e63ff030091ba00db6ed33c1caa23cc9be2025401c14c85253601eaf1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0423.json": {
+      "bytes": 48377,
+      "sha256": "4ccb67be04e36e8ccdfe6f1abd2066eb777624a9100195436adf953018a5632a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0424.json": {
+      "bytes": 61419,
+      "sha256": "bf5f899a58a8b68dcb812a3f570841b2e38ad5a837e1b04a103f8278b7e753a2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0425.json": {
+      "bytes": 59288,
+      "sha256": "1e5103f0287700da62167b760a5d819b4ef2ee484af5cb51e7cb9208dc67e87a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0426.json": {
+      "bytes": 49954,
+      "sha256": "e362bdcb7a56a2df500135ae6a9f3f86ef845cf6b03901ce07b19106dcef38a5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0427.json": {
+      "bytes": 40515,
+      "sha256": "b37653b6ac0beb162faf9eededeb3f5f605ac5377e21cc3f2c9a98ad6cb0493c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0428.json": {
+      "bytes": 51992,
+      "sha256": "655512a156ec0bc28561714d5d011bc6a8ff3032f37e87e67369b2c8650ecc11"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0429.json": {
+      "bytes": 65046,
+      "sha256": "4db6458116dd1a1bf293fba1bd491035dfcaa0f361ca3e08361837f548d9b0ac"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0430.json": {
+      "bytes": 61591,
+      "sha256": "3d2a402df441c64ba90d4bb53068799b1e3904c89784f556b156338caf39ab8f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0431.json": {
+      "bytes": 55884,
+      "sha256": "697d108985f0e0d61fa1adc9f862901f60dc22aeb1e4b89961055fe40562a29b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0432.json": {
+      "bytes": 45756,
+      "sha256": "ca6d5cbd64109510d15a2f7056d28d9dcfd3f5b77e25af5c1cba4dcb2e7bd8e6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0433.json": {
+      "bytes": 44158,
+      "sha256": "f78d975d101d8a26eb90c97ea44d9fc18f54c776f99072b31c2536ce07b05c5f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0434.json": {
+      "bytes": 60688,
+      "sha256": "28d27c419d39de6b612ceffc46e5bd9fcbc7147c0e79ab1b49323b2764940bea"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0435.json": {
+      "bytes": 47676,
+      "sha256": "1c64b0fe3a0345aac6ff32125b4f4a667f50cc814e8706e8cf2047272b1b2b2d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0436.json": {
+      "bytes": 65397,
+      "sha256": "80bfb04b480d68274695b57590556f74d9b83edf6faba8c75df9ec67bb2626bf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0437.json": {
+      "bytes": 47317,
+      "sha256": "074739f8c6aea05fee635f0e5da4db7bdb5fa2d5a7c5048169c709b8546a6030"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0438.json": {
+      "bytes": 63476,
+      "sha256": "0fa8a13fc2febc0048ed61008596032f42f6c6d25ed4c4d26a5b4a815f376c1e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0439.json": {
+      "bytes": 64855,
+      "sha256": "a854be73d236262aef97834ea6ebaea43612137d04eb33b0fd14627854109e47"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0440.json": {
+      "bytes": 53828,
+      "sha256": "39a1e4c42edc48c6b1b56f1b26cd71a063474d1b15fc07d8a9f27539d3d14809"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0441.json": {
+      "bytes": 49600,
+      "sha256": "705727121911e4d6cfcea1120980746884e79a69a4682ff0f7c207dde7b63815"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0442.json": {
+      "bytes": 53122,
+      "sha256": "60119f8b5212eb606787aae3ba02c53f66f70387041212a487472bd7363f3fa3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0443.json": {
+      "bytes": 55903,
+      "sha256": "fe80f1f883efd6a2ef0477365a6080f3b8e7732737e6f3e7bafe500f3ee373df"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0444.json": {
+      "bytes": 62751,
+      "sha256": "6a6a8c3f4d2b04b8eadba6306f11cc4afe2d2883a68d7c7d9d019c1b3978ea78"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0445.json": {
+      "bytes": 46519,
+      "sha256": "0f32a301433c43c56926dd2ffdbae2e3750c69689c90e2f169f6eaf792ad0865"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0446.json": {
+      "bytes": 63265,
+      "sha256": "a5350c3fc05e45f0e4edb2cf1f313bd713eca375d2dcd30e073fb904c73e4b40"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0447.json": {
+      "bytes": 53374,
+      "sha256": "fd7dfb8047984e1d35e592e5765f2e45060defda810e3297adbb22fc0a73f63b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0448.json": {
+      "bytes": 64580,
+      "sha256": "ccebebb3c26a1671817439143ae5b58b38d13a331ef27ebb3abce756858a4e09"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0449.json": {
+      "bytes": 34386,
+      "sha256": "ae18f3fe0facef23585e3306b19bfcb3d384d9f271fc45be24e85a81cc0f138e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0450.json": {
+      "bytes": 53053,
+      "sha256": "c22c5f154b6f44892ed7d63c69d7e72d32a2cd4979c0d93f98e182818fa399b5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0451.json": {
+      "bytes": 35080,
+      "sha256": "0ab1f149ecc00cf8d8b836a683da3a2eaeac01aee41f44765cd5eea7e70a0019"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0452.json": {
+      "bytes": 56521,
+      "sha256": "6d9f838475d4401e731108c91ba035d40538c0eeba851f8e2866619c995dde2d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0453.json": {
+      "bytes": 37324,
+      "sha256": "a4edb544e449ca72e042a9dd88384bd1343746a95a14dc16f590f128b02ec913"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0454.json": {
+      "bytes": 51307,
+      "sha256": "4b5a883873f3c2632712adb305a959ed6c1e6ca19c6ba0b647c9f0a311dbc66c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0455.json": {
+      "bytes": 55346,
+      "sha256": "46695f0fddfbd562dd5d92e1a902ebbd444a303d0ec72f49b295f640b4f68588"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0456.json": {
+      "bytes": 55293,
+      "sha256": "dd56f10efe170642c88dfce3df985de870d0275bd0822a6e71f6808d8e2e021c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0457.json": {
+      "bytes": 61939,
+      "sha256": "fbbee0b7f6815965094df6a0e06ed7f5dcbea180b92c4c45d7a7c9ace94fea96"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0458.json": {
+      "bytes": 60353,
+      "sha256": "be30850afd3b40f48a9aac245f3227003ce0cca5c46c66db948adb23277c2b4e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0459.json": {
+      "bytes": 61805,
+      "sha256": "3314e7b7f44f89d868979850e47bb48b95c05d9047ccf5dfeb1bebfecedeafed"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0460.json": {
+      "bytes": 59729,
+      "sha256": "b5901dea99a29d08506b7ba9906849adc59bc605650ce123f69bb0783cd6283f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0461.json": {
+      "bytes": 62783,
+      "sha256": "9e2bf883bcb895fbe990e2dd0d8ec1a38d9162f446e287a8067716dd9ae235ac"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0462.json": {
+      "bytes": 53822,
+      "sha256": "5af22adac227ee515065e09d2f7977cc9cfce1fdc88d9290fe4c486c96298904"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0463.json": {
+      "bytes": 59050,
+      "sha256": "526ba43b0a0163fc5a401451936109fc17e97087488c8b6d237d2bbf58abb0eb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0464.json": {
+      "bytes": 51498,
+      "sha256": "57492b5e81ab80421769d11840a2eec36259ef3b4565d8af8462f85957a786ad"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0465.json": {
+      "bytes": 56500,
+      "sha256": "03188270c777dd79d15e9698c15dea9f0455453e435935d73d4c371e36951211"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0466.json": {
+      "bytes": 45200,
+      "sha256": "35462dd68a6f317178809920a76469f65b0c286c01d27c45fe2382a0d4913aba"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0467.json": {
+      "bytes": 47170,
+      "sha256": "3e7715961b5c5348a4c837ce4b3f809376cebf8567139c7caf8c71f13ace23f1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0468.json": {
+      "bytes": 61601,
+      "sha256": "f12ee5469eda309a3fc38f5c17e73d7183358071935f264eccb3acccc35ff916"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0469.json": {
+      "bytes": 54141,
+      "sha256": "4343314af1a2bd33232abb1cffbd2245be8cac1c95c93257066174cce378df37"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0470.json": {
+      "bytes": 64061,
+      "sha256": "b3ba89f5c66a46b89df9de737decd63daff73177b1ff891ee949da84866ccf27"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0471.json": {
+      "bytes": 54998,
+      "sha256": "e30acbebe3545e3062fee41993ead9695e5906b68780170fc2fe87889dbc20d9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0472.json": {
+      "bytes": 64404,
+      "sha256": "931989bc0e5102cb68b045c002df950abbc97e91ae477709c2a2966d0c09282d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0473.json": {
+      "bytes": 27796,
+      "sha256": "44fbe60011563efdfcd0a33f5bd9d2307d99e00e91b7e6fb1a0392ab5c34cb20"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0474.json": {
+      "bytes": 52197,
+      "sha256": "55ae3dc52241af7b8a6a2332fbf6cb90a1672ed94eb0575556341438f3679a8c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0475.json": {
+      "bytes": 53372,
+      "sha256": "879985bc9181eec1549475b5c5801067907566b2f2ae46cab1c3d8e50214a886"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0476.json": {
+      "bytes": 62708,
+      "sha256": "40ee13aa3a76a1b21841bc2ca7413ef26489e06a2c6b392db69a8dab0663459c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0477.json": {
+      "bytes": 48075,
+      "sha256": "d012e14b88f3cccd0417dae9324002eabc570fb7e02389ce7871f60f78edc58d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0478.json": {
+      "bytes": 64355,
+      "sha256": "72b253b3cf579e7f41d7b67a856b4752d085f21a7be35c7162e3df007e9f3147"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0479.json": {
+      "bytes": 59750,
+      "sha256": "578c8447f78fa7f4975c0d79b85a7ce5f54f898cbf5034325ac9252d1d4b8ca9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0480.json": {
+      "bytes": 60675,
+      "sha256": "7cdc6643e475d9bdcdb4726316c955961af9c1648c42859270e741d6bfa64bc0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0481.json": {
+      "bytes": 54235,
+      "sha256": "3e77df5b6edc34ec558774e09202e71d0c944a3a09d956c38f225b7bf06e8cc7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0482.json": {
+      "bytes": 65119,
+      "sha256": "8d121642f2a8975a8e88096ec4cdb33bfa816034edd60542fe6beb92b01a19a0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0483.json": {
+      "bytes": 60161,
+      "sha256": "e0a5d8c33d7a7db5bc5755adea9c1681e03865213cf09c10834d6de7ff455615"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0484.json": {
+      "bytes": 46236,
+      "sha256": "1bf4a08729afb725c2dcc13366998bdeff76e63bdad4310ffbdde4a5194ce3a0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0485.json": {
+      "bytes": 61493,
+      "sha256": "1f58b10ed3e1343f24b77aff8c1d77d2740b0a32b359fb012c2abfe14dce1d6e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0486.json": {
+      "bytes": 58676,
+      "sha256": "042ac2d85b9e9c5624f7ce20fc3d6253a939fdab7bc57b3af84ecc1dd80527a5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0487.json": {
+      "bytes": 63273,
+      "sha256": "f8faa3860a60248f931b030cedea3b6799fd8564d1072e3bcfd80475421a491f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0488.json": {
+      "bytes": 46989,
+      "sha256": "aab46ad3127dd34d4d36334683f28ca99342ef3c175a863b741d1d0cc2d1114e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0489.json": {
+      "bytes": 47990,
+      "sha256": "118c71fb5253fef9d03390e8f1ec398dac0701d20a7f9b8276a4e522ae122a35"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0490.json": {
+      "bytes": 63329,
+      "sha256": "802405b3af45a557a6ae7a587b7bff25f71d1ed29975840aa5fa96d76f74483d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0491.json": {
+      "bytes": 56835,
+      "sha256": "415a691bc8a1046b3eab890b2e77ac01f9a81e9c39b5dd45415b40be0d6ae347"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0492.json": {
+      "bytes": 65278,
+      "sha256": "05d4da23f1f80dbb72517c208e061eb44ddf7cd27e0519d5f45e26bdc1be9c9b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0493.json": {
+      "bytes": 64972,
+      "sha256": "87d8dadcfd08667cd0a7843a0e81823139bc8a51b3f9de707c6c0d90b12683c4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0494.json": {
+      "bytes": 51708,
+      "sha256": "585b976f48a586008dc89d1ad5b1cbd9b29e06e9ca9e219c4baadf56d0e55f24"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0495.json": {
+      "bytes": 51363,
+      "sha256": "a5d16b88713806f9ca9c0040dac691314bdc4cb52ade9f5ab5d1cb8543085cab"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0496.json": {
+      "bytes": 45512,
+      "sha256": "d8ff08f2a69b2c98c688364f029227ae1ae44286f6c19580417adba50f933a0a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0497.json": {
+      "bytes": 59352,
+      "sha256": "13e5a534ae0ef1a79ba53ceaeb12c1011be31038f11532c20d23738279dd404f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0498.json": {
+      "bytes": 61262,
+      "sha256": "47edfea46bf66860995d9fcf300ab86252a00d6a9dc27ccb0952ecbcde15f347"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0499.json": {
+      "bytes": 46734,
+      "sha256": "c05b20e80097ab6ba1ebb200cec9bc38763a90ee8bcd9d7ac840c83252076f2b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0500.json": {
+      "bytes": 49016,
+      "sha256": "9262c95780384b9317bab34b5d0aa7976739561491ffd45494a3f3dd8b8021dc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0501.json": {
+      "bytes": 51590,
+      "sha256": "3a9d35f6162912e91416ee7ea2d02251c6b1c34a5eedcbc467c05d47f486ce06"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0502.json": {
+      "bytes": 27475,
+      "sha256": "87dde8d00e7f981ee6b38fe00b1c3c3525102e6b111a82178691c216c0ff8782"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0503.json": {
+      "bytes": 44123,
+      "sha256": "eebd1f7dcd7a3ab78ef1fd0e02e79b6f57fcd58b5943b2126bc36681154e020a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0504.json": {
+      "bytes": 26662,
+      "sha256": "dff4127907e889af5d22e0cf9cc55950d7a4b4176c70a46f30db64c9a73e46c8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0505.json": {
+      "bytes": 61099,
+      "sha256": "6d1f07c2c3b72c729faff83a40cc1b142fb27c264b989a69c1dddd81c3ff0606"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0506.json": {
+      "bytes": 59285,
+      "sha256": "451037f9a0b846e756be90688315d37cc94d6a788aa9a18364d61811e7cc2635"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0507.json": {
+      "bytes": 53337,
+      "sha256": "15c0220d784a0cfe01c6ba0f4a1d969650c766e01d7bde485ecd7275e4c5778d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0508.json": {
+      "bytes": 30621,
+      "sha256": "3cb0b3b58267af8392b48a46fcc699ef8761686dbee3415b1b5aae3895ad62f9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0509.json": {
+      "bytes": 46544,
+      "sha256": "65d3c324369723b3d84b705b4f432ef64578afe8631f3c4e60ec679946345f75"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0510.json": {
+      "bytes": 58001,
+      "sha256": "94f1613c94d540748471825304de4b7613b5f579c26114547a82cdffdf0cf9ed"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0511.json": {
+      "bytes": 53634,
+      "sha256": "64eeb58102bb6fde9e6733cfdcce1d2d4e8f23918e3306cc56fe7aad1d051e60"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0512.json": {
+      "bytes": 61792,
+      "sha256": "7a0834666f776992d47ad7f70087f8f327ef5788043c0fa1a7524ad7cd97ceab"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0513.json": {
+      "bytes": 59041,
+      "sha256": "b994adb5d80275f39ffb1c328fdc182ef786c22f42f9b76d960addbcd0ff0461"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0514.json": {
+      "bytes": 53173,
+      "sha256": "929b9b530b285ce0adabd237f9518997cc0a643cb000a6cd3c123f165b968121"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0515.json": {
+      "bytes": 49629,
+      "sha256": "aac168cae9fe6ba3e0df6c2755bb0270d042a5ebdef25f3a6a91656a0172a01f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0516.json": {
+      "bytes": 63506,
+      "sha256": "909d1cd5bda36a13398a26323870419d2d36c0cf7deb4373cb82f1d5556747e7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0517.json": {
+      "bytes": 55548,
+      "sha256": "1ebe0bac47d0e64a53e1cde457928f7e638bb6e364d1bde8cf649745444b44c2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0518.json": {
+      "bytes": 64859,
+      "sha256": "ac112ca102c80d1779d17109edc5fb6ba85ed04bac7af721756f7578920390c2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0519.json": {
+      "bytes": 34950,
+      "sha256": "0a018dfde14f9fded20dc4a26e1a4afcc0ed9c3cd52e8be8a7fffa0bee6cc25b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0520.json": {
+      "bytes": 62857,
+      "sha256": "23926655fb60d1e8efabd4536bae341ae48e571d3dd5b0c5b80674932016d81d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0521.json": {
+      "bytes": 48540,
+      "sha256": "bb782fd07da652ee83ceb74fc3ecdf1742338b30018e82e680e8ae4051f14dee"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0522.json": {
+      "bytes": 54048,
+      "sha256": "e871d02d06ab0b365006c87585600e8d1af0d43c90cf20c3505de10b7a1afca6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0523.json": {
+      "bytes": 49852,
+      "sha256": "ea9e0636237c0dbc18cf4630e56392a4f858957f36feb04bbe43ebe44e41eb18"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0524.json": {
+      "bytes": 60911,
+      "sha256": "ea09e79e0e6bd10afb65a41c9eabc364c83419f5f793b6fc3174567f6329fe71"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0525.json": {
+      "bytes": 41544,
+      "sha256": "9a3f49387b89ff4a13c513ec430a25933be667df9660a5af839ed27a502cf1a4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0526.json": {
+      "bytes": 50636,
+      "sha256": "842d90c4a9d7274418814a8ef6fc13a24fcb30cb67bb267c816d325ef7618fd0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0527.json": {
+      "bytes": 40730,
+      "sha256": "a11be35af8b09715915284bca9ac8723a7ea5cae90943d6cb09b7bae89f35255"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0528.json": {
+      "bytes": 65476,
+      "sha256": "13f793a63eeab4b820ad30326cc0fa3f96176a4527d56388870d157819509046"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0529.json": {
+      "bytes": 49329,
+      "sha256": "67c7474cd12405c3facfd7efc34b11433536cd3a72c79dfc3bdfd69bf28f917a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0530.json": {
+      "bytes": 34112,
+      "sha256": "10f04ef77b51a22c90218ee58f791be8dd55be00cca614af8d172f5afce221b1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0531.json": {
+      "bytes": 56375,
+      "sha256": "246c13b8bdd14d3d942d267aa1cc5e66667a8a0363f6c22a085bef0ffea58eeb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0532.json": {
+      "bytes": 42872,
+      "sha256": "6152a5a8e5d4b7fab5cee863b0af81211c6b08059e1355726fcb1c77c25199f0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0533.json": {
+      "bytes": 52435,
+      "sha256": "a068f86825f4628a5f07f8953380e59d3ba363b7d17e7e2e89558ab80ffdf7ed"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0534.json": {
+      "bytes": 51131,
+      "sha256": "13d62c9a632a431491f527b22462151152e6148fbc6990e54c9cf8866f39ac13"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0535.json": {
+      "bytes": 59619,
+      "sha256": "267dd9c87f83018d6bab89e5e9d29961352a343bc2401c68de2fd2c21013f53e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0536.json": {
+      "bytes": 61217,
+      "sha256": "963a608b8b696048fb299678c27e8c6ceecca6a415d563c94b1f9a6597ba110e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0537.json": {
+      "bytes": 60516,
+      "sha256": "81a7794927be24d57b25914bbc5eb2ec9cbb7cc0caf47b3e7e0fce4e515142b6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0538.json": {
+      "bytes": 42004,
+      "sha256": "a1662a5b249e7a8872267eb371359a8b383a87aaeb5574f2fd3de74bda73a1e3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0539.json": {
+      "bytes": 61658,
+      "sha256": "4c2f22068a020855ca0eae602939374ae2801d2859aad2d94cbd5d40e764a55d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0540.json": {
+      "bytes": 48410,
+      "sha256": "acd63a098cd0f1040881984ff140638a81e8ccc8e8d11a0ede60cf25f4ae8ced"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0541.json": {
+      "bytes": 64403,
+      "sha256": "c97b8b74cc89bda7cdc748d084e1666105d3c072be054a35364de7018a983c07"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0542.json": {
+      "bytes": 58612,
+      "sha256": "1cad403f9e8f6c7f4ede6ccd0393d758e84b885605a2f36017d351e564b7a68e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0543.json": {
+      "bytes": 51231,
+      "sha256": "ead05539d15bcf512baa69cdd37522823bad2dbee6ec3c0cb9799b46a9a6b7ae"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0544.json": {
+      "bytes": 22483,
+      "sha256": "08e032351f79d6883e44dc3dac3810eb17b8b6d0ae98e954ea0724448c565318"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0545.json": {
+      "bytes": 63611,
+      "sha256": "dc7d3b998f150b65f0d613e5dc4e40cf9fb870b5ec094661796b05521b315a17"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0546.json": {
+      "bytes": 45613,
+      "sha256": "a7c174cb049c00b49b7068216bc2af68b860e64c53999e5a72c17a9b6da2f1a9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0547.json": {
+      "bytes": 54226,
+      "sha256": "47db1c4b33ee5fc8b6f2b70918b53e033aa3ee03c9c812914c6342e306004a90"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0548.json": {
+      "bytes": 52535,
+      "sha256": "6de6553625f95f2ea35ff964676e7c765c9be71e57b4b123bf84af81976b1660"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0549.json": {
+      "bytes": 50527,
+      "sha256": "f8b179082c219433a5de88ca86a57a20c32bd7612edfd9b2d96650eeae48f39b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0550.json": {
+      "bytes": 54982,
+      "sha256": "4da38c88d47cc27b29077ec8ab0d16c1261f1133b28cf560d9ac1421cdd51e08"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0551.json": {
+      "bytes": 52297,
+      "sha256": "4a55a8c27870f889e6c02181e41a440e321ae2999564f416af887a93ea05cade"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0552.json": {
+      "bytes": 48140,
+      "sha256": "c3813d462b0f0f17b16b82823da9899734314c61b9f9b99443f6e6dfeeec9e0b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0553.json": {
+      "bytes": 39783,
+      "sha256": "c13e795334eb60e3495189ec980a8feebdc21adda789ad9c56b4f0e1aa77e694"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0554.json": {
+      "bytes": 32522,
+      "sha256": "131066da5fcced8ad2ffc944bbb4f601bc90cba891f5bdb1569aaae8ebfbf4e0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0555.json": {
+      "bytes": 62485,
+      "sha256": "ece3ea11a87fa45728b93b6c991c48947a000b9dc6221622f00ba413f2da5eea"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0556.json": {
+      "bytes": 52858,
+      "sha256": "d7ac77d7380f50692a4d8a3a19cc12973dbfcc34b2e3fbbdf0ec6cd56399ee1e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0557.json": {
+      "bytes": 38506,
+      "sha256": "154032051963ef8d346a26a8dbb8900ce56b15045636072d9e07981223541211"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0558.json": {
+      "bytes": 61045,
+      "sha256": "f48ddbf6f20d97e8d23629e7fb61df181f34d2dfcd6a82ad42e09b05c799ad89"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0559.json": {
+      "bytes": 35618,
+      "sha256": "fe24264ea3d6adcc37ec7bfd6dd0e56280cb9b833527854cee59d1eb124316df"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0560.json": {
+      "bytes": 55358,
+      "sha256": "8959c8816bf45b110041fec6d30f77c5098c8c4097b648659aceda43a0e2a068"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0561.json": {
+      "bytes": 64159,
+      "sha256": "b7b433f4e5f679ab0cc93b128b724f2a11a68f26b4b289e75c9857f81b3bda2b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0562.json": {
+      "bytes": 64195,
+      "sha256": "5216c3d718a2672bce4f39a35fb1620b893ee07e946f8ea95f74ed530a988091"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0563.json": {
+      "bytes": 62280,
+      "sha256": "e2bc04a3fe0a7b8eb309f2cfa6ac0bd1f274a0daea76c1912e2b63b92c65be56"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0564.json": {
+      "bytes": 40172,
+      "sha256": "1f92257d2c54a16840f96b288258ed98bfce2746bdd153954e176471ffaa8efe"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0565.json": {
+      "bytes": 40317,
+      "sha256": "57d072b88f1749e5c654862548a782787705921739d8e7e24372fe778e3f0c6c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0566.json": {
+      "bytes": 53495,
+      "sha256": "02ba5f3081ff6780572aeda5f03a327662accb40f1273c629b242c57e26abbf7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0567.json": {
+      "bytes": 45941,
+      "sha256": "7e87a0eea89f63f500265a4d55b2f84c18009f4a89ed911daa97849c0850094d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0568.json": {
+      "bytes": 46745,
+      "sha256": "47dfc421b35cbfd33dc9f4913ab7e373091e9feac0f76446b75e613045be1ca6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0569.json": {
+      "bytes": 57603,
+      "sha256": "4fe5980c396e9980c612951359bea574e94310397e022db2d1f1f09ebd5a352c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0570.json": {
+      "bytes": 52832,
+      "sha256": "2bec23409a4c38181836f69b03db3d56c8af509869ccb62eae98f1bf5c387c95"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0571.json": {
+      "bytes": 52417,
+      "sha256": "6884a296c2866a1fa29bdea57113558925134858986eca8daae712b76a61b00f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0572.json": {
+      "bytes": 63463,
+      "sha256": "fb235a2be55c871f328f4ba523d033442e0ea5005709faca197717be68a334f3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0573.json": {
+      "bytes": 63379,
+      "sha256": "d4d5977a8098a9225b80fe16a9f5c3f8f93f2a95a11736dcc377d45702b56d07"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0574.json": {
+      "bytes": 51628,
+      "sha256": "436d01a7815bd1c9ef3936cc9dbf0886fdb084e37cde8eb164bf5c4c4c62438f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0575.json": {
+      "bytes": 53962,
+      "sha256": "37b3eaaec9e7b251d009efaf875dbf8b13d6e453a58c55d29bf4df59b7ed3d7b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0576.json": {
+      "bytes": 53677,
+      "sha256": "72cb66c021b2088efe99d70927e09df296f8a750b59bc22d884cbb9d00bf652c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0577.json": {
+      "bytes": 53748,
+      "sha256": "8bf70e535efede041495d76cbc909530217719d64ad7ef453c3fd718cae42e9d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0578.json": {
+      "bytes": 64857,
+      "sha256": "7a036974e686dbe6ff47c5a5705d4d86cebed0079c538fcc4b20fbe161b4d615"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0579.json": {
+      "bytes": 64958,
+      "sha256": "e1fae845142964def94833184f893a0b2ced0497b2db3b5c657a6e1ad856f680"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0580.json": {
+      "bytes": 49649,
+      "sha256": "d85f827b79622db36f64464bce45200136d2543044da5f371715faf4e33d8714"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0581.json": {
+      "bytes": 64433,
+      "sha256": "2d0fc4097b8754cf10338263e05b6afabe00c5a4d09af5a92aa88f050d3eaeb4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0582.json": {
+      "bytes": 60706,
+      "sha256": "c378c4129f7bfeaa82073c354a52616caf70c66e71e033e1fb38d7964ed8b859"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0583.json": {
+      "bytes": 59659,
+      "sha256": "6b7480690eb6d4d78716bc485d162c197e8c858ad76bc5ab14ca3cdc2373edd2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0584.json": {
+      "bytes": 64112,
+      "sha256": "96e4c9d5087bcc21d0a78f6d343e9a84f4fd829cd096d3aabf3a2b0b410d9cfa"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0585.json": {
+      "bytes": 56389,
+      "sha256": "f09cfc41c7a5f78951b27a745dcb06b4a63ea17566648dfbb48a4b627c98f021"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0586.json": {
+      "bytes": 61840,
+      "sha256": "48f4f303f2fd8cfcb59618cd591f91951f41a4aa6e7210a6760a5e99c62330a8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0587.json": {
+      "bytes": 49167,
+      "sha256": "e7312d87e7b16178b80cc3335d26285527a3dfa69a86546f9c79996df9700ebe"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0588.json": {
+      "bytes": 63385,
+      "sha256": "4551f1095b4a7e4a816d70f69cd3f4c1e87aaf9d5308df95d4a37e8abccb6afd"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0589.json": {
+      "bytes": 62572,
+      "sha256": "c2b96c5891ab4cab047856e23cecef64586a01a1b7037a4b2ce7c851f0ad6f81"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0590.json": {
+      "bytes": 65108,
+      "sha256": "99f02b1263fe65cffb951725e8bf3490e174a3e718ed911640f6712b69367332"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0591.json": {
+      "bytes": 49347,
+      "sha256": "f29ba99e6a72fede6309e4e314d160c4d4aa79842f6107a310482baeb6709664"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0592.json": {
+      "bytes": 60779,
+      "sha256": "7e56648177124be1ece1af8f0d2a21dbf32c3c5302b9fe88c41e94f23e98e736"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0593.json": {
+      "bytes": 61668,
+      "sha256": "1824493ad0f33650124a0f26157ff42b8acedaa42b9d7e0e93940a7bc0f326a7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0594.json": {
+      "bytes": 59537,
+      "sha256": "e35f7eec57f9adb2d1865e8f7ecf9cc1ff128a50972af10960038dba7c2263eb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0595.json": {
+      "bytes": 59522,
+      "sha256": "eed334274fe99cd684137bc7d8bfe449907ad2787a56f2d6eea8ebb62c8f53b2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0596.json": {
+      "bytes": 55668,
+      "sha256": "713c055de60d6165f69f33e7243717bcad8ea7aab419288e8141cb9775d25f97"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0597.json": {
+      "bytes": 44209,
+      "sha256": "b724ce8bd55c2c12691e94cbb54b8fa77d03a81d87d002c1ac46ccdcc9d34fda"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0598.json": {
+      "bytes": 45254,
+      "sha256": "f1211f46f03ddcb27d134f4dd571548afbe71b0c345b60652676f89a6f078e14"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0599.json": {
+      "bytes": 64516,
+      "sha256": "a8baf310433f7dd4f7e297c8b3f9c94d14632e06de6f20500797f815d4934d58"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0600.json": {
+      "bytes": 41244,
+      "sha256": "eaebef6b5dea267cfc05f589ea72d66b67fed24097762d778cae8820a05d36bf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0601.json": {
+      "bytes": 65046,
+      "sha256": "3ae453d53523cf28d711fa79c43a66c3b687e38601ed6943949975515b7cf94a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0602.json": {
+      "bytes": 53055,
+      "sha256": "b240ab346fbc26fa2dfb1d78769eed7be09edda98776a18a218b371695735db1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0603.json": {
+      "bytes": 65413,
+      "sha256": "218acf9768e1a233b547a6870e4c9db77be8c9ddc5cd115439e143f0b945d13f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0604.json": {
+      "bytes": 45509,
+      "sha256": "dd30ba7b819f1805191b3db2ecce77913795e6ff1f3bb0cbca4b1dbb82c932c1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0605.json": {
+      "bytes": 59137,
+      "sha256": "24c54f2acee87540ee3fd2c3c9e225736b3ae96ab0a539dcb7d5d0822b0afbc7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0606.json": {
+      "bytes": 56132,
+      "sha256": "38027c000ce2279b99b22c3c2762974e95c219604aea5ea388071ff24497b6e7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0607.json": {
+      "bytes": 62751,
+      "sha256": "7fed25b9a199c8bffeef5b7332243dd9ee19a72f8b4612f5d82a280539b3fc18"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0608.json": {
+      "bytes": 64439,
+      "sha256": "d07fdbbbaf143581620eb441901c56122fa463b94283dfb726c90bf868b6fa1a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0609.json": {
+      "bytes": 60452,
+      "sha256": "8a4d3659832359bf444a76c4758fa310f2a22e17f1a69a72b51eeb2c09c9f094"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0610.json": {
+      "bytes": 64511,
+      "sha256": "d80549a6d62f79f9462ffa8071f818529c30dacd90b7486173ecb129f42c2aee"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0611.json": {
+      "bytes": 51304,
+      "sha256": "75d7c273c554c1945183443c5f8ddb518398907a9ff7c626b1146b589a3fc6b9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0612.json": {
+      "bytes": 50180,
+      "sha256": "a616fc95f527bcb25eb94ccc366a92e1de99aeeb5b3385cbe691898c1de2601e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0613.json": {
+      "bytes": 56904,
+      "sha256": "84ef101cd0bd97466940c04e342a8511e6b9b2bf7ac9968467199e9793514fd3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0614.json": {
+      "bytes": 40103,
+      "sha256": "d05ed8fba54b9b73f2f08e2b5778fdf1d053ec5efc208f6b559e227f033a9030"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0615.json": {
+      "bytes": 47004,
+      "sha256": "2f3d4ba6be92b84551260fbe7617f494d98dc0029b28c09469ddee7922d528a5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0616.json": {
+      "bytes": 58274,
+      "sha256": "4ae7290a3b0728d6f732b5a5f9874967716c6d97e4f5df94bc8e8d345fab2e9c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0617.json": {
+      "bytes": 49719,
+      "sha256": "79acf4f642e54def8395dce8b1aea1d9c45750a295d2fb53e9f275ae17104349"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0618.json": {
+      "bytes": 52514,
+      "sha256": "89baccff66e42537b511b3c4358fee51064eefa8b076aedc8ae3bbca07df2540"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0619.json": {
+      "bytes": 65348,
+      "sha256": "329570a0465c9c7ed0eff5864cf5b9ecc30462f51f953274a2715e8035599ecf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0620.json": {
+      "bytes": 38765,
+      "sha256": "064bccb35e3d83baaa120ff34294750ad71065d10568241a68d528644a9ab413"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0621.json": {
+      "bytes": 46297,
+      "sha256": "2cfcfaf4e58339fab46d1fc5a6d8c5b9ab299b2e121ae048c922925ba49ebc33"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0622.json": {
+      "bytes": 52688,
+      "sha256": "ba4914c6fe6e92f70a6ffcfd29cccdad3815172dc03aebe948e5a079f19f77d5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0623.json": {
+      "bytes": 31141,
+      "sha256": "56e37d29354790ee73fcb571d15314ef1472b7863c41153b09d035070a2cefcb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0624.json": {
+      "bytes": 53402,
+      "sha256": "70343c017828edd1d255e82103692317187741f308d9aca881274c79b7acc95e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0625.json": {
+      "bytes": 64646,
+      "sha256": "a2a05530d6937986a58ae80c854b318ca27fc91f83cb8a05189247b8d792e9c1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0626.json": {
+      "bytes": 33211,
+      "sha256": "5c4cc8cf3ba84a569c03e85398b86359d65c9b687283c9e127a561b54d418571"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0627.json": {
+      "bytes": 39071,
+      "sha256": "d3af762fb81a854ea2bac885d521c4cdd45c0f9d12fa6d2919867332ef5b91c8"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0628.json": {
+      "bytes": 48192,
+      "sha256": "4cb68a90575e0b83962c863fde558d49dd7052bb9d6dee731bf5c487ca148b9d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0629.json": {
+      "bytes": 41760,
+      "sha256": "1972cf2a002513f08b053eff2526f5a551fec54f0742cc05cae14c3be84fcf48"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0630.json": {
+      "bytes": 58419,
+      "sha256": "30eed5f312cd7e7c7c239b83f3c2470b639bc1e1e5acc032ce45785de21107c0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0631.json": {
+      "bytes": 50345,
+      "sha256": "6791b4f2407748c15db048f8043c2af0e08a2d0c2db42464f3568b04210d55a6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0632.json": {
+      "bytes": 61409,
+      "sha256": "a790e3d436668ac6c5ea38fe8c188fa83c05b4241a8c04d9b9e73ec4084e8161"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0633.json": {
+      "bytes": 40235,
+      "sha256": "ccb53cc9757137709f521bb60023d8be5161a9104f8b6a809ddc2ac236d137bb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0634.json": {
+      "bytes": 48595,
+      "sha256": "f42fe3c3c8618531926e111efdfb10d1cedaff448498d72c1d4022e6b8bbaaf9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0635.json": {
+      "bytes": 45386,
+      "sha256": "6d7e2d4665a0f9daf8cb680d9a799a06fab958da1bfecf7e60ffc38724aaba08"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0636.json": {
+      "bytes": 62223,
+      "sha256": "57f1043433958c9c2fa14d8b981b64ea8876945bb5fa7032985bf97e559f5574"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0637.json": {
+      "bytes": 42505,
+      "sha256": "f80ad9978efbb38d38cbdab317e8be7c765854ee70c618665062f0a75d194eee"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0638.json": {
+      "bytes": 40976,
+      "sha256": "cf9fcaf91ac6f45676e15571e84d645adfda4fcd53dbf80dd54c9aa51f0aed0c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0639.json": {
+      "bytes": 40426,
+      "sha256": "ffc38390fec7992aeebfa316dc430dd555e8766261493b7c0f9af3d6dff32ad5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0640.json": {
+      "bytes": 46100,
+      "sha256": "f5a08b69e450732ecc1c8549d16f4db76d41a9a93f6ddd236eb2b33c804a0625"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0641.json": {
+      "bytes": 49061,
+      "sha256": "0fa5d8dca69fb3179f80f1b3fd48d8008e8c4a6f3d52b7a2b72192de392b64b2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0642.json": {
+      "bytes": 65175,
+      "sha256": "1bac266a9d45618becf8712f49e01948c1febb8d15023bdbf6a5c469927ca6af"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0643.json": {
+      "bytes": 63547,
+      "sha256": "50abf0171db234055212d09e10920b84e4278409eb8d6fbaab688bf0d6ec720d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0644.json": {
+      "bytes": 34648,
+      "sha256": "f160d92110f277a8e623d26f653c3e90271a6eb9076b277f3d02025757e1b35e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0645.json": {
+      "bytes": 57037,
+      "sha256": "02ad8e916dc197cfcc0674a42f0c9fc435bea1ee5e281961b42608878dd1417a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0646.json": {
+      "bytes": 52892,
+      "sha256": "6c2d27685dd552fcfb63c3c3b0b3adb74248f8c18c865f5ffbb5dc0989c99da2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0647.json": {
+      "bytes": 65335,
+      "sha256": "e836874a7770ead769455458853279d213b43df91263e29f460a0c27a890a2c9"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0648.json": {
+      "bytes": 61022,
+      "sha256": "e006c8c1dbd04cba57bd63d04cea3cdecdc5d0865f4e986ca55a63e32ca00bd5"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0649.json": {
+      "bytes": 62005,
+      "sha256": "5cdf31e3f0f28d0f86cd66c3aab420ea9a8ea69ab912cb5e524c1c2d2d91031e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0650.json": {
+      "bytes": 53810,
+      "sha256": "710161270f69a9392287871cf1597de47536de9faa44ff40d3ec24cdd3ee9eaf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0651.json": {
+      "bytes": 49880,
+      "sha256": "785b05bb25704d4e6aad56382b51d11266e9f82e03fee5e7a4e068b61a8d69c4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0652.json": {
+      "bytes": 58688,
+      "sha256": "557a21a4464b38029f4d0f4b9e97fe12f3903c0eaa4b8aa25088fe7ef8bfdad4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0653.json": {
+      "bytes": 40108,
+      "sha256": "a2e3d5a41276e40592d9ee6dddb5e38c7fd36c6403a02e8bb6e0e19a6041c249"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0654.json": {
+      "bytes": 63975,
+      "sha256": "316b313ee7871e7f9da0d25215038946356ec729a5b38e93b7594c4f41b67d71"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0655.json": {
+      "bytes": 53702,
+      "sha256": "566143652d3f2606e376fcb59d77da4e529acc4069d70c8b91286e05c8337f4e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0656.json": {
+      "bytes": 64926,
+      "sha256": "f70dde611df3e3573566c1935e5a7a9d0d0d52862799c9c68822848655951a03"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0657.json": {
+      "bytes": 38702,
+      "sha256": "e2fb9c4274bc8d0b96a31bb21e4856c6a78891b807723ef45c987464d303fcdc"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0658.json": {
+      "bytes": 60421,
+      "sha256": "316d235225daf97a9882dd895c88c300d60ea5e067c72b34c45ddb627430ed86"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0659.json": {
+      "bytes": 48512,
+      "sha256": "748154e6866d17d2a08d7dcdaca2cd8bfe7d5615610fd6a34077afb86155b0db"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0660.json": {
+      "bytes": 34238,
+      "sha256": "e3886228249ce41bc883a715e1a02cdbd5886fbd219c6fc07381655834bf2622"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0661.json": {
+      "bytes": 33353,
+      "sha256": "96d12cabaf82eef2b56f71e68f9dc309729f7225115986b234e7c966fb36ac14"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0662.json": {
+      "bytes": 36319,
+      "sha256": "0e4f7454f5035aea8b3aaa1fdd7c872974e7fa8064e30e0ef22f4db25666e100"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0663.json": {
+      "bytes": 39609,
+      "sha256": "cd90cf32c3405c08f14609eda8279c615d22726c736719b546bc97f2de9b5f47"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0664.json": {
+      "bytes": 52550,
+      "sha256": "486d2bf8a6e617322076b77ea426214f58ef03244de0240f837b113b2edd65bb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0665.json": {
+      "bytes": 55114,
+      "sha256": "5d0d88ce61ddd8ab780a3842e958ef33762b745c6f0f21a45f0713599a68ba6c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0666.json": {
+      "bytes": 55808,
+      "sha256": "4ab8aae8ec838510f162faa0cfc5d88f6fd1bc6cd327ce79e75079826288ee1f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0667.json": {
+      "bytes": 33166,
+      "sha256": "a0b19206956410a3b669075fd6ec8e09d216099440057ef4a917df9f056bdaa4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0668.json": {
+      "bytes": 58215,
+      "sha256": "0b06f68b5ad48a9c6ed64c1dd529daee56a658e9ff17db563642dff3ef635dab"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0669.json": {
+      "bytes": 53730,
+      "sha256": "4ae52e48c23908e49413f4ddc967229a9e4f2ca1ebffb977b291c905ffd3151f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0670.json": {
+      "bytes": 50438,
+      "sha256": "2b0d03925bc67a6dd067cdb96ab3849ddf56d415cfe4aefbbad87d1d9a5094a2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0671.json": {
+      "bytes": 61719,
+      "sha256": "9aa87ccbea24441e94b4269d91132d3612ab7c3b0281a27566dce6bb26b48c6c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0672.json": {
+      "bytes": 41028,
+      "sha256": "3c2c31643044e56d76dce5ad57b21f1a5275fc5894fa46df74ad156c20b1ab70"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0673.json": {
+      "bytes": 59479,
+      "sha256": "2411d93b2bcd9178d718e19e203fceae258055e15d2a3879e1ec8b9c5c50dfad"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0674.json": {
+      "bytes": 33319,
+      "sha256": "aab3f3d41ce70c42c3162ae540cd7741ef407eb19ce586434b8d3d2dc6fc21db"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0675.json": {
+      "bytes": 39393,
+      "sha256": "ce9a5eb310af4df28788ffee9f94ee234046c08b6a061b2a90d6c6b135822eb4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0676.json": {
+      "bytes": 64496,
+      "sha256": "7dcf2aa101ced6f909a56a97d3a6e5d76e35a2ad5d16d15937cff167c9da358d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0677.json": {
+      "bytes": 64156,
+      "sha256": "9099ba8a3206c43dc71d28d0dc6691ccfa7d8bd7bb9d6fbf5c41fe53368810e4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0678.json": {
+      "bytes": 61113,
+      "sha256": "b8fa6368cd1f3de4f0faccc27150ed64266c9da81b813614d23bc38d912d84d2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0679.json": {
+      "bytes": 51801,
+      "sha256": "1756d08478868b433f1eacdabc0aac3a34ff110d5c6914ccc42cdc741f526010"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0680.json": {
+      "bytes": 55108,
+      "sha256": "b733577a5de2c9de5f7cbba198f797add16990a798061eb9a5ff6515a5255c00"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0681.json": {
+      "bytes": 54402,
+      "sha256": "115d270174875baea26aeca5e2f251e9ff0c742ad98f62685615714df3c6fe47"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0682.json": {
+      "bytes": 58942,
+      "sha256": "3b6e43ed4343a43cee7c727e74a69ca9981ea0a6ed03a0d187be2a2724c11f66"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0683.json": {
+      "bytes": 37075,
+      "sha256": "ec6b175d1dfd06b04092cdb784cd356f78ea6d321f4e199251d3caec9243953b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0684.json": {
+      "bytes": 47904,
+      "sha256": "7d0c1f8c1bcce8d9cc8c9f39af1d5f7c624e4a3dc51556dac72e7163f0b158b1"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0685.json": {
+      "bytes": 61635,
+      "sha256": "7bbe645fa49c7f3f868161252e75c65676ff87745545668e10be79e9498ffc59"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0686.json": {
+      "bytes": 58230,
+      "sha256": "c561becea5ceafc03f656c7fe04d61fdd5f1c6d290f6b06c9456ab1ba5caaf89"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0687.json": {
+      "bytes": 58029,
+      "sha256": "ae8125f9810cdd01ea863b14e35500e55e722c37ddf333d65904d399757c89db"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0688.json": {
+      "bytes": 44379,
+      "sha256": "16db3eb98f835ee85ed88712cd3a147c6ccc0a83d4c57d54bde76e1b7e192f51"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0689.json": {
+      "bytes": 45559,
+      "sha256": "35f59b5e6006ea7888afd8f96115483cfe9700e9a3a2d1bbcb865b5cb5a66618"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0690.json": {
+      "bytes": 42282,
+      "sha256": "4d972ea668c7e13cd39d540bc0b168d7104fbfc16a098eece404ab99b1cef0bd"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0691.json": {
+      "bytes": 64848,
+      "sha256": "4562914a9439772b3e3b254a8b5d7849b8afa80e0cca318b885b96588ca14edd"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0692.json": {
+      "bytes": 60585,
+      "sha256": "dd07ccedc1f1af66436a331da1af2a62eb987a93cd651d11e0221c954751c5ff"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0693.json": {
+      "bytes": 64023,
+      "sha256": "fe35bca7a98a485171d03ddf04959aa41751eaf6cfbe123be78ffaa7d22a4e78"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0694.json": {
+      "bytes": 63831,
+      "sha256": "1f8bcb66aa1480f514bc16e44266caaa07dfd352185ce027c28dd1eb0ef2f57f"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0695.json": {
+      "bytes": 47348,
+      "sha256": "fe573ac78892e260029fda5e08dccd80de18bf0269d2e802b854b55a1c9b87bf"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0696.json": {
+      "bytes": 61472,
+      "sha256": "01f9fda699690a9243b50480c0fbf5fcd1e71679051e3a239602936128a02a15"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0697.json": {
+      "bytes": 63390,
+      "sha256": "6efebe472c7c45257a8a56234c59d488eeccb062e1fcc48a0e1351e568f8544a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0698.json": {
+      "bytes": 44675,
+      "sha256": "5f8b945e30426bc729397e01670530d0d1c576d6f573c4c20022737a7d0aa072"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0699.json": {
+      "bytes": 49773,
+      "sha256": "c6a34ab5dcb3565e8c84969857ca8668eefff3df9ff63270d4fa08e738ccf4b2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0700.json": {
+      "bytes": 59533,
+      "sha256": "1dcd502e620a9eaeb662b29b7ac072aaaaa7de011079c0fb3e705334ea156f76"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0701.json": {
+      "bytes": 57074,
+      "sha256": "5e8853c7279fef1c082f7367797e74d406ecc1f7e12bed0c06f30f4b861fe4b6"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0702.json": {
+      "bytes": 54851,
+      "sha256": "e919db4c82501eeaa793fdf787cfee3a127ec5f3aab4c1f1cf3a12119132010b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0703.json": {
+      "bytes": 47898,
+      "sha256": "933b874fad7384cbb1c485bde7bd0124f94486c650ad1bc720bca1bd494b44c2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0704.json": {
+      "bytes": 33395,
+      "sha256": "1a2e8d34d282e0c705e644b53bd3161c33b68361a69694dce1d3e79b2182b84b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0705.json": {
+      "bytes": 32784,
+      "sha256": "cdec87a17bcd21a6226df6bc848e71127bd27cb4c24a1c9ac7d7e22f68f346df"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0706.json": {
+      "bytes": 40258,
+      "sha256": "3aef595c8b625a571cab31a9ac1941bcbb63e384e0395091002996062b1e3813"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0707.json": {
+      "bytes": 57013,
+      "sha256": "a26f54f75b20702703f7eaaa0fabc588af563b365c37bfece2fc439d5ef70f6b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0708.json": {
+      "bytes": 46758,
+      "sha256": "7305996c5e51ca68381f35486723d0608e2b6ae2fe8a0886945267d7b57a349c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0709.json": {
+      "bytes": 54299,
+      "sha256": "b58674c5c1120cc72945a0b0bb51b2a537ecce721ccc12b5a1e0cab84706a38e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0710.json": {
+      "bytes": 33150,
+      "sha256": "e43fd82440036347f3f052bc0f4dcac99d136da164564caf7d22155227cc4879"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0711.json": {
+      "bytes": 59389,
+      "sha256": "35d311aa986fe04678109b61315444b1c82e77d7fe6ff245f120204eaf50c85b"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0712.json": {
+      "bytes": 48599,
+      "sha256": "5581ddcc1ff6c1a30e411a75a7bde747659be8ae2ac42e2398976c15d8e8a23e"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0713.json": {
+      "bytes": 61754,
+      "sha256": "b275a56846411417b94a4dd7a3efc206719899a9d5de42114ebcdcb6608e0f5d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0714.json": {
+      "bytes": 61959,
+      "sha256": "0ca1a8fcfbc7afde9226c3f2bc7df5bc4fbdfceec2e344cb2acda2b45f783ca3"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0715.json": {
+      "bytes": 62492,
+      "sha256": "56f2da2c1550b046d5281e0f1a68ffe24893fa12a527b47fe179370c6684edce"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0716.json": {
+      "bytes": 45542,
+      "sha256": "7380d8866d028bd6412b80710f7594a320919dedad74d386fe0f8d6feca92cc7"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0717.json": {
+      "bytes": 33407,
+      "sha256": "08d5a600c84036f96e8845233acb5617a0e5612a68316fbd61702ea6b4688443"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0718.json": {
+      "bytes": 65421,
+      "sha256": "b52ce5c8b492f997f2201990ac0132263b97b5f99ae887a6b4cea7cd5b5d41df"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0719.json": {
+      "bytes": 39754,
+      "sha256": "9846eca5cac6b8b46af1b7bb0c2661fdcbe35ff144fa74d02b576a461efd878d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0720.json": {
+      "bytes": 52035,
+      "sha256": "1b258e9a507ed21ee41b068680e931d0def70c9eea72ce1aa09e7247b61c0c78"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0721.json": {
+      "bytes": 46927,
+      "sha256": "5ecf12e8d71eda112f374456c576d8ecae3d0a5b54028cbd9e12c6d1ae37bbff"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0722.json": {
+      "bytes": 32598,
+      "sha256": "4e2fae7a6ede6ae88e1027961efd093a383ee4d90300a2c398dd1341beaeb3d2"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0723.json": {
+      "bytes": 58532,
+      "sha256": "45df8b046ac8af45dd28cc935ccaccae58a452d8d9e4d8730818b571c47f65b4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0724.json": {
+      "bytes": 40981,
+      "sha256": "61e0340cfb7c06e43db040b8b1f0a4be5345ff6c01f80c4439e68d2158c001c4"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0725.json": {
+      "bytes": 46388,
+      "sha256": "68bdcc7fa29f0d18ed56c57eac159bef6dcfd996a759a57221ad4a717a20e72d"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0726.json": {
+      "bytes": 37802,
+      "sha256": "9fab15a37346d89a7d26ea6d2a8198bd7b9b31f91455b2e0bc646a3cf2265627"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0727.json": {
+      "bytes": 33580,
+      "sha256": "b32cba2a2608e6756d35aa193a76e487a84c6252808126ae74dd1b20003153f0"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0728.json": {
+      "bytes": 65254,
+      "sha256": "c32d0473e70dfad8a04dac55256c38c5b2c457845749402647eb987f5fe60149"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0729.json": {
+      "bytes": 61848,
+      "sha256": "99f44c290903e69bf3116db6438dcd29ac6278dcb3b8f625e42f72957f957f5c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0730.json": {
+      "bytes": 55215,
+      "sha256": "884c9a5f86036483d2b61a75ef9f34772e22a1f6e96c1ac6f14369e7a060da84"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0731.json": {
+      "bytes": 58589,
+      "sha256": "adb79c059a484906bd1a73788a289e88759697796a1670cb1bb4d30600e22d27"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0732.json": {
+      "bytes": 58319,
+      "sha256": "6b8bb8a76db6e42de5137bedda21ccfffea775e870d037fd622e79b147f58a1a"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0733.json": {
+      "bytes": 48044,
+      "sha256": "96bd57b2211849640ee4b4ea80e95a468b507824d7b400c147636b0b3b40cf31"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0734.json": {
+      "bytes": 52601,
+      "sha256": "1a0112c3294d0cb0f80868aa66946b985f34e221e54aafbd4a0c069f76181d04"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0735.json": {
+      "bytes": 65083,
+      "sha256": "eed19cffda8dea440af6becf80a921b1835eba6e0859d356c410421953849075"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0736.json": {
+      "bytes": 65101,
+      "sha256": "125474bc014433c383b98c1cb44f4bb7181ad7410bfa9a0c4a83a8bc2fad81fb"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0737.json": {
+      "bytes": 64796,
+      "sha256": "8950b5ebc1e76c2a508fb7af1515c072650fedd623ec53747f191457b285732c"
+    },
+    "data/german-dictionary-final-9651-20261209/shards/0738.json": {
+      "bytes": 63620,
+      "sha256": "9e3c54618be3b95bd84d520649034544ee45292b155ab78ed90273b8daa73c36"
+    },
     "data/german-dictionary-sidecar.json": {
       "bytes": 1479079,
       "sha256": "9eed95261a4e0339fc92269b071ab994f1b57703b05b61e7cbd1162d3982bc03"
@@ -16458,8 +19422,8 @@
       "sha256": "c5171901b2be0dd55a4c0db853daa41523225569fff56da17f51d4f80f09282b"
     },
     "modules/words-dictionary-expansion.mjs": {
-      "bytes": 9669,
-      "sha256": "757261a16c2e0bcf179a947b0897f008eb25576b34cd575f4b61e9e18e3a154d"
+      "bytes": 10625,
+      "sha256": "1efe61776e63ea2ddd3f35726e3bb6e530377f900adf97dda774347e23a18949"
     },
     "modules/words-dictionary-query.mjs": {
       "bytes": 3553,
@@ -16548,7 +19512,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "4e6f662600ee5250",
+  "release": "f7dbf26620334baa",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -16657,6 +19621,7 @@
       "/data/german-dictionary-10000/notice.html",
       "/data/german-dictionary-additional-10000/notice.html",
       "/data/german-dictionary-attribution.txt",
+      "/data/german-dictionary-final-9651-20261209/notice.html",
       "/data/german-dictionary-sidecar.json",
       "/data/german-dictionary-toward40000-20261209/notice.html",
       "/data/help-lessons.js",
@@ -17787,6 +20752,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 36498607
+    "bytes": 36501957
   }
 }
