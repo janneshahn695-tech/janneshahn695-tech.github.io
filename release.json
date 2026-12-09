@@ -8265,6 +8265,10 @@
       "bytes": 269234,
       "sha256": "59ab28ac648e5bb49e0b19a44d0a79e08d158077db79a56c35bdcd0fcf2fcc5d"
     },
+    "media/generated/bohnen-fruehstueck-toast-20261209.jpg": {
+      "bytes": 397613,
+      "sha256": "ad74438f46d639660188d714b2fc45650034d96abe367fbf311ae51ea34e49e4"
+    },
     "media/generated/couscous-zucchini-20261208.jpg": {
       "bytes": 240724,
       "sha256": "931c37e21c5d1686f71ae8f8e0d35d78538108ee5ba22a1efdb753c6ea6f3ebc"
@@ -8273,6 +8277,10 @@
       "bytes": 318437,
       "sha256": "38d0c3bd336f387479be40d7a25b5fd6b9fa4eae9c0c55e3e5817398abe48bff"
     },
+    "media/generated/hefeknoten-broetchen-20261209.jpg": {
+      "bytes": 428087,
+      "sha256": "3ecf001429df522455e1b16b865783d5350b1b1300142a4365f0a55ee742fb57"
+    },
     "media/generated/kakao-griess-fruehstueck-20261208.jpg": {
       "bytes": 405792,
       "sha256": "b6a89fae7c75ead4e034f517bb609139def4f92e97b77c01aa3897e9eeb9224c"
@@ -8280,6 +8288,10 @@
     "media/generated/kartoffel-lauch-suppe-20261203.jpg": {
       "bytes": 217168,
       "sha256": "f808a0e0fe2bf5a72cd3a66a2581c918c3c30234ed17d4046d8848207132b160"
+    },
+    "media/generated/kartoffel-pfannenfladen-20261209.jpg": {
+      "bytes": 474380,
+      "sha256": "74ad647ea409785620272a39c3966d42ab8418ed46f7d3277aa2282857562a3b"
     },
     "media/generated/kichererbsen-salat-20261203.jpg": {
       "bytes": 308398,
@@ -8316,6 +8328,10 @@
     "media/generated/tomaten-pasta-20261203.jpg": {
       "bytes": 291374,
       "sha256": "b49226d1dadd32ae6b68c706b276b71bea1622981287ef81ae3732c4d2adea21"
+    },
+    "media/generated/zwiebel-tarte-ohne-hefe-20261209.jpg": {
+      "bytes": 414734,
+      "sha256": "5e86706e9df0249924b13c2449b244ea14a87108a1c1f3a7c0809858b331ba71"
     },
     "media/help/alarm-handy-1.svg": {
       "bytes": 1455,
@@ -12338,8 +12354,8 @@
       "sha256": "4f68ff6a3cc6b9b93475f399808049af7ceec83c5c5eab80ff7975ef31c101d3"
     },
     "modules/generated-recipe-images.mjs": {
-      "bytes": 10776,
-      "sha256": "f9c5cc8428b878b3a62f685c205760de8336a3fe5d9fe99b18ded3f28c72406a"
+      "bytes": 13392,
+      "sha256": "e8bf18408e0242b254b470a7da31d15cb4d8c4a7786cf6e6ff71d81b0c82c2e9"
     },
     "modules/help-domain.js": {
       "bytes": 795,
@@ -12572,7 +12588,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "f1daadb4746297ea",
+  "release": "853236930e2b6817",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -12823,10 +12839,13 @@
       "/media/generated/apfel-streusel-20261203.jpg",
       "/media/generated/bananen-kastenkuchen-20261208.jpg",
       "/media/generated/beeren-quark-20261203.jpg",
+      "/media/generated/bohnen-fruehstueck-toast-20261209.jpg",
       "/media/generated/couscous-zucchini-20261208.jpg",
       "/media/generated/gemuese-reispfanne-20261203.jpg",
+      "/media/generated/hefeknoten-broetchen-20261209.jpg",
       "/media/generated/kakao-griess-fruehstueck-20261208.jpg",
       "/media/generated/kartoffel-lauch-suppe-20261203.jpg",
+      "/media/generated/kartoffel-pfannenfladen-20261209.jpg",
       "/media/generated/kichererbsen-salat-20261203.jpg",
       "/media/generated/kraeuter-quark-20261203.jpg",
       "/media/generated/linsen-tomaten-topf-20261208.jpg",
@@ -12836,6 +12855,7 @@
       "/media/generated/schinken-erbsen-nudeln-20261208.jpg",
       "/media/generated/spinat-ruehrei-20261208.jpg",
       "/media/generated/tomaten-pasta-20261203.jpg",
+      "/media/generated/zwiebel-tarte-ohne-hefe-20261209.jpg",
       "/media/help/alarm-handy-1.svg",
       "/media/help/alarm-handy-2.svg",
       "/media/help/alarm-handy-3.svg",
@@ -13806,6 +13826,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 34776675
+    "bytes": 36494105
   }
 }
