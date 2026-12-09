@@ -1,1 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="560" viewBox="0 0 660 560" role="img" aria-labelledby="t d" data-scene="v3-screenshot-keys"><title id="t">Ein Bildschirmfoto sicher speichern · iPad · Schritt 2</title><desc id="d">Eigene Erklärgrafik, kein Bildschirmfoto. Am iPad ohne Home-Taste: obere Taste und eine Lautstärketaste gleichzeitig kurz drücken und loslassen. Mit Home-Taste: obere Taste und Home-Taste gleichzeitig kurz drücken und loslassen. Lass dir zuerst die richtigen Tasten zeigen.</desc><rect width="660" height="560" fill="#faf8f2"/><g font-family="Arial, sans-serif" fill="#182c3c"><text x="330.0" y="29" text-anchor="middle" font-size="20">Beispiel · iPad · Schritt 2</text><rect x="28" y="45" width="604" height="451" rx="27" fill="#263c4e"/><rect x="42" y="57" width="576" height="428" rx="16" fill="#f6f7fa" stroke="#d5dce3"/><text x="54" y="103" font-size="27" text-anchor="start" fill="#182c3c">Bildschirmfoto · Tasten</text><g data-control="device"><rect x="203.28000000000003" y="155" width="253.44" height="245" rx="12" fill="#dce5ec" stroke="#d5dce3"/></g><g data-control="top"><rect x="387.59999999999997" y="142" width="55" height="13" rx="12" fill="#52697b" stroke="#d5dce3"/></g><g data-control="volume"><rect x="456.71999999999997" y="180" width="13" height="48" rx="12" fill="#52697b" stroke="#d5dce3"/></g><g data-control="home"><rect x="316.0" y="365" width="28" height="28" rx="12" fill="#fff" stroke="#d5dce3"/><text x="330.0" y="386.48" font-size="22" text-anchor="middle" fill="#182c3c">○</text></g><g data-control="keys"><rect x="52" y="415" width="556" height="58" rx="12" fill="#fff" stroke="#d5dce3"/><text x="64" y="451.82" font-size="23" text-anchor="start" fill="#182c3c">Oben + Lautstärke ODER Home</text></g><g data-help-target="keys" data-action="ansehen"><title>Richtige Tasten kurz gemeinsam drücken: keys</title><rect x="48" y="411" width="564" height="66" rx="12" fill="none" stroke="#b94708" stroke-width="5"/><path d="M28,444.0H45" stroke="#b94708" stroke-width="5"/><circle cx="28" cy="444.0" r="6" fill="#b94708"/></g><text x="330.0" y="518" font-size="21" text-anchor="middle">Ansehen: Richtige Tasten kurz gemeinsam drücken</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="560" viewBox="0 0 660 560" role="img" aria-labelledby="t d" data-scene="v3-screenshot-keys">
+  <title id="t">Ein Bildschirmfoto sicher speichern · iPad · Schritt 2</title>
+  <desc id="d">Eigene Erklärgrafik, kein Bildschirmfoto. Am iPad ohne Home-Taste: obere Taste und eine Lautstärketaste gleichzeitig kurz drücken und loslassen. Mit Home-Taste: obere Taste und Home-Taste gleichzeitig kurz drücken und loslassen. Lass dir zuerst die richtigen Tasten zeigen.</desc>
+  <rect width="660" height="560" fill="#faf8f2"/>
+  <g font-family="Arial, sans-serif" fill="#182c3c" text-anchor="middle">
+    <text x="330" y="35" font-size="25" font-weight="700">Bildschirmfoto · Tasten</text>
+    <g data-model="without-home">
+      <rect x="14" y="54" width="309" height="405" rx="18" fill="#fff" stroke="#9facb5" stroke-width="2"/>
+      <text x="168" y="94" font-size="26" font-weight="700">Ohne Home-Taste</text>
+      <rect x="92" y="146" width="149" height="211" rx="15" fill="#263c4e"/>
+      <rect x="104" y="158" width="125" height="187" rx="7" fill="#e7edf1"/>
+      <rect x="241" y="207" width="11" height="25" rx="3" fill="#52697b"/>
+      <g fill="#b94708" stroke="#b94708" stroke-width="4">
+        <rect data-key="top" x="183" y="136" width="39" height="11" rx="4"/>
+        <rect data-key="volume" x="241" y="174" width="12" height="23" rx="4"/>
+        <path d="M202 130v-11h-39 M258 185h30" fill="none"/>
+      </g>
+      <text x="168" y="397" font-size="24">Obere Taste +</text>
+      <text x="168" y="430" font-size="24" font-weight="700">eine Lautstärketaste</text>
+    </g>
+    <g data-model="with-home">
+      <rect x="337" y="54" width="309" height="405" rx="18" fill="#fff" stroke="#9facb5" stroke-width="2"/>
+      <text x="492" y="94" font-size="26" font-weight="700">Mit Home-Taste</text>
+      <rect x="415" y="146" width="149" height="211" rx="15" fill="#263c4e"/>
+      <rect x="428" y="169" width="123" height="149" rx="5" fill="#e7edf1"/>
+      <g fill="#52697b">
+        <rect x="564" y="174" width="11" height="23" rx="3"/>
+        <rect x="564" y="207" width="11" height="25" rx="3"/>
+      </g>
+      <g fill="#b94708" stroke="#b94708" stroke-width="4">
+        <rect data-key="top" x="506" y="136" width="39" height="11" rx="4"/>
+        <circle data-key="home" cx="489" cy="337" r="11" stroke="#fff"/>
+        <path d="M525 130v-11h-39 M509 337h69" fill="none"/>
+      </g>
+      <text x="492" y="397" font-size="24">Obere Taste +</text>
+      <text x="492" y="430" font-size="24" font-weight="700">Home-Taste</text>
+    </g>
+    <text x="330" y="501" font-size="25" font-weight="700">Gleichzeitig kurz drücken und loslassen</text>
+    <text x="330" y="537" font-size="21">Tastenposition je nach Modell · schematische Zeichnung</text>
+  </g>
+</svg>

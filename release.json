@@ -17946,8 +17946,8 @@
       "sha256": "f619ce9b4247ea9bc3313b8fe94a46047dd8c700e3bc2fd9335dd96a324b2454"
     },
     "media/help/v3/screenshot-tablet-2.svg": {
-      "bytes": 2232,
-      "sha256": "074076fa281e259569b683eed10fa10ea83723aba9a41ec4071b90d69b6b429a"
+      "bytes": 2846,
+      "sha256": "badb2010d5e791f68d7f83368236e6f5c40e6917ed605b129484695f07223e76"
     },
     "media/help/v3/screenshot-tablet-3.svg": {
       "bytes": 1996,
@@ -19572,7 +19572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "c4363ebfa28ad497",
+  "release": "a900f6a4804ba3e8",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -20827,6 +20827,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 42030096
+    "bytes": 42030710
   }
 }
