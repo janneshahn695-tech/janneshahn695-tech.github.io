@@ -32,7 +32,7 @@
   .words-module .word-grammar ul { columns:1; }
 }
 @media (max-width:480px) {
-  .words-module > h2 { overflow-wrap:normal; word-break:normal; font-size:1.15rem; }
+  .words-module > h2 { word-break:normal; font-size:1.15rem; }
 }
 
 /* Separate full-width touch targets for the dictionary attribution links. */
