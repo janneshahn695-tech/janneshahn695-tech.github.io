@@ -15193,9 +15193,17 @@
       "bytes": 397613,
       "sha256": "ad74438f46d639660188d714b2fc45650034d96abe367fbf311ae51ea34e49e4"
     },
+    "media/generated/bohnen-mais-chili-20261209.jpg": {
+      "bytes": 431521,
+      "sha256": "e50fd0d6d40e67046adc0902717d36703f7e67efbd2e03fac287627cc7a21ae7"
+    },
     "media/generated/couscous-zucchini-20261208.jpg": {
       "bytes": 240724,
       "sha256": "931c37e21c5d1686f71ae8f8e0d35d78538108ee5ba22a1efdb753c6ea6f3ebc"
+    },
+    "media/generated/erdnuss-tofu-nudeln-20261209.jpg": {
+      "bytes": 431898,
+      "sha256": "51ab6c7caf371dbc424780fa32ef38ea06f3625dd929e12c38199c561051e68d"
     },
     "media/generated/gemuese-reispfanne-20261203.jpg": {
       "bytes": 318437,
@@ -15216,6 +15224,10 @@
     "media/generated/kartoffel-pfannenfladen-20261209.jpg": {
       "bytes": 474380,
       "sha256": "74ad647ea409785620272a39c3966d42ab8418ed46f7d3277aa2282857562a3b"
+    },
+    "media/generated/kichererbsen-kokos-curry-20261209.jpg": {
+      "bytes": 381314,
+      "sha256": "e297b88a6976b79d57fc389eac53f9ccb418be89592f28c510ae32c543b6826b"
     },
     "media/generated/kichererbsen-salat-20261203.jpg": {
       "bytes": 308398,
@@ -15240,6 +15252,10 @@
     "media/generated/pilz-klappomelett-20261208.jpg": {
       "bytes": 369981,
       "sha256": "aebc815ed3ccfb2089ecd144d2289867b992c4288cee2bfd0bb69f0d233346c7"
+    },
+    "media/generated/pilz-risotto-20261209.jpg": {
+      "bytes": 316676,
+      "sha256": "a0a49b4844c7266feefe5a7151140832148c454cbfae4a588724a6cfdbae9c29"
     },
     "media/generated/schinken-erbsen-nudeln-20261208.jpg": {
       "bytes": 327300,
@@ -19278,8 +19294,8 @@
       "sha256": "4f68ff6a3cc6b9b93475f399808049af7ceec83c5c5eab80ff7975ef31c101d3"
     },
     "modules/generated-recipe-images.mjs": {
-      "bytes": 13392,
-      "sha256": "e8bf18408e0242b254b470a7da31d15cb4d8c4a7786cf6e6ff71d81b0c82c2e9"
+      "bytes": 16425,
+      "sha256": "580abc0966f0c2c77e8a724cbf56163bf37c505ad3f698cf1c256ee2bb2f8c00"
     },
     "modules/help-domain.js": {
       "bytes": 795,
@@ -19512,7 +19528,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "37bc8a0f36173935",
+  "release": "60937431aca4c746",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -19766,18 +19782,22 @@
       "/media/generated/bananen-kastenkuchen-20261208.jpg",
       "/media/generated/beeren-quark-20261203.jpg",
       "/media/generated/bohnen-fruehstueck-toast-20261209.jpg",
+      "/media/generated/bohnen-mais-chili-20261209.jpg",
       "/media/generated/couscous-zucchini-20261208.jpg",
+      "/media/generated/erdnuss-tofu-nudeln-20261209.jpg",
       "/media/generated/gemuese-reispfanne-20261203.jpg",
       "/media/generated/hefeknoten-broetchen-20261209.jpg",
       "/media/generated/kakao-griess-fruehstueck-20261208.jpg",
       "/media/generated/kartoffel-lauch-suppe-20261203.jpg",
       "/media/generated/kartoffel-pfannenfladen-20261209.jpg",
+      "/media/generated/kichererbsen-kokos-curry-20261209.jpg",
       "/media/generated/kichererbsen-salat-20261203.jpg",
       "/media/generated/kraeuter-quark-20261203.jpg",
       "/media/generated/linsen-tomaten-topf-20261208.jpg",
       "/media/generated/ofen-wurzelgemuese-20261208.jpg",
       "/media/generated/pfannkuchen-20261203.jpg",
       "/media/generated/pilz-klappomelett-20261208.jpg",
+      "/media/generated/pilz-risotto-20261209.jpg",
       "/media/generated/schinken-erbsen-nudeln-20261208.jpg",
       "/media/generated/spinat-ruehrei-20261208.jpg",
       "/media/generated/tomaten-pasta-20261203.jpg",
@@ -20752,6 +20772,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 36502277
+    "bytes": 38066719
   }
 }
