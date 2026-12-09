@@ -50,7 +50,7 @@ export async function mount(root,ctx){
  const simpleGame=k=>['connect4','tictactoe','numbers'].includes(k);
  const nextGame=k=>['sudoku','checkers','ludo','crossword','wordsearch'].includes(k);
  const reducedGame=k=>simpleGame(k)||nextGame(k);
- let memoryRevealEntry=false;
+ let memoryRevealEntry=false,crosswordRevealEntry=false;
  let nextLevel=1,nextFeedback='',checkersRevealTurn=false,puzzleRevealResult=null;
  let simpleLevel=1,simpleFeedback='',connect4RevealTurn=false,simpleRevealResult=null;
  // Unsubmitted crossword text belongs only to this mounted UI, never the saved schema.
@@ -203,7 +203,7 @@ export async function mount(root,ctx){
  async function start(level=current()?.level||1,humanColor=kind==='chess'&&current()&&chessHumanSide(current())===-1?'black':'white'){
   if(disposed||session.busy||!readable(kind)||((kind==='memory'||reducedGame(kind))&&dirty.has(kind)))return;const targetKind=kind,requestedLevel=level,requestedColor=humanColor;session.busy=true;
   try{let candidate=newGame(targetKind,requestedLevel,Math.random,{humanColor:requestedColor,...(targetKind==='crossword'?{crosswordVariety:true,previousCrossword:current()}: {})});if(targetKind==='chess'){chessTurns.cancel();dirty.add('chess');chessPhase='saving';chessRevealBoard=true;}
-   focusSession++;focusOperation++;claim('status');focusContext=context();states[targetKind]=candidate;if(targetKind==='crossword')crosswordDrafts=[];dismissedResult=null;selected=null;confirming=null;screen='play';claim('status');focusContext=context();ignoreActive=true;if(nextGame(targetKind)){nextFeedback='';notice='';}else if(simpleGame(targetKind)){simpleFeedback='';notice='';if(targetKind==='connect4')connect4RevealTurn=true;}else if(targetKind==='memory'){notice=memoryStatus(candidate);memoryRevealEntry=true;}else if(targetKind==='chess')notice='';else announce('Neues Spiel begonnen. '+statusText(candidate));render();if(targetKind==='chess'){const result=await chessTurns.continueComputer(candidate);if(result.status==='engine-failed'&&live()&&kind==='chess'&&screen==='play')announce('Die Partie ist gespeichert. Der Computer konnte nicht ziehen. Bitte „Computerzug spielen“ erneut versuchen.');}else await save(targetKind);
+   focusSession++;focusOperation++;claim('status');focusContext=context();states[targetKind]=candidate;if(targetKind==='crossword'){crosswordDrafts=[];crosswordRevealEntry=true;}dismissedResult=null;selected=null;confirming=null;screen='play';claim('status');focusContext=context();ignoreActive=true;if(nextGame(targetKind)){nextFeedback='';notice='';}else if(simpleGame(targetKind)){simpleFeedback='';notice='';if(targetKind==='connect4')connect4RevealTurn=true;}else if(targetKind==='memory'){notice=memoryStatus(candidate);memoryRevealEntry=true;}else if(targetKind==='chess')notice='';else announce('Neues Spiel begonnen. '+statusText(candidate));render();if(targetKind==='chess'){const result=await chessTurns.continueComputer(candidate);if(result.status==='engine-failed'&&live()&&kind==='chess'&&screen==='play')announce('Die Partie ist gespeichert. Der Computer konnte nicht ziehen. Bitte „Computerzug spielen“ erneut versuchen.');}else await save(targetKind);
   }catch(err){ctx.reportError?.(err,'games.start');announce('Das neue Spiel konnte nicht begonnen werden. Der bisherige Stand bleibt unverändert.');}finally{session.busy=false;render();}
  }
  function showRules(){if(kind==='chess')chessTurns.cancel();if(screen!=='rules')rulesOrigin=screen;screen='rules';render();}
@@ -212,6 +212,7 @@ export async function mount(root,ctx){
   if(!readable(k)||!states[k]||states[k].winner!==null)return;
   kind=k;screen='play';selected=null;confirming=null;reloadConfirm=null;dismissedResult=null;
   if(k==='memory'){memoryLevel=states[k].level||1;memoryRevealEntry=true;}
+  if(k==='crossword')crosswordRevealEntry=true;
   if(simpleGame(k)){simpleLevel=states[k].level||1;simpleFeedback='';if(k==='connect4')connect4RevealTurn=true;}
   if(nextGame(k)){nextLevel=states[k].level||1;nextFeedback='';if(k==='checkers')checkersRevealTurn=true;}
   if(k==='chess'){chessDraft={level:states[k].level||1,humanColor:chessHumanSide(states[k])===-1?'black':'white'};chessRevealBoard=true;}
@@ -352,7 +353,7 @@ export async function mount(root,ctx){
   if(screen==='rules'){rules(parent);parent.append(button(rulesOrigin==='play'?'Zurück zum Spiel':'Zurück zur Vorbereitung',()=>{screen=rulesOrigin;render();},'',true));return;}
   if(!s||(screen==='intro'&&s.winner===null)){
    const panel=el('section','','games-simple-preparation');add(panel,el('h3',s?'Dein Spiel wartet auf dich':kind==='sudoku'?'Zahlen ergänzen, ganz ohne Uhr':kind==='checkers'?'Weiß beginnt unten':kind==='ludo'?'Blau B beginnt, dann Orange O':kind==='crossword'?'Drei Wörter ergeben ein Rätsel':'Sechs Wörter im Buchstabenfeld'),el('p',s?'Beim Weiterspielen bleibt dein gespeicherter Stand unverändert.':kind==='sudoku'?'Jede Zahl von 1 bis 9 gehört einmal in jede Zeile, Spalte und jeden 3 × 3-Block.':kind==='checkers'?'Zu zweit · Schräg vorwärts ziehen. Schlagen und weitere Sprünge sind Pflicht. Eine Dame (D) darf auch rückwärts.':kind==='ludo'?'Zu zweit · Vier Figuren pro Person. Eine 6 bringt eine Figur aus dem Haus und gibt einen weiteren Wurf. Nur ein Startwurf. Keine Pflicht zum Heraussetzen.':kind==='crossword'?'Ein neues Spiel wählt eines der vorhandenen zwölf Rätsel. Deine Antworten stehen direkt bei den Hinweisen.':'Suche die sechs angezeigten Wörter. Sie stehen waagerecht von links nach rechts. Wähle jeweils Anfang und Ende.'));
-   if(s)panel.append(button('Weiterspielen',()=>{screen='play';nextFeedback='';notice=unsaved?notice:'';render();},'',true));
+   if(s)panel.append(button('Weiterspielen',()=>{screen='play';if(kind==='crossword')crosswordRevealEntry=true;nextFeedback='';notice=unsaved?notice:'';render();},'',true));
    let select;if(kind==='sudoku'){const label=el('label','Rätsel auswählen','field');select=el('select');select.id='games-level';select.setAttribute('aria-label','Rätsel auswählen');select.setAttribute('data-g-focus','sudoku-level');for(const [v,t]of [['1','Rätsel 1'],['2','Rätsel 2']]){const option=el('option',t);option.value=v;select.append(option);}select.value=String(nextLevel);select.addEventListener('change',()=>{nextLevel=Number(select.value);});label.append(select);panel.append(label);}
    const begin=button(s?'Neues Spiel starten':'Spiel starten',()=>{nextLevel=Number(select?.value||s?.level||1);return requestStart(nextLevel);},s?'secondary':'');begin.setAttribute('data-g-focus',kind+'-start');begin.disabled=dirty.has(kind);add(panel,begin,button('So geht das Spiel',showRules,'secondary',true),button('Zurück zu den Spielen',exitGame,'secondary',true));parent.append(panel);return;
   }
@@ -477,6 +478,22 @@ export async function mount(root,ctx){
      const top=status.getBoundingClientRect().top,bottom=card.getBoundingClientRect().bottom;
      if(top<nav.bottom||bottom>view.innerHeight)view.scrollBy({top:top-nav.height-8,behavior:'instant'});
     });
+   }
+  }
+  if(crosswordRevealEntry){
+   if(kind!=='crossword'||screen!=='play')crosswordRevealEntry=false;
+   else if(!session.busy){
+    crosswordRevealEntry=false;
+    const view=doc.defaultView;
+    if(hosted&&view?.matchMedia?.('(max-width: 480px)').matches){
+     const clue=root.querySelector('.games-crossword-clues input:not([readonly]):not(:disabled)')?.closest('.card');
+     const nav=doc.querySelector('.site-header > nav');
+     if(clue&&nav)view.requestAnimationFrame(()=>{
+      if(!live()||!clue.isConnected)return;
+      const rect=clue.getBoundingClientRect(),header=nav.getBoundingClientRect();
+      if(rect.top<header.bottom||rect.bottom>view.innerHeight)view.scrollBy({top:rect.top-header.height-8,behavior:'instant'});
+     });
+    }
    }
   }
   if(checkersRevealTurn&&!session.busy&&kind==='checkers'&&screen==='play'){

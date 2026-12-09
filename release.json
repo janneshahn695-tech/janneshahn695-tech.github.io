@@ -12334,8 +12334,8 @@
       "sha256": "4467e4b952582ef3779bcef3b13de4c115212948c78b5fb1c750768c0e44558f"
     },
     "modules/games.js": {
-      "bytes": 84851,
-      "sha256": "9987374ee9b7d8ba7ea30a6c3d8311c6bccfdde96e3b4d0a904af9086962516d"
+      "bytes": 85759,
+      "sha256": "4f68ff6a3cc6b9b93475f399808049af7ceec83c5c5eab80ff7975ef31c101d3"
     },
     "modules/generated-recipe-images.mjs": {
       "bytes": 10776,
@@ -12572,7 +12572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "e8bfc8cb94ecb0a3",
+  "release": "f1daadb4746297ea",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -13806,6 +13806,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 34775767
+    "bytes": 34776675
   }
 }
