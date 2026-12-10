@@ -49,7 +49,13 @@ export async function mount(root,ctx) {
   let releaseBack=()=>{},wordOpen=false,wordReturnId=null,licensedDetailOpen=false;
   const licensedRoot=el('section'); const licensedDictionary=mountLicensedDictionary(licensedRoot,{onDetailChange(open){licensedDetailOpen=open;updateBack();}});
   const thesaurusRoot=el('section'); const thesaurus=mountThesaurus(thesaurusRoot,root);
-  query.addEventListener('input',()=>{thesaurus.clear();licensedDictionary.clear();});
+  query.addEventListener('input',()=>{
+    licensedDictionary.clear();
+    if(!query.value&&view==='search'){
+      if(/^\d+ Treffer im eigenen Kernlexikon\.$/.test(status.textContent))say('');
+      renderSearch();
+    }else thesaurus.clear();
+  });
   function updateBack(){releaseBack();releaseBack=ctx.setBack?.(licensedDetailOpen?()=>{if(active)licensedDictionary.closeDetail({restoreFocus:true});}:wordOpen?()=>{if(!active)return;const returnId=wordReturnId;sequence++;wordOpen=false;wordReturnId=null;detail.replaceChildren();thesaurus.clear();updateBack();const target=[...results.querySelectorAll('button[data-word-id]')].find(control=>control.dataset.wordId===returnId);(target||query).focus();}:view!=='search'?()=>{if(active){const target=savedViewTriggers[view];renderSearch();target?.focus();}}:null)||(()=>{});}
   function renderList(items,title,searchQuery='',emptyText='') {
     results.replaceChildren(el('h3',title));

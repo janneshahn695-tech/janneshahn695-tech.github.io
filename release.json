@@ -19530,8 +19530,8 @@
       "sha256": "d9cc05adf3232fa2864d94e2fef217c32ebf7e4253e881d71801ff9639235bea"
     },
     "modules/words.js": {
-      "bytes": 15475,
-      "sha256": "608e5e928d572ceac29780a22f2cb564663f00b2ba07892865171aeeef8ce7fe"
+      "bytes": 15639,
+      "sha256": "1f0a9e1b2fa03cd4f23ec49fe36f5d24512741b30e43c9316627ef49e6601f66"
     },
     "reminders.js": {
       "bytes": 3567,
@@ -19572,7 +19572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "76e8fdc6032d4000",
+  "release": "32e5fdb587836b09",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -20827,6 +20827,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 42031879
+    "bytes": 42032043
   }
 }
