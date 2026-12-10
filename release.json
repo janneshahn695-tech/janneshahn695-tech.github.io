@@ -19410,8 +19410,8 @@
       "sha256": "c8beea4035b5933ad812a83ba4b87db151b06af69e598c699bea6d820b1a3828"
     },
     "modules/recipes.js": {
-      "bytes": 24885,
-      "sha256": "2073e4bb94cdc4cb86da56bc97dfdd3ebff4913a96d963ac084d1f3f5c7ac1f8"
+      "bytes": 25267,
+      "sha256": "83343b54fb916a0d1a14f85bd8680906ee92976ae06781d7850a5b12ae1e2e1f"
     },
     "modules/session-warnings.mjs": {
       "bytes": 715,
@@ -19572,7 +19572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "8de877d64d09cad4",
+  "release": "76e8fdc6032d4000",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -20827,6 +20827,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 42031497
+    "bytes": 42031879
   }
 }
