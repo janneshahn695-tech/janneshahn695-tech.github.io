@@ -2,8 +2,8 @@
   "version": "0.1.0",
   "files": {
     "app.js": {
-      "bytes": 17324,
-      "sha256": "7594f908cb5f61bc18b9932743500eb2ce50907f689fab9bcaa2d9e9326e681d"
+      "bytes": 17502,
+      "sha256": "af9d47a4784adb747db1639aea5fab5c0f0503b2085cce93c475052f7f28e237"
     },
     "backup.js": {
       "bytes": 6610,
@@ -14662,8 +14662,8 @@
       "sha256": "c5a9a7e875e18eafffcec13ba0630f0b8207ba895c2a4806a2bd7981314a9631"
     },
     "data/words-data.js": {
-      "bytes": 214426,
-      "sha256": "71731d83548fd60b6b84eba150c644b7d9a3ab99e4a98d1581a148221f9a2607"
+      "bytes": 214718,
+      "sha256": "81e7d79a88de2cfc89ecb928684b9bc52097e072afffc4dc64f459ecc6488b48"
     },
     "feedback.js": {
       "bytes": 2040,
@@ -17874,8 +17874,8 @@
       "sha256": "c3343f3fdc76506682b711035793290755682073e003f973670827e205926d28"
     },
     "media/help/v3/contacts-search-handy-2.svg": {
-      "bytes": 2070,
-      "sha256": "bcc9905c22deec7468f1ee5598f3eed6acee95264e621d397354e7772b17e6f7"
+      "bytes": 1946,
+      "sha256": "dc58b2c2db6acf46ec9f725048acdfaf8f7a4ea455c196ca1b544ad6cc8ade4a"
     },
     "media/help/v3/contacts-search-handy-3.svg": {
       "bytes": 2091,
@@ -17894,8 +17894,8 @@
       "sha256": "55d5bbd1fce8aeb5c6982f4e834abcce34f2448e717bd4e36dc4facb4108febd"
     },
     "media/help/v3/contacts-search-tablet-2.svg": {
-      "bytes": 1909,
-      "sha256": "6cff4545103c4a5ba122ebda47a81c747b33b5015cb087e4aa50954b6fb6b15c"
+      "bytes": 1865,
+      "sha256": "26b8551251205a0fa046c025ad081d0e98fae4632bf41b509b43714e9afde552"
     },
     "media/help/v3/contacts-search-tablet-3.svg": {
       "bytes": 1941,
@@ -19334,8 +19334,8 @@
       "sha256": "4467e4b952582ef3779bcef3b13de4c115212948c78b5fb1c750768c0e44558f"
     },
     "modules/games.js": {
-      "bytes": 86001,
-      "sha256": "5b8b9c9ef501621f117897eddb2cdbbea27411d4d86c5b812be476d2007f887c"
+      "bytes": 85979,
+      "sha256": "9588c17afc05049f209199893c9a6dce2478425bfe99fce347184476d7496dfc"
     },
     "modules/generated-recipe-images.mjs": {
       "bytes": 24564,
@@ -19572,7 +19572,7 @@
       "sha256": "90f9101ca1d1774cee4db2effab2a00a94780f6043f3cdb1ec792cfc94fe5f2e"
     }
   },
-  "release": "853c8c34c4bdd80e",
+  "release": "73aeba34b5abd70c",
   "photoDelivery": {
     "version": 1,
     "selected": 91,
@@ -20827,6 +20827,6 @@
       "/style.css",
       "/release.json"
     ],
-    "bytes": 42032099
+    "bytes": 42032379
   }
 }
